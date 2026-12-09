@@ -8,16 +8,9 @@ Zeugnisse mit Kompetenzbewertung oder Noten für deutsche Schulen. Ein Micro-Too
 
 **kostenlos für Schulen** · **datensparsam dank Offline-Modus** · **quelloffen** · **Kompetenzen anpassbar**
 
-<p align="center">
-  <a href="docs/media/Teaser_Zeugnis-Tool_V7.mp4"><img src="docs/media/teaser_vorschau.jpg" alt="Teaser-Video ansehen (1:26)" width="640"></a><br>
-  <sub>Teaser-Video (1:26): Vom Zeugnistag mit „einer Zahl“ zum Kompetenzzeugnis. Alle gezeigten Daten sind erfunden.</sub>
-</p>
-
-
 https://github.com/user-attachments/assets/32d4663e-1b6b-440d-8a59-441dcfd5e6ea
 
-
-
+<sub>Teaser-Video (1:26): Vom Zeugnistag mit „einer Zahl“ zum Kompetenzzeugnis. Alle gezeigten Daten sind erfunden. · [Video herunterladen](docs/media/Teaser_Zeugnis-Tool_V7.mp4)</sub>
 
 ## So benutzt du es
 
