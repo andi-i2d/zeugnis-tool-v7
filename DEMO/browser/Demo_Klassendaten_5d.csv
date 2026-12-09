@@ -1,0 +1,1466 @@
+﻿Name;Vorname;Fach;Nr;Bereich;Kompetenz;Wert
+;;Klasse;;;Klasse;5d
+;;Klasse;;;Zeugnisart;Jahreszeugnis
+;;Klasse;;;Schuljahr;2026/27
+;;Klasse;;;Bewertung;Kompetenzen
+Becker;Lena;Stammdaten;;;Klasse;5d
+Becker;Lena;Stammdaten;;;Rel/Ethik;Ethik
+Becker;Lena;Stammdaten;;;e (Halbjahr);2
+Becker;Lena;Stammdaten;;;ue (Halbjahr);0
+Becker;Lena;Stammdaten;;;versp. (Halbjahr);0
+Becker;Lena;Stammdaten;;;e (Jahr);4
+Becker;Lena;Stammdaten;;;ue (Jahr);0
+Becker;Lena;Stammdaten;;;versp. (Jahr);0
+Becker;Lena;Stammdaten;;;Notiz (intern);Klassensprecherin
+Becker;Lena;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;8
+Becker;Lena;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;8
+Becker;Lena;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;6
+Becker;Lena;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;6
+Becker;Lena;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;ng
+Becker;Lena;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;7
+Becker;Lena;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;7
+Becker;Lena;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;8
+Becker;Lena;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;8
+Becker;Lena;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;7
+Becker;Lena;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;8
+Becker;Lena;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;8
+Becker;Lena;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;6
+Becker;Lena;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;8
+Becker;Lena;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;7
+Becker;Lena;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;8
+Becker;Lena;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;7
+Becker;Lena;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;6
+Becker;Lena;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;7
+Becker;Lena;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;8
+Becker;Lena;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;6
+Becker;Lena;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;7
+Becker;Lena;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;8
+Becker;Lena;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;6
+Becker;Lena;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;7
+Becker;Lena;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;8
+Becker;Lena;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;6
+Becker;Lena;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;8
+Becker;Lena;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;6
+Becker;Lena;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;5
+Becker;Lena;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;8
+Becker;Lena;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;8
+Becker;Lena;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";8
+Becker;Lena;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;8
+Becker;Lena;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;6
+Becker;Lena;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;7
+Becker;Lena;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;7
+Becker;Lena;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;7
+Becker;Lena;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;7
+Becker;Lena;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;6
+Becker;Lena;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;6
+Becker;Lena;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;8
+Becker;Lena;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;7
+Becker;Lena;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;7
+Becker;Lena;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;8
+Becker;Lena;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;8
+Becker;Lena;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;6
+Becker;Lena;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;7
+Becker;Lena;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;8
+Becker;Lena;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;7
+Becker;Lena;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;6
+Becker;Lena;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;6
+Becker;Lena;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;8
+Becker;Lena;Sport;5;;... setzte Technikanweisungen in Übungen um.;7
+Becker;Lena;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;7
+Becker;Lena;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;7
+Becker;Lena;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;8
+Becker;Lena;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;8
+Becker;Lena;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;8
+Becker;Lena;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;8
+Becker;Lena;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;5
+Becker;Lena;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;8
+Becker;Lena;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;8
+Becker;Lena;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;7
+Becker;Lena;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;6
+Becker;Lena;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;6
+Becker;Lena;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;7
+Becker;Lena;Zeugnisbemerkung;;;;Lena übte das Amt der Klassensprecherin mit großem Engagement aus. -/-
+Yılmaz;Emre;Stammdaten;;;Klasse;5d
+Yılmaz;Emre;Stammdaten;;;Rel/Ethik;ev. Religion
+Yılmaz;Emre;Stammdaten;;;e (Halbjahr);5
+Yılmaz;Emre;Stammdaten;;;ue (Halbjahr);0
+Yılmaz;Emre;Stammdaten;;;versp. (Halbjahr);1
+Yılmaz;Emre;Stammdaten;;;e (Jahr);9
+Yılmaz;Emre;Stammdaten;;;ue (Jahr);0
+Yılmaz;Emre;Stammdaten;;;versp. (Jahr);2
+Yılmaz;Emre;Stammdaten;;;Notiz (intern);GTS
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;5
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;4
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;4
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;4
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;4
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;6
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;4
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;6
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;ng
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;5
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;6
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;4
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;3
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;4
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;6
+Yılmaz;Emre;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;6
+Yılmaz;Emre;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;5
+Yılmaz;Emre;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;5
+Yılmaz;Emre;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;6
+Yılmaz;Emre;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;5
+Yılmaz;Emre;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;6
+Yılmaz;Emre;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;4
+Yılmaz;Emre;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;4
+Yılmaz;Emre;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;6
+Yılmaz;Emre;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;5
+Yılmaz;Emre;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;4
+Yılmaz;Emre;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;6
+Yılmaz;Emre;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;6
+Yılmaz;Emre;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;6
+Yılmaz;Emre;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;6
+Yılmaz;Emre;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;5
+Yılmaz;Emre;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;6
+Yılmaz;Emre;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;4
+Yılmaz;Emre;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;5
+Yılmaz;Emre;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;4
+Yılmaz;Emre;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;6
+Yılmaz;Emre;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;5
+Yılmaz;Emre;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;4
+Yılmaz;Emre;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;4
+Yılmaz;Emre;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;4
+Yılmaz;Emre;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;5
+Yılmaz;Emre;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;4
+Yılmaz;Emre;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";4
+Yılmaz;Emre;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;5
+Yılmaz;Emre;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;6
+Yılmaz;Emre;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;4
+Yılmaz;Emre;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;4
+Yılmaz;Emre;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;4
+Yılmaz;Emre;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;4
+Yılmaz;Emre;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;4
+Yılmaz;Emre;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;6
+Yılmaz;Emre;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;4
+Yılmaz;Emre;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;6
+Yılmaz;Emre;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;5
+Yılmaz;Emre;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;3
+Yılmaz;Emre;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;5
+Yılmaz;Emre;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;4
+Yılmaz;Emre;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;4
+Yılmaz;Emre;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;4
+Yılmaz;Emre;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;6
+Yılmaz;Emre;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;3
+Yılmaz;Emre;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;5
+Yılmaz;Emre;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;5
+Yılmaz;Emre;Sport;5;;... setzte Technikanweisungen in Übungen um.;5
+Yılmaz;Emre;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;6
+Yılmaz;Emre;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;6
+Yılmaz;Emre;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;5
+Yılmaz;Emre;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;4
+Yılmaz;Emre;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;6
+Yılmaz;Emre;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;5
+Yılmaz;Emre;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;5
+Yılmaz;Emre;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;6
+Yılmaz;Emre;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;4
+Yılmaz;Emre;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;5
+Yılmaz;Emre;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;5
+Yılmaz;Emre;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;5
+Yılmaz;Emre;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;4
+Yılmaz;Emre;Zeugnisbemerkung;;;;Emre besuchte die Ganztagsschule. -/-
+Nowak;Zofia;Stammdaten;;;Klasse;5d
+Nowak;Zofia;Stammdaten;;;Rel/Ethik;kath. Religion
+Nowak;Zofia;Stammdaten;;;e (Halbjahr);8
+Nowak;Zofia;Stammdaten;;;ue (Halbjahr);2
+Nowak;Zofia;Stammdaten;;;versp. (Halbjahr);3
+Nowak;Zofia;Stammdaten;;;e (Jahr);14
+Nowak;Zofia;Stammdaten;;;ue (Jahr);3
+Nowak;Zofia;Stammdaten;;;versp. (Jahr);5
+Nowak;Zofia;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;1
+Nowak;Zofia;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;1
+Nowak;Zofia;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;2
+Nowak;Zofia;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;2
+Nowak;Zofia;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;4
+Nowak;Zofia;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;3
+Nowak;Zofia;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;4
+Nowak;Zofia;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;2
+Nowak;Zofia;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;4
+Nowak;Zofia;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;1
+Nowak;Zofia;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;2
+Nowak;Zofia;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;3
+Nowak;Zofia;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;1
+Nowak;Zofia;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;1
+Nowak;Zofia;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;2
+Nowak;Zofia;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;2
+Nowak;Zofia;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;2
+Nowak;Zofia;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;1
+Nowak;Zofia;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;2
+Nowak;Zofia;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;1
+Nowak;Zofia;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;3
+Nowak;Zofia;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;4
+Nowak;Zofia;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;4
+Nowak;Zofia;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;4
+Nowak;Zofia;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;2
+Nowak;Zofia;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;2
+Nowak;Zofia;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;3
+Nowak;Zofia;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;1
+Nowak;Zofia;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;1
+Nowak;Zofia;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;1
+Nowak;Zofia;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;2
+Nowak;Zofia;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;1
+Nowak;Zofia;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;1
+Nowak;Zofia;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;2
+Nowak;Zofia;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;2
+Nowak;Zofia;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;2
+Nowak;Zofia;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;2
+Nowak;Zofia;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;2
+Nowak;Zofia;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;3
+Nowak;Zofia;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;1
+Nowak;Zofia;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;2
+Nowak;Zofia;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;4
+Nowak;Zofia;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";2
+Nowak;Zofia;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;4
+Nowak;Zofia;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;4
+Nowak;Zofia;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;1
+Nowak;Zofia;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;4
+Nowak;Zofia;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;3
+Nowak;Zofia;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;4
+Nowak;Zofia;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;3
+Nowak;Zofia;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;3
+Nowak;Zofia;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;4
+Nowak;Zofia;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;2
+Nowak;Zofia;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;4
+Nowak;Zofia;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;3
+Nowak;Zofia;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;2
+Nowak;Zofia;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;2
+Nowak;Zofia;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;2
+Nowak;Zofia;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;3
+Nowak;Zofia;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;3
+Nowak;Zofia;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;3
+Nowak;Zofia;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;2
+Nowak;Zofia;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;2
+Nowak;Zofia;Sport;5;;... setzte Technikanweisungen in Übungen um.;3
+Nowak;Zofia;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;4
+Nowak;Zofia;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;1
+Nowak;Zofia;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;2
+Nowak;Zofia;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;4
+Nowak;Zofia;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;2
+Nowak;Zofia;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;1
+Nowak;Zofia;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;2
+Nowak;Zofia;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;3
+Nowak;Zofia;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;4
+Nowak;Zofia;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;2
+Nowak;Zofia;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;2
+Nowak;Zofia;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;4
+Nowak;Zofia;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;3
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;Klasse;5d
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;Rel/Ethik;Ethik
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;e (Halbjahr);1
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;ue (Halbjahr);0
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;versp. (Halbjahr);0
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;e (Jahr);3
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;ue (Jahr);0
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;versp. (Jahr);0
+Schmidt-Hohenberg;Maximilian Alexander;Stammdaten;;;Notiz (intern);Streitschlichter
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;5
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;2
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;5
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;3
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;3
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;4
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;3
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;4
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;3
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;2
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;3
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;4
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;4
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;4
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;3
+Schmidt-Hohenberg;Maximilian Alexander;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;4
+Schmidt-Hohenberg;Maximilian Alexander;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;4
+Schmidt-Hohenberg;Maximilian Alexander;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;3
+Schmidt-Hohenberg;Maximilian Alexander;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;4
+Schmidt-Hohenberg;Maximilian Alexander;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;3
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;5
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;2
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;4
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;5
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;3
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;2
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;2
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;3
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;4
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;4
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;5
+Schmidt-Hohenberg;Maximilian Alexander;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;3
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;4
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;2
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;5
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;2
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;5
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;2
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;2
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;4
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;5
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";5
+Schmidt-Hohenberg;Maximilian Alexander;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;4
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;6
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;6
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;7
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;8
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;8
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;6
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;6
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;6
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;8
+Schmidt-Hohenberg;Maximilian Alexander;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;6
+Schmidt-Hohenberg;Maximilian Alexander;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;3
+Schmidt-Hohenberg;Maximilian Alexander;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;5
+Schmidt-Hohenberg;Maximilian Alexander;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;4
+Schmidt-Hohenberg;Maximilian Alexander;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;4
+Schmidt-Hohenberg;Maximilian Alexander;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;4
+Schmidt-Hohenberg;Maximilian Alexander;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;8
+Schmidt-Hohenberg;Maximilian Alexander;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;8
+Schmidt-Hohenberg;Maximilian Alexander;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;6
+Schmidt-Hohenberg;Maximilian Alexander;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;6
+Schmidt-Hohenberg;Maximilian Alexander;Sport;5;;... setzte Technikanweisungen in Übungen um.;7
+Schmidt-Hohenberg;Maximilian Alexander;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;4
+Schmidt-Hohenberg;Maximilian Alexander;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;4
+Schmidt-Hohenberg;Maximilian Alexander;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;4
+Schmidt-Hohenberg;Maximilian Alexander;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;4
+Schmidt-Hohenberg;Maximilian Alexander;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;3
+Schmidt-Hohenberg;Maximilian Alexander;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;2
+Schmidt-Hohenberg;Maximilian Alexander;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;2
+Schmidt-Hohenberg;Maximilian Alexander;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;2
+Schmidt-Hohenberg;Maximilian Alexander;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;3
+Schmidt-Hohenberg;Maximilian Alexander;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;5
+Schmidt-Hohenberg;Maximilian Alexander;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;8
+Schmidt-Hohenberg;Maximilian Alexander;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;8
+Schmidt-Hohenberg;Maximilian Alexander;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;8
+Schmidt-Hohenberg;Maximilian Alexander;Zeugnisbemerkung;;;;Maximilian Alexander wirkte erfolgreich als Streitschlichter mit. -/-
+Haddad;Rania;Stammdaten;;;Klasse;5d
+Haddad;Rania;Stammdaten;;;Rel/Ethik;Ethik
+Haddad;Rania;Stammdaten;;;e (Halbjahr);3
+Haddad;Rania;Stammdaten;;;ue (Halbjahr);0
+Haddad;Rania;Stammdaten;;;versp. (Halbjahr);0
+Haddad;Rania;Stammdaten;;;e (Jahr);6
+Haddad;Rania;Stammdaten;;;ue (Jahr);0
+Haddad;Rania;Stammdaten;;;versp. (Jahr);0
+Haddad;Rania;Stammdaten;;;Notiz (intern);DAZ
+Haddad;Rania;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;5
+Haddad;Rania;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;4
+Haddad;Rania;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;5
+Haddad;Rania;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;4
+Haddad;Rania;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;3
+Haddad;Rania;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;3
+Haddad;Rania;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;5
+Haddad;Rania;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;3
+Haddad;Rania;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;2
+Haddad;Rania;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;3
+Haddad;Rania;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;3
+Haddad;Rania;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;4
+Haddad;Rania;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;2
+Haddad;Rania;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;5
+Haddad;Rania;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;3
+Haddad;Rania;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;3
+Haddad;Rania;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;nf
+Haddad;Rania;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;5
+Haddad;Rania;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;nf
+Haddad;Rania;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;5
+Haddad;Rania;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;nf
+Haddad;Rania;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;3
+Haddad;Rania;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;nf
+Haddad;Rania;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;4
+Haddad;Rania;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;nf
+Haddad;Rania;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;5
+Haddad;Rania;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;nf
+Haddad;Rania;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;3
+Haddad;Rania;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;nf
+Haddad;Rania;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;4
+Haddad;Rania;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;nf
+Haddad;Rania;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;4
+Haddad;Rania;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;nf
+Haddad;Rania;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;nf
+Haddad;Rania;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;nf
+Haddad;Rania;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;nf
+Haddad;Rania;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;5
+Haddad;Rania;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;3
+Haddad;Rania;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;5
+Haddad;Rania;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;5
+Haddad;Rania;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;5
+Haddad;Rania;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";5
+Haddad;Rania;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;5
+Haddad;Rania;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;4
+Haddad;Rania;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;5
+Haddad;Rania;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;4
+Haddad;Rania;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;5
+Haddad;Rania;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;2
+Haddad;Rania;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;5
+Haddad;Rania;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;3
+Haddad;Rania;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;4
+Haddad;Rania;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;3
+Haddad;Rania;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;3
+Haddad;Rania;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;nf
+Haddad;Rania;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;3
+Haddad;Rania;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;nf
+Haddad;Rania;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;4
+Haddad;Rania;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;nf
+Haddad;Rania;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;3
+Haddad;Rania;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;3
+Haddad;Rania;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;5
+Haddad;Rania;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;4
+Haddad;Rania;Sport;5;;... setzte Technikanweisungen in Übungen um.;4
+Haddad;Rania;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;4
+Haddad;Rania;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;3
+Haddad;Rania;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;3
+Haddad;Rania;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;4
+Haddad;Rania;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;4
+Haddad;Rania;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;4
+Haddad;Rania;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;5
+Haddad;Rania;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;5
+Haddad;Rania;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;2
+Haddad;Rania;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;5
+Haddad;Rania;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;5
+Haddad;Rania;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;4
+Haddad;Rania;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;4
+Haddad;Rania;nf-Begründung;1;Deutsch;;Aufgrund der Teilnahme am Eingliederungslehrgang in Deutsch als Zweitsprache war eine kompetenzorientierte Beurteilung nicht in allen Bereichen möglich (siehe Beiblatt).
+Haddad;Rania;Zeugnisbemerkung;;;;1) Aufgrund der Teilnahme am Eingliederungslehrgang in Deutsch als Zweitsprache war eine kompetenzorientierte Beurteilung nicht in allen Bereichen möglich (siehe Beiblatt). -/-
+Kovač;Luka;Stammdaten;;;Klasse;5d
+Kovač;Luka;Stammdaten;;;Rel/Ethik;kath. Religion
+Kovač;Luka;Stammdaten;;;e (Halbjahr);19
+Kovač;Luka;Stammdaten;;;ue (Halbjahr);0
+Kovač;Luka;Stammdaten;;;versp. (Halbjahr);0
+Kovač;Luka;Stammdaten;;;e (Jahr);31
+Kovač;Luka;Stammdaten;;;ue (Jahr);0
+Kovač;Luka;Stammdaten;;;versp. (Jahr);0
+Kovač;Luka;Stammdaten;;;Notiz (intern);längere Krankheit
+Kovač;Luka;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;4
+Kovač;Luka;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;6
+Kovač;Luka;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;6
+Kovač;Luka;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;4
+Kovač;Luka;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;4
+Kovač;Luka;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;5
+Kovač;Luka;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;3
+Kovač;Luka;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;4
+Kovač;Luka;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;6
+Kovač;Luka;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;4
+Kovač;Luka;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;5
+Kovač;Luka;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;6
+Kovač;Luka;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;5
+Kovač;Luka;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;4
+Kovač;Luka;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;4
+Kovač;Luka;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;6
+Kovač;Luka;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;4
+Kovač;Luka;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;5
+Kovač;Luka;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;4
+Kovač;Luka;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;4
+Kovač;Luka;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;6
+Kovač;Luka;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;5
+Kovač;Luka;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;4
+Kovač;Luka;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;5
+Kovač;Luka;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;4
+Kovač;Luka;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;6
+Kovač;Luka;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;4
+Kovač;Luka;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;6
+Kovač;Luka;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;4
+Kovač;Luka;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;4
+Kovač;Luka;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;6
+Kovač;Luka;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;6
+Kovač;Luka;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;6
+Kovač;Luka;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;4
+Kovač;Luka;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;5
+Kovač;Luka;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;nf
+Kovač;Luka;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;4
+Kovač;Luka;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;4
+Kovač;Luka;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;nf
+Kovač;Luka;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;4
+Kovač;Luka;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;5
+Kovač;Luka;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;5
+Kovač;Luka;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";6
+Kovač;Luka;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;6
+Kovač;Luka;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;3
+Kovač;Luka;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;5
+Kovač;Luka;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;nf
+Kovač;Luka;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;5
+Kovač;Luka;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;6
+Kovač;Luka;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;nf
+Kovač;Luka;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;5
+Kovač;Luka;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;5
+Kovač;Luka;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;6
+Kovač;Luka;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;5
+Kovač;Luka;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;5
+Kovač;Luka;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;6
+Kovač;Luka;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;5
+Kovač;Luka;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;6
+Kovač;Luka;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;6
+Kovač;Luka;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;nf 2
+Kovač;Luka;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;nf 2
+Kovač;Luka;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;nf 2
+Kovač;Luka;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;nf 2
+Kovač;Luka;Sport;5;;... setzte Technikanweisungen in Übungen um.;nf 2
+Kovač;Luka;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;4
+Kovač;Luka;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;6
+Kovač;Luka;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;5
+Kovač;Luka;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;5
+Kovač;Luka;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;5
+Kovač;Luka;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;5
+Kovač;Luka;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;6
+Kovač;Luka;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;4
+Kovač;Luka;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;6
+Kovač;Luka;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;4
+Kovač;Luka;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;6
+Kovač;Luka;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;6
+Kovač;Luka;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;6
+Kovač;Luka;nf-Begründung;1;Englisch;;Aufgrund entschuldigter Fehlzeiten war eine kompetenzorientierte Beurteilung nicht in allen Bereichen möglich.
+Kovač;Luka;nf-Begründung;2;Sport;;Aufgrund einer ärztlich attestierten Sportbefreiung war eine Beurteilung im Fach Sport nicht möglich.
+Kovač;Luka;Zeugnisbemerkung;;;;"1) Aufgrund entschuldigter Fehlzeiten war eine kompetenzorientierte Beurteilung nicht in allen Bereichen möglich.
+2) Aufgrund einer ärztlich attestierten Sportbefreiung war eine Beurteilung im Fach Sport nicht möglich. -/-"
+Müller;Jonas;Stammdaten;;;Klasse;5d
+Müller;Jonas;Stammdaten;;;Rel/Ethik;Ethik
+Müller;Jonas;Stammdaten;;;e (Halbjahr);0
+Müller;Jonas;Stammdaten;;;ue (Halbjahr);0
+Müller;Jonas;Stammdaten;;;versp. (Halbjahr);0
+Müller;Jonas;Stammdaten;;;e (Jahr);0
+Müller;Jonas;Stammdaten;;;ue (Jahr);0
+Müller;Jonas;Stammdaten;;;versp. (Jahr);0
+Müller;Jonas;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;8
+Müller;Jonas;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;8
+Müller;Jonas;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;8
+Müller;Jonas;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;8
+Müller;Jonas;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;8
+Müller;Jonas;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;8
+Müller;Jonas;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;8
+Müller;Jonas;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;8
+Müller;Jonas;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;8
+Müller;Jonas;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;8
+Müller;Jonas;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;8
+Müller;Jonas;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;8
+Müller;Jonas;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;8
+Müller;Jonas;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;8
+Müller;Jonas;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;8
+Müller;Jonas;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;8
+Müller;Jonas;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;8
+Müller;Jonas;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;8
+Müller;Jonas;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;8
+Müller;Jonas;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;8
+Müller;Jonas;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;8
+Müller;Jonas;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;8
+Müller;Jonas;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;8
+Müller;Jonas;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;8
+Müller;Jonas;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;8
+Müller;Jonas;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;8
+Müller;Jonas;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;8
+Müller;Jonas;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";8
+Müller;Jonas;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;8
+Müller;Jonas;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;8
+Müller;Jonas;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;8
+Müller;Jonas;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;8
+Müller;Jonas;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;8
+Müller;Jonas;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;8
+Müller;Jonas;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;8
+Müller;Jonas;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;8
+Müller;Jonas;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;8
+Müller;Jonas;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;8
+Müller;Jonas;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;8
+Müller;Jonas;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;8
+Müller;Jonas;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;8
+Müller;Jonas;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;8
+Müller;Jonas;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;8
+Müller;Jonas;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;8
+Müller;Jonas;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;8
+Müller;Jonas;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;8
+Müller;Jonas;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;8
+Müller;Jonas;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;8
+Müller;Jonas;Sport;5;;... setzte Technikanweisungen in Übungen um.;8
+Müller;Jonas;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;8
+Müller;Jonas;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;8
+Müller;Jonas;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;8
+Müller;Jonas;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;8
+Müller;Jonas;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;8
+Müller;Jonas;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;8
+Müller;Jonas;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;8
+Müller;Jonas;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;8
+Müller;Jonas;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;8
+Müller;Jonas;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;8
+Müller;Jonas;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;8
+Müller;Jonas;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;8
+Müller;Jonas;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;8
+Petrova;Anastasia;Stammdaten;;;Klasse;5d
+Petrova;Anastasia;Stammdaten;;;Rel/Ethik;ev. Religion
+Petrova;Anastasia;Stammdaten;;;e (Halbjahr);6
+Petrova;Anastasia;Stammdaten;;;ue (Halbjahr);4
+Petrova;Anastasia;Stammdaten;;;versp. (Halbjahr);2
+Petrova;Anastasia;Stammdaten;;;e (Jahr);12
+Petrova;Anastasia;Stammdaten;;;ue (Jahr);7
+Petrova;Anastasia;Stammdaten;;;versp. (Jahr);4
+Petrova;Anastasia;Stammdaten;;;Notiz (intern);Förderplan
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;1
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;2
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;1
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;1
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;0
+Petrova;Anastasia;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;2
+Petrova;Anastasia;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;0
+Petrova;Anastasia;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;1
+Petrova;Anastasia;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;1
+Petrova;Anastasia;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;2
+Petrova;Anastasia;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;0
+Petrova;Anastasia;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;0
+Petrova;Anastasia;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;2
+Petrova;Anastasia;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;2
+Petrova;Anastasia;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;2
+Petrova;Anastasia;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;0
+Petrova;Anastasia;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;1
+Petrova;Anastasia;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;0
+Petrova;Anastasia;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;0
+Petrova;Anastasia;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;0
+Petrova;Anastasia;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;0
+Petrova;Anastasia;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;1
+Petrova;Anastasia;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;0
+Petrova;Anastasia;Deutsch;Text;;Text statt Tabelle;"Anastasia wird seit dem zweiten Halbjahr nach einem individuellen Förderplan im Fach Deutsch unterrichtet. Sie liest kurze, vertraute Texte langsam, aber zunehmend sicher und kann einfache Fragen dazu mündlich beantworten. Beim Schreiben gelingen ihr kurze Sätze zu Alltagsthemen; sie nutzt dabei eine Wörterliste und Bildkarten.
+
+Im Sprechen und Zuhören beteiligt sie sich in Kleingruppen aktiv, in der ganzen Klasse noch zurückhaltend. Sie profitiert von klaren Strukturen, wiederkehrenden Abläufen und regelmäßiger Rückmeldung.
+
+Empfehlung: Fortsetzung der Förderung im Lesen und Schreiben, Lesepatenschaft und tägliche kurze Leseübungen."
+Petrova;Anastasia;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;0
+Petrova;Anastasia;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;0
+Petrova;Anastasia;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;0
+Petrova;Anastasia;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;2
+Petrova;Anastasia;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;0
+Petrova;Anastasia;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;1
+Petrova;Anastasia;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;1
+Petrova;Anastasia;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;0
+Petrova;Anastasia;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;0
+Petrova;Anastasia;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";3
+Petrova;Anastasia;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;0
+Petrova;Anastasia;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;0
+Petrova;Anastasia;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;2
+Petrova;Anastasia;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;2
+Petrova;Anastasia;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;0
+Petrova;Anastasia;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;0
+Petrova;Anastasia;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;1
+Petrova;Anastasia;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;1
+Petrova;Anastasia;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;1
+Petrova;Anastasia;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;0
+Petrova;Anastasia;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;2
+Petrova;Anastasia;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;0
+Petrova;Anastasia;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;0
+Petrova;Anastasia;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;2
+Petrova;Anastasia;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;1
+Petrova;Anastasia;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;0
+Petrova;Anastasia;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;0
+Petrova;Anastasia;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;2
+Petrova;Anastasia;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;0
+Petrova;Anastasia;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;2
+Petrova;Anastasia;Sport;5;;... setzte Technikanweisungen in Übungen um.;0
+Petrova;Anastasia;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;0
+Petrova;Anastasia;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;1
+Petrova;Anastasia;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;2
+Petrova;Anastasia;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;2
+Petrova;Anastasia;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;0
+Petrova;Anastasia;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;0
+Petrova;Anastasia;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;2
+Petrova;Anastasia;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;0
+Petrova;Anastasia;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;0
+Petrova;Anastasia;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;0
+Petrova;Anastasia;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;0
+Petrova;Anastasia;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;0
+Petrova;Anastasia;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;1
+Weber;Finn;Stammdaten;;;Klasse;5d
+Weber;Finn;Stammdaten;;;Rel/Ethik;Ethik
+Weber;Finn;Stammdaten;;;e (Halbjahr);2
+Weber;Finn;Stammdaten;;;ue (Halbjahr);0
+Weber;Finn;Stammdaten;;;versp. (Halbjahr);0
+Weber;Finn;Stammdaten;;;e (Jahr);5
+Weber;Finn;Stammdaten;;;ue (Jahr);0
+Weber;Finn;Stammdaten;;;versp. (Jahr);1
+Weber;Finn;Stammdaten;;;Notiz (intern);Mathe fehlt noch
+Weber;Finn;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;5
+Weber;Finn;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;5
+Weber;Finn;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;4
+Weber;Finn;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;6
+Weber;Finn;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;6
+Weber;Finn;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;5
+Weber;Finn;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;4
+Weber;Finn;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;6
+Weber;Finn;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;5
+Weber;Finn;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;6
+Weber;Finn;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;4
+Weber;Finn;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;6
+Weber;Finn;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;5
+Weber;Finn;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;5
+Weber;Finn;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;4
+Weber;Finn;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;4
+Weber;Finn;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;6
+Weber;Finn;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;5
+Weber;Finn;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;4
+Weber;Finn;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;6
+Weber;Finn;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;4
+Weber;Finn;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;5
+Weber;Finn;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;5
+Weber;Finn;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;6
+Weber;Finn;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;5
+Weber;Finn;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;5
+Weber;Finn;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;4
+Weber;Finn;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;5
+Weber;Finn;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;6
+Weber;Finn;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;6
+Weber;Finn;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;5
+Weber;Finn;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;5
+Weber;Finn;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;6
+Weber;Finn;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;6
+Weber;Finn;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;5
+Weber;Finn;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;5
+Weber;Finn;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;5
+Weber;Finn;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;6
+Weber;Finn;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;4
+Weber;Finn;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;4
+Weber;Finn;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;6
+Weber;Finn;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";4
+Weber;Finn;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;4
+Weber;Finn;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;6
+Weber;Finn;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;6
+Weber;Finn;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;6
+Weber;Finn;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;4
+Weber;Finn;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;5
+Weber;Finn;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;5
+Weber;Finn;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;4
+Weber;Finn;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;5
+Weber;Finn;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;6
+Weber;Finn;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;5
+Weber;Finn;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;6
+Weber;Finn;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;5
+Weber;Finn;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;4
+Weber;Finn;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;4
+Weber;Finn;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;6
+Weber;Finn;Sport;5;;... setzte Technikanweisungen in Übungen um.;3
+Weber;Finn;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;4
+Weber;Finn;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;6
+Weber;Finn;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;4
+Weber;Finn;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;6
+Weber;Finn;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;4
+Weber;Finn;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;5
+Weber;Finn;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;6
+Weber;Finn;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;6
+Weber;Finn;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;6
+Weber;Finn;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;3
+Weber;Finn;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;7
+Weber;Finn;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;5
+Osei;Ama;Stammdaten;;;Klasse;5d
+Osei;Ama;Stammdaten;;;Rel/Ethik;ev. Religion
+Osei;Ama;Stammdaten;;;e (Halbjahr);4
+Osei;Ama;Stammdaten;;;ue (Halbjahr);0
+Osei;Ama;Stammdaten;;;versp. (Halbjahr);0
+Osei;Ama;Stammdaten;;;e (Jahr);7
+Osei;Ama;Stammdaten;;;ue (Jahr);0
+Osei;Ama;Stammdaten;;;versp. (Jahr);0
+Osei;Ama;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;6
+Osei;Ama;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;5
+Osei;Ama;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;6
+Osei;Ama;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;6
+Osei;Ama;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;3
+Osei;Ama;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;4
+Osei;Ama;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;6
+Osei;Ama;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;6
+Osei;Ama;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;4
+Osei;Ama;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;4
+Osei;Ama;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;4
+Osei;Ama;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;5
+Osei;Ama;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;6
+Osei;Ama;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;6
+Osei;Ama;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;4
+Osei;Ama;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;7
+Osei;Ama;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;5
+Osei;Ama;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;5
+Osei;Ama;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;6
+Osei;Ama;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;6
+Osei;Ama;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;5
+Osei;Ama;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;7
+Osei;Ama;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;5
+Osei;Ama;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;6
+Osei;Ama;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;5
+Osei;Ama;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;6
+Osei;Ama;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;4
+Osei;Ama;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;6
+Osei;Ama;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;5
+Osei;Ama;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;6
+Osei;Ama;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;5
+Osei;Ama;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;4
+Osei;Ama;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;3
+Osei;Ama;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;4
+Osei;Ama;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;5
+Osei;Ama;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;5
+Osei;Ama;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;4
+Osei;Ama;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;6
+Osei;Ama;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;5
+Osei;Ama;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;5
+Osei;Ama;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;4
+Osei;Ama;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;5
+Osei;Ama;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";7
+Osei;Ama;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;6
+Osei;Ama;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;6
+Osei;Ama;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;3
+Osei;Ama;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;4
+Osei;Ama;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;5
+Osei;Ama;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;5
+Osei;Ama;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;4
+Osei;Ama;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;7
+Osei;Ama;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;4
+Osei;Ama;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;6
+Osei;Ama;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;4
+Osei;Ama;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;4
+Osei;Ama;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;4
+Osei;Ama;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;5
+Osei;Ama;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;6
+Osei;Ama;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;5
+Osei;Ama;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;4
+Osei;Ama;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;5
+Osei;Ama;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;4
+Osei;Ama;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;4
+Osei;Ama;Sport;5;;... setzte Technikanweisungen in Übungen um.;6
+Osei;Ama;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;3
+Osei;Ama;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;4
+Osei;Ama;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;5
+Osei;Ama;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;6
+Osei;Ama;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;6
+Osei;Ama;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;6
+Osei;Ama;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;7
+Osei;Ama;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;4
+Osei;Ama;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;4
+Osei;Ama;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;4
+Osei;Ama;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;4
+Osei;Ama;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;nf
+Osei;Ama;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;5
+Fischer;Mia;Stammdaten;;;Klasse;5d
+Fischer;Mia;Stammdaten;;;Rel/Ethik;Ethik
+Fischer;Mia;Stammdaten;;;e (Halbjahr);3
+Fischer;Mia;Stammdaten;;;ue (Halbjahr);0
+Fischer;Mia;Stammdaten;;;versp. (Halbjahr);0
+Fischer;Mia;Stammdaten;;;e (Jahr);5
+Fischer;Mia;Stammdaten;;;ue (Jahr);0
+Fischer;Mia;Stammdaten;;;versp. (Jahr);0
+Fischer;Mia;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;0
+Fischer;Mia;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;1
+Fischer;Mia;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;2
+Fischer;Mia;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;3
+Fischer;Mia;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;4
+Fischer;Mia;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;5
+Fischer;Mia;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;6
+Fischer;Mia;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;7
+Fischer;Mia;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;8
+Fischer;Mia;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;0
+Fischer;Mia;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;1
+Fischer;Mia;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;2
+Fischer;Mia;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;3
+Fischer;Mia;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;4
+Fischer;Mia;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;5
+Fischer;Mia;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;6
+Fischer;Mia;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;2
+Fischer;Mia;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;3
+Fischer;Mia;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;4
+Fischer;Mia;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;5
+Fischer;Mia;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;3
+Fischer;Mia;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;4
+Fischer;Mia;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;5
+Fischer;Mia;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;6
+Fischer;Mia;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;7
+Fischer;Mia;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;8
+Fischer;Mia;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;0
+Fischer;Mia;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;1
+Fischer;Mia;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;2
+Fischer;Mia;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;3
+Fischer;Mia;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;4
+Fischer;Mia;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;5
+Fischer;Mia;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;4
+Fischer;Mia;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;5
+Fischer;Mia;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;6
+Fischer;Mia;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;7
+Fischer;Mia;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;8
+Fischer;Mia;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;0
+Fischer;Mia;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;1
+Fischer;Mia;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;2
+Fischer;Mia;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;3
+Fischer;Mia;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";4
+Fischer;Mia;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;5
+Fischer;Mia;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;5
+Fischer;Mia;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;6
+Fischer;Mia;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;7
+Fischer;Mia;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;8
+Fischer;Mia;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;0
+Fischer;Mia;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;1
+Fischer;Mia;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;2
+Fischer;Mia;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;3
+Fischer;Mia;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;4
+Fischer;Mia;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;5
+Fischer;Mia;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;6
+Fischer;Mia;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;7
+Fischer;Mia;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;8
+Fischer;Mia;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;0
+Fischer;Mia;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;1
+Fischer;Mia;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;7
+Fischer;Mia;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;8
+Fischer;Mia;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;0
+Fischer;Mia;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;1
+Fischer;Mia;Sport;5;;... setzte Technikanweisungen in Übungen um.;2
+Fischer;Mia;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;8
+Fischer;Mia;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;0
+Fischer;Mia;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;1
+Fischer;Mia;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;2
+Fischer;Mia;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;3
+Fischer;Mia;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;0
+Fischer;Mia;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;1
+Fischer;Mia;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;2
+Fischer;Mia;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;3
+Fischer;Mia;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;4
+Fischer;Mia;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;1
+Fischer;Mia;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;2
+Fischer;Mia;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;3
+Rossi;Giulia;Stammdaten;;;Klasse;5d
+Rossi;Giulia;Stammdaten;;;Rel/Ethik;kath. Religion
+Rossi;Giulia;Stammdaten;;;e (Halbjahr);2
+Rossi;Giulia;Stammdaten;;;ue (Halbjahr);0
+Rossi;Giulia;Stammdaten;;;versp. (Halbjahr);0
+Rossi;Giulia;Stammdaten;;;e (Jahr);4
+Rossi;Giulia;Stammdaten;;;ue (Jahr);0
+Rossi;Giulia;Stammdaten;;;versp. (Jahr);0
+Rossi;Giulia;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;7
+Rossi;Giulia;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;7
+Rossi;Giulia;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;5
+Rossi;Giulia;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;7
+Rossi;Giulia;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;6
+Rossi;Giulia;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;6
+Rossi;Giulia;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;7
+Rossi;Giulia;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;8
+Rossi;Giulia;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;5
+Rossi;Giulia;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;5
+Rossi;Giulia;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;6
+Rossi;Giulia;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;5
+Rossi;Giulia;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;5
+Rossi;Giulia;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;6
+Rossi;Giulia;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;5
+Rossi;Giulia;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;ng
+Rossi;Giulia;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;4
+Rossi;Giulia;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;5
+Rossi;Giulia;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;6
+Rossi;Giulia;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;6
+Rossi;Giulia;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;ng
+Rossi;Giulia;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;5
+Rossi;Giulia;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;5
+Rossi;Giulia;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;5
+Rossi;Giulia;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;5
+Rossi;Giulia;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;6
+Rossi;Giulia;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;6
+Rossi;Giulia;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;6
+Rossi;Giulia;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;8
+Rossi;Giulia;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;6
+Rossi;Giulia;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;6
+Rossi;Giulia;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;7
+Rossi;Giulia;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;ng
+Rossi;Giulia;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;6
+Rossi;Giulia;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;5
+Rossi;Giulia;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;5
+Rossi;Giulia;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;7
+Rossi;Giulia;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;5
+Rossi;Giulia;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;5
+Rossi;Giulia;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;7
+Rossi;Giulia;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;5
+Rossi;Giulia;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;5
+Rossi;Giulia;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";6
+Rossi;Giulia;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;ng
+Rossi;Giulia;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;5
+Rossi;Giulia;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;6
+Rossi;Giulia;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;7
+Rossi;Giulia;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;6
+Rossi;Giulia;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;8
+Rossi;Giulia;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;7
+Rossi;Giulia;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;5
+Rossi;Giulia;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;8
+Rossi;Giulia;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;5
+Rossi;Giulia;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;ng
+Rossi;Giulia;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;5
+Rossi;Giulia;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;6
+Rossi;Giulia;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;6
+Rossi;Giulia;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;5
+Rossi;Giulia;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;ng
+Rossi;Giulia;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;6
+Rossi;Giulia;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;7
+Rossi;Giulia;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;5
+Rossi;Giulia;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;5
+Rossi;Giulia;Sport;5;;... setzte Technikanweisungen in Übungen um.;ng
+Rossi;Giulia;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;7
+Rossi;Giulia;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;7
+Rossi;Giulia;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;7
+Rossi;Giulia;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;5
+Rossi;Giulia;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;ng
+Rossi;Giulia;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;6
+Rossi;Giulia;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;ng
+Rossi;Giulia;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;7
+Rossi;Giulia;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;ng
+Rossi;Giulia;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;ng
+Rossi;Giulia;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;6
+Rossi;Giulia;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;ng
+Rossi;Giulia;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;ng
+Hoffmann;Paul;Stammdaten;;;Klasse;5d
+Hoffmann;Paul;Stammdaten;;;Rel/Ethik;Ethik
+Hoffmann;Paul;Stammdaten;;;e (Halbjahr);11
+Hoffmann;Paul;Stammdaten;;;ue (Halbjahr);6
+Hoffmann;Paul;Stammdaten;;;versp. (Halbjahr);9
+Hoffmann;Paul;Stammdaten;;;e (Jahr);20
+Hoffmann;Paul;Stammdaten;;;ue (Jahr);12
+Hoffmann;Paul;Stammdaten;;;versp. (Jahr);15
+Hoffmann;Paul;Stammdaten;;;Notiz (intern);GTS, häufig verspätet
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;5
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;7
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;4
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;6
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;5
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;5
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;6
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;5
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;ng
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;4
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;4
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;4
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;6
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;4
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;6
+Hoffmann;Paul;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;4
+Hoffmann;Paul;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;5
+Hoffmann;Paul;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;6
+Hoffmann;Paul;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;4
+Hoffmann;Paul;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;5
+Hoffmann;Paul;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;5
+Hoffmann;Paul;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;6
+Hoffmann;Paul;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;4
+Hoffmann;Paul;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;6
+Hoffmann;Paul;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;4
+Hoffmann;Paul;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;5
+Hoffmann;Paul;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;6
+Hoffmann;Paul;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;5
+Hoffmann;Paul;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;6
+Hoffmann;Paul;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;4
+Hoffmann;Paul;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;6
+Hoffmann;Paul;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;6
+Hoffmann;Paul;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;4
+Hoffmann;Paul;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;6
+Hoffmann;Paul;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;4
+Hoffmann;Paul;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;5
+Hoffmann;Paul;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;5
+Hoffmann;Paul;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;6
+Hoffmann;Paul;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;6
+Hoffmann;Paul;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;4
+Hoffmann;Paul;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;5
+Hoffmann;Paul;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";4
+Hoffmann;Paul;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;6
+Hoffmann;Paul;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;5
+Hoffmann;Paul;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;3
+Hoffmann;Paul;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;5
+Hoffmann;Paul;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;6
+Hoffmann;Paul;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;5
+Hoffmann;Paul;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;5
+Hoffmann;Paul;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;5
+Hoffmann;Paul;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;5
+Hoffmann;Paul;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;7
+Hoffmann;Paul;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;5
+Hoffmann;Paul;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;5
+Hoffmann;Paul;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;4
+Hoffmann;Paul;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;4
+Hoffmann;Paul;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;4
+Hoffmann;Paul;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;5
+Hoffmann;Paul;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;5
+Hoffmann;Paul;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;4
+Hoffmann;Paul;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;5
+Hoffmann;Paul;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;7
+Hoffmann;Paul;Sport;5;;... setzte Technikanweisungen in Übungen um.;6
+Hoffmann;Paul;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;5
+Hoffmann;Paul;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;6
+Hoffmann;Paul;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;4
+Hoffmann;Paul;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;5
+Hoffmann;Paul;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;4
+Hoffmann;Paul;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;4
+Hoffmann;Paul;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;6
+Hoffmann;Paul;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;4
+Hoffmann;Paul;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;5
+Hoffmann;Paul;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;6
+Hoffmann;Paul;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;5
+Hoffmann;Paul;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;6
+Hoffmann;Paul;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;3
+Hoffmann;Paul;Zeugnisbemerkung;;;;Paul besuchte die Ganztagsschule. -/-
+Al-Sayed;Omar;Stammdaten;;;Klasse;5d
+Al-Sayed;Omar;Stammdaten;;;Rel/Ethik;Ethik
+Al-Sayed;Omar;Stammdaten;;;e (Halbjahr);7
+Al-Sayed;Omar;Stammdaten;;;ue (Halbjahr);0
+Al-Sayed;Omar;Stammdaten;;;versp. (Halbjahr);0
+Al-Sayed;Omar;Stammdaten;;;e (Jahr);10
+Al-Sayed;Omar;Stammdaten;;;ue (Jahr);0
+Al-Sayed;Omar;Stammdaten;;;versp. (Jahr);0
+Al-Sayed;Omar;Stammdaten;;;Notiz (intern);Seiteneinsteiger, LRS
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;4
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;5
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;4
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;4
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;5
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;5
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;5
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;2
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;3
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;5
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;4
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;3
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;4
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;5
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;3
+Al-Sayed;Omar;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;5
+Al-Sayed;Omar;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;4
+Al-Sayed;Omar;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;3
+Al-Sayed;Omar;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;4
+Al-Sayed;Omar;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;4
+Al-Sayed;Omar;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;nf 2
+Al-Sayed;Omar;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;nf 2
+Al-Sayed;Omar;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;nf 2
+Al-Sayed;Omar;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;3
+Al-Sayed;Omar;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;3
+Al-Sayed;Omar;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;5
+Al-Sayed;Omar;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;5
+Al-Sayed;Omar;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;3
+Al-Sayed;Omar;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;5
+Al-Sayed;Omar;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;4
+Al-Sayed;Omar;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;5
+Al-Sayed;Omar;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;4
+Al-Sayed;Omar;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;nf
+Al-Sayed;Omar;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;nf
+Al-Sayed;Omar;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;nf
+Al-Sayed;Omar;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;4
+Al-Sayed;Omar;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;4
+Al-Sayed;Omar;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;5
+Al-Sayed;Omar;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;4
+Al-Sayed;Omar;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;5
+Al-Sayed;Omar;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;2
+Al-Sayed;Omar;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";5
+Al-Sayed;Omar;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;4
+Al-Sayed;Omar;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;5
+Al-Sayed;Omar;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;5
+Al-Sayed;Omar;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;5
+Al-Sayed;Omar;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;5
+Al-Sayed;Omar;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;3
+Al-Sayed;Omar;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;5
+Al-Sayed;Omar;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;3
+Al-Sayed;Omar;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;3
+Al-Sayed;Omar;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;3
+Al-Sayed;Omar;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;4
+Al-Sayed;Omar;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;nf
+Al-Sayed;Omar;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;nf
+Al-Sayed;Omar;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;nf
+Al-Sayed;Omar;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;3
+Al-Sayed;Omar;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;2
+Al-Sayed;Omar;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;nf 3
+Al-Sayed;Omar;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;5
+Al-Sayed;Omar;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;3
+Al-Sayed;Omar;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;5
+Al-Sayed;Omar;Sport;5;;... setzte Technikanweisungen in Übungen um.;5
+Al-Sayed;Omar;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;5
+Al-Sayed;Omar;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;4
+Al-Sayed;Omar;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;4
+Al-Sayed;Omar;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;2
+Al-Sayed;Omar;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;4
+Al-Sayed;Omar;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;5
+Al-Sayed;Omar;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;3
+Al-Sayed;Omar;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;4
+Al-Sayed;Omar;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;4
+Al-Sayed;Omar;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;4
+Al-Sayed;Omar;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;3
+Al-Sayed;Omar;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;3
+Al-Sayed;Omar;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;4
+Al-Sayed;Omar;nf-Begründung;1;Englisch;;Aufgrund des Eintritts in die Klasse während des Schuljahres war eine kompetenzorientierte Beurteilung nicht in allen Bereichen möglich.
+Al-Sayed;Omar;nf-Begründung;2;Deutsch;;Aufgrund einer Lese-Rechtschreib-Schwäche wurde die Beurteilung der Rechtschreibung ausgesetzt.
+Al-Sayed;Omar;nf-Begründung;3;Sport;;Aufgrund einer ärztlich attestierten Sportbefreiung war eine Beurteilung im Fach Sport nicht möglich.
+Al-Sayed;Omar;Zeugnisbemerkung;;;;"1) Aufgrund des Eintritts in die Klasse während des Schuljahres war eine kompetenzorientierte Beurteilung nicht in allen Bereichen möglich.
+2) Aufgrund einer Lese-Rechtschreib-Schwäche wurde die Beurteilung der Rechtschreibung ausgesetzt.
+3) Aufgrund einer ärztlich attestierten Sportbefreiung war eine Beurteilung im Fach Sport nicht möglich. -/-"
+Wagner;Sophie;Stammdaten;;;Klasse;5d
+Wagner;Sophie;Stammdaten;;;Rel/Ethik;ev. Religion
+Wagner;Sophie;Stammdaten;;;e (Halbjahr);3
+Wagner;Sophie;Stammdaten;;;ue (Halbjahr);0
+Wagner;Sophie;Stammdaten;;;versp. (Halbjahr);0
+Wagner;Sophie;Stammdaten;;;e (Jahr);6
+Wagner;Sophie;Stammdaten;;;ue (Jahr);0
+Wagner;Sophie;Stammdaten;;;versp. (Jahr);0
+Wagner;Sophie;Stammdaten;;;Notiz (intern);LRS
+Wagner;Sophie;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;5
+Wagner;Sophie;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;4
+Wagner;Sophie;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;6
+Wagner;Sophie;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;5
+Wagner;Sophie;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;6
+Wagner;Sophie;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;4
+Wagner;Sophie;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;6
+Wagner;Sophie;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;4
+Wagner;Sophie;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;5
+Wagner;Sophie;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;6
+Wagner;Sophie;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;6
+Wagner;Sophie;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;4
+Wagner;Sophie;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;6
+Wagner;Sophie;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;4
+Wagner;Sophie;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;5
+Wagner;Sophie;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;6
+Wagner;Sophie;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;6
+Wagner;Sophie;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;4
+Wagner;Sophie;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;6
+Wagner;Sophie;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;6
+Wagner;Sophie;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;4
+Wagner;Sophie;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;nf
+Wagner;Sophie;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;nf
+Wagner;Sophie;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;nf
+Wagner;Sophie;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;7
+Wagner;Sophie;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;5
+Wagner;Sophie;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;7
+Wagner;Sophie;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;5
+Wagner;Sophie;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;6
+Wagner;Sophie;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;6
+Wagner;Sophie;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;6
+Wagner;Sophie;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;4
+Wagner;Sophie;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;6
+Wagner;Sophie;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;5
+Wagner;Sophie;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;6
+Wagner;Sophie;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;5
+Wagner;Sophie;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;6
+Wagner;Sophie;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;5
+Wagner;Sophie;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;5
+Wagner;Sophie;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;4
+Wagner;Sophie;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;6
+Wagner;Sophie;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;5
+Wagner;Sophie;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";4
+Wagner;Sophie;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;4
+Wagner;Sophie;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;4
+Wagner;Sophie;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;5
+Wagner;Sophie;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;6
+Wagner;Sophie;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;4
+Wagner;Sophie;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;4
+Wagner;Sophie;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;4
+Wagner;Sophie;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;6
+Wagner;Sophie;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;5
+Wagner;Sophie;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;4
+Wagner;Sophie;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;6
+Wagner;Sophie;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;5
+Wagner;Sophie;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;5
+Wagner;Sophie;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;5
+Wagner;Sophie;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;6
+Wagner;Sophie;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;4
+Wagner;Sophie;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;3
+Wagner;Sophie;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;5
+Wagner;Sophie;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;6
+Wagner;Sophie;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;6
+Wagner;Sophie;Sport;5;;... setzte Technikanweisungen in Übungen um.;4
+Wagner;Sophie;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;6
+Wagner;Sophie;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;4
+Wagner;Sophie;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;6
+Wagner;Sophie;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;5
+Wagner;Sophie;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;4
+Wagner;Sophie;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;5
+Wagner;Sophie;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;6
+Wagner;Sophie;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;4
+Wagner;Sophie;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;4
+Wagner;Sophie;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;4
+Wagner;Sophie;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;5
+Wagner;Sophie;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;6
+Wagner;Sophie;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;7
+Wagner;Sophie;nf-Begründung;1;Deutsch;;Aufgrund einer Lese-Rechtschreib-Schwäche wurde die Beurteilung der Rechtschreibung ausgesetzt.
+Wagner;Sophie;Zeugnisbemerkung;;;;"1) Aufgrund einer Lese-Rechtschreib-Schwäche wurde die Beurteilung der Rechtschreibung ausgesetzt.
+Sophie nahm an der LRS-Förderung teil. -/-"
+Lindqvist;Elin;Stammdaten;;;Klasse;5d
+Lindqvist;Elin;Stammdaten;;;Rel/Ethik;Ethik
+Lindqvist;Elin;Stammdaten;;;e (Halbjahr);1
+Lindqvist;Elin;Stammdaten;;;ue (Halbjahr);0
+Lindqvist;Elin;Stammdaten;;;versp. (Halbjahr);0
+Lindqvist;Elin;Stammdaten;;;e (Jahr);2
+Lindqvist;Elin;Stammdaten;;;ue (Jahr);0
+Lindqvist;Elin;Stammdaten;;;versp. (Jahr);0
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;8
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;5
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;5
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;8
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;5
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;5
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;6
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;5
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;ng
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;5
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;7
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;6
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;6
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;7
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;8
+Lindqvist;Elin;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;8
+Lindqvist;Elin;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;7
+Lindqvist;Elin;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;7
+Lindqvist;Elin;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;6
+Lindqvist;Elin;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;6
+Lindqvist;Elin;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;6
+Lindqvist;Elin;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;6
+Lindqvist;Elin;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;5
+Lindqvist;Elin;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;7
+Lindqvist;Elin;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;6
+Lindqvist;Elin;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;6
+Lindqvist;Elin;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;6
+Lindqvist;Elin;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;6
+Lindqvist;Elin;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;6
+Lindqvist;Elin;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;7
+Lindqvist;Elin;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;7
+Lindqvist;Elin;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;5
+Lindqvist;Elin;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;8
+Lindqvist;Elin;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;8
+Lindqvist;Elin;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;8
+Lindqvist;Elin;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;5
+Lindqvist;Elin;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;7
+Lindqvist;Elin;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;7
+Lindqvist;Elin;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;8
+Lindqvist;Elin;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;7
+Lindqvist;Elin;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;8
+Lindqvist;Elin;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";7
+Lindqvist;Elin;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;6
+Lindqvist;Elin;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;7
+Lindqvist;Elin;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;7
+Lindqvist;Elin;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;7
+Lindqvist;Elin;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;7
+Lindqvist;Elin;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;7
+Lindqvist;Elin;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;8
+Lindqvist;Elin;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;5
+Lindqvist;Elin;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;5
+Lindqvist;Elin;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;8
+Lindqvist;Elin;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;5
+Lindqvist;Elin;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;7
+Lindqvist;Elin;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;7
+Lindqvist;Elin;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;6
+Lindqvist;Elin;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;7
+Lindqvist;Elin;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;7
+Lindqvist;Elin;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;5
+Lindqvist;Elin;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;7
+Lindqvist;Elin;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;7
+Lindqvist;Elin;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;8
+Lindqvist;Elin;Sport;5;;... setzte Technikanweisungen in Übungen um.;7
+Lindqvist;Elin;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;5
+Lindqvist;Elin;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;7
+Lindqvist;Elin;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;7
+Lindqvist;Elin;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;6
+Lindqvist;Elin;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;6
+Lindqvist;Elin;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;7
+Lindqvist;Elin;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;5
+Lindqvist;Elin;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;7
+Lindqvist;Elin;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;7
+Lindqvist;Elin;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;8
+Lindqvist;Elin;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;7
+Lindqvist;Elin;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;5
+Lindqvist;Elin;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;7
+;;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und hilfsbereit gegenüber Mitschülerinnen und Mitschülern.;
+;;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;… verhielt sich Erwachsenen gegenüber respektvoll und angemessen.;
+;;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... arbeitete in Partner- und Gruppenarbeiten aktiv und kooperativ mit.;
+;;Sozial- und Arbeitsverhalten;4;Verantwortungsbereitschaft;... hielt vereinbarte Regeln ein.;
+;;Sozial- und Arbeitsverhalten;5;Verantwortungsbereitschaft;... ging sorgfältig mit einen und fremden Sachen um.;
+;;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft;... engagierte sich innerhalb der Klassengemeinschaft.;
+;;Sozial- und Arbeitsverhalten;7;Kommunikations- und Konfliktfähigkeit;… drückte sich angemessen und rücksichtsvoll aus.;
+;;Sozial- und Arbeitsverhalten;8;Kommunikations- und Konfliktfähigkeit;… erkannte eigenes Fehlverhalten, dachte darüber nach und suchte nach Lösungen.;
+;;Sozial- und Arbeitsverhalten;9;Lern- und Arbeitsverhalten;... verfolgte den Unterricht aufmerksam und beteiligte sich.;
+;;Sozial- und Arbeitsverhalten;10;Lern- und Arbeitsverhalten;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;
+;;Sozial- und Arbeitsverhalten;11;Lern- und Arbeitsverhalten;... arbeitete konzentriert und gab auch bei schwierigen oder weniger beliebten Aufgaben nicht auf.;
+;;Sozial- und Arbeitsverhalten;12;Lern- und Arbeitsverhalten;... setzte sich Ziele und gestaltete den eigenen Lernprozess zu-nehmend selbstständig.;
+;;Sozial- und Arbeitsverhalten;13;Zuverlässigkeit und Sorgfalt;... kam pünktlich zu den Unterrichtsstunden.;
+;;Sozial- und Arbeitsverhalten;14;Zuverlässigkeit und Sorgfalt;... hatte die Arbeitsmaterialien vollständig.;
+;;Sozial- und Arbeitsverhalten;15;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge sorgfältig und führte Hefte und Mappen nach den Vorgaben.;
+;;Sozial- und Arbeitsverhalten;16;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;
+;;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;
+;;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;
+;;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;
+;;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;
+;;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;
+;;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;
+;;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;
+;;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;
+;;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;
+;;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;
+;;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;
+;;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;
+;;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;
+;;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;
+;;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;
+;;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;
+;;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;
+;;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;
+;;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;
+;;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;
+;;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten und u.a.).;
+;;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;
+;;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;
+;;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;
+;;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;
+;;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;
+;;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;
+;;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;
+;;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;
+;;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;
+;;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";
+;;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;
+;;Mathematik;1;Daten und Zufall;... las Informationen aus verschiedenen Schaubildern ab und stellte sie dar.;
+;;Mathematik;2;Natürliche Zahlen;... konnte große natürliche Zahlen lesen, schreiben und schätzen.;
+;;Mathematik;3;Natürliche Zahlen;... ordnete, rundete und veranschaulichte natürliche Zahlen mithilfe von Stellenwerttafeln und Zahlenstrahl.;
+;;Mathematik;4;Rechnen mit natürlichen Zahlen;... rechnete im Kopf und erkannte Rechenvorteile.;
+;;Mathematik;5;Rechnen mit natürlichen Zahlen;... führte Überschlagsrechnungen durch.;
+;;Mathematik;6;Rechnen mit natürlichen Zahlen;... erkannte Rechenvorteile und nutzte Rechengesetze.;
+;;Mathematik;7;Rechnen mit natürlichen Zahlen;... lernte mathematische Fachbegriffe kennen und wandte sie an.;
+;;Mathematik;8;Geometrie;... konnte mit geometrischen Grundbegriffen, dem Koordinatensystem und ebenen Figuren umgehen.;
+;;Mathematik;9;Geometrie;... schätzte, maß und zeichnete Winkel und ordnete sie ein.;
+;;Mathematik;10;Geometrie;... zeichnete Kreise mit Mittelpunkt, Radius und Durchmesser.;
+;;Gesellschaftslehre;1;;... konnte sich im Raum (z.B. mit Hilfe von Kompass, Plan...) orientieren.;
+;;Gesellschaftslehre;2;;... nahm an schulinternen Wahlen teil und konnte deren Bedeutung im Sinne der Demokratie einschätzen.;
+;;Gesellschaftslehre;3;;... erkannte Konflikte in der Schule und entwickelte Lösungsansätze.;
+;;Gesellschaftslehre;4;;... recherchierte über Länder sowie Kulturen und präsentierte die Ergebnisse.;
+;;Gesellschaftslehre;5;;... kannte eigene Rechte und ordnete sie Fallbeispielen passend zu.;
+;;Sport;1;;... bezog andere Schülerinnen und Schüler im Spiel mit ein.;
+;;Sport;2;;... ging angemessen mit Sieg und Niederlage um.;
+;;Sport;3;;... setzte die erlernte Wurftechnik mit verschiedenen Bällen um.;
+;;Sport;4;;... konnte in einer vorgegebenen Zeit ausdauernd laufen.;
+;;Sport;5;;... setzte Technikanweisungen in Übungen um.;
+;;Musik;1;;... entdeckte und experimentierte mit der eigenen Stimme.;
+;;Musik;2;;... beschrieb Lieder aus unterschiedlichen Kulturen und Ländern und erkannte die Vielfalt musikalischer Ausdrucksformen.;
+;;Musik;3;;... experimentierte mit verschiedenen Klangquellen und kreierte eine Klanggeschichte.;
+;;Musik;4;;... setzte die Abbildung einfacher musikalischer Strukturen in freier Bewegung um.;
+;;Musik;5;;... beschrieb unterschiedliche Instrumente und ordnete diese den Instrumentenfamilien zu.;
+;;Bildende Kunst;1;;... setzte Techniken für Konturen, Muster und deckende Farben kreativ ein.;
+;;Bildende Kunst;2;;... experimentierte mit Wasserfarben für deckende Farbaufträge und -verläufe.;
+;;Bildende Kunst;3;;... konnte den Farbkreis erklären und Primär-, Sekundär- sowie Komplementärfarben brennen und anwenden.;
+;;Bildende Kunst;4;;... experimentierte mit verschiedenen Drucktechniken.;
+;;Bildende Kunst;5;;... wendete Techniken wie Schneiden, Kleben und Falten bei der Arbeit mit Papier und Pappe an.;
+;;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;
+;;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;
+;;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;

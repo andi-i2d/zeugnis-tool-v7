@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeugnis-Generator V7 · Innovation2Didactics</title>
+<link rel="icon" href="__I2DLOGO__">
+<style>
+  :root { --bg:#f0f4f4; --card:#fff; --ink:#1d2330; --muted:#5d6676; --line:#dde1e8; --accent:#245A89; --i2d:#E85A24; --i2d-hell:#FC6933; --teal:#4D888E; --teal-hell:#e3f0ef; --err:#b3261e; --warn:#a76a00; --blue:#5B9BD5; }
+  * { box-sizing: border-box; }
+  [hidden] { display:none !important; }
+  #excelName { flex:1 1 0; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 "Segoe UI", system-ui, sans-serif; }
+  header.top { background:#fff; border-bottom:3px solid transparent; border-image:linear-gradient(90deg,#FC6933,#8fb79a 45%,#4D888E 65%,#245A89) 1; padding:10px 16px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; position:sticky; top:0; z-index:5; }
+  header.top h1 { font-size:17px; margin:0 12px 0 0; }
+  .brand { display:flex; align-items:center; gap:10px; margin-right:12px; text-decoration:none; color:inherit; }
+  .brand img { width:34px; height:34px; display:block; }
+  .brand h1 { margin:0; line-height:1.1; }
+  .brand small { display:block; font-size:11.5px; font-weight:400; color:var(--muted); letter-spacing:.2px; }
+  .brand small b { color:var(--i2d); font-weight:600; }
+  .hero { max-width:560px; margin:24px auto 0; aspect-ratio:2067/640; border-radius:14px; background:#eef4f3 url("__I2DBANNER__") center/cover no-repeat; box-shadow:0 2px 12px rgba(36,90,137,.15); }
+  .hero + .drop { margin-top:16px; }
+  .credit { text-align:center; font-size:12px; color:var(--muted); margin:-24px 0 30px; }
+  .credit a { color:var(--accent); text-decoration:none; } .credit a:hover { text-decoration:underline; }
+  .btn:hover:not(:disabled) { border-color:var(--teal); }
+  .btn { font:inherit; border:1px solid var(--line); background:#fff; border-radius:7px; padding:6px 12px; cursor:pointer; }
+  .btn.primary { background:var(--i2d); color:#fff; border-color:var(--i2d); font-weight:600; }
+  .btn.primary:hover:not(:disabled) { background:#d24c19; border-color:#d24c19; }
+  .btn:disabled { opacity:.45; cursor:not-allowed; }
+  .file { display:inline-flex; align-items:center; gap:8px; }
+  .file input { display:none; }
+  .muted { color:var(--muted); font-size:12.5px; }
+  .layout { display:grid; grid-template-columns: 270px 1fr 300px; gap:12px; padding:12px; align-items:start; }
+  @media (max-width: 1100px) { .layout { grid-template-columns: 1fr; } }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; }
+  .panel h2 { font-size:14px; margin:0 0 8px; }
+  .slist { max-height: calc(100vh - 170px); overflow:auto; }
+  .slist .it { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:6px; cursor:pointer; }
+  .slist .it:hover { background:#f2f8f7; }
+  .slist .it.sel { background:var(--teal-hell); box-shadow:inset 3px 0 0 var(--i2d); font-weight:600; }
+  .slist .it .tag { margin-left:auto; font-size:11px; color:var(--muted); }
+  .preview { overflow:auto; max-height: calc(100vh - 90px); display:flex; flex-direction:column; align-items:center; gap:12px; padding-bottom:20px; }
+  .preview .page { flex-shrink:0; zoom:.78; box-shadow:0 2px 10px rgba(0,0,0,.15); }
+  .side { position:sticky; top:62px; display:flex; flex-direction:column; gap:12px; max-height: calc(100vh - 80px); overflow:auto; }
+  .side label { display:block; margin:4px 0; }
+  .side textarea { width:100%; min-height:90px; font:inherit; border:1px solid var(--line); border-radius:6px; padding:6px; }
+  .side input[type=text], .side select { width:100%; font:inherit; padding:4px 6px; border:1px solid var(--line); border-radius:6px; }
+  .fl label { display:flex; gap:6px; align-items:center; }
+  .fl .leer { color:var(--muted); font-size:12px; }
+  .msgs { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; font-size:12.5px; }
+  .msgs li { padding:3px 0 3px 16px; position:relative; border-bottom:1px solid #f0f2f5; }
+  .msgs li::before { position:absolute; left:0; font-weight:700; }
+  .msgs li.error::before { content:"✕"; color:var(--err); } .msgs li.warn::before { content:"!"; color:var(--warn); } .msgs li.info::before { content:"i"; color:var(--accent); }
+  details summary { cursor:pointer; font-weight:600; }
+  .btable { width:100%; border-collapse:collapse; font-size:12.5px; }
+  .btable td { padding:2px 4px; border-bottom:1px solid #f0f2f5; vertical-align:middle; }
+  .btable input { width:100%; font:inherit; border:1px solid var(--line); border-radius:4px; padding:2px 4px; }
+  .empty { padding:60px 20px; text-align:center; color:var(--muted); }
+  .drop { border:2px dashed #b9d3d0; border-radius:12px; padding:40px; text-align:center; background:#fff; max-width:560px; margin:40px auto; cursor:pointer; }
+  .drop.over { border-color:var(--i2d); background:#fff3ee; }
+
+  /* ---------------- Zeugnisseiten (Vorschau + Druck), Maße aus der Word-Vorlage ---------------- */
+  .page { width:210mm; height:297mm; padding:16.8mm 15mm 12.5mm 20mm; background:#fff; color:#000; display:flex; flex-direction:column; font:10pt/1.15 "Times New Roman", Times, serif; overflow:hidden; position:relative; }
+  .page .ph { position:absolute; top:8.9mm; left:20mm; right:10mm; display:flex; justify-content:space-between; font-size:10pt; padding:0 1.9mm .95mm; border-bottom:.5pt solid #000; }
+  .page .ph + .pc { margin-top:calc(-1.9mm + .7pt); }
+  .page .pc { flex:1; overflow:visible; }
+  .page .pf { position:absolute; bottom:6.5mm; left:0; right:0; text-align:center; font-size:10pt; }
+  .zw, .mb { width:180.4mm; font:10pt/1.15 "Times New Roman", Times, serif; }
+  .mb { display:flow-root; }
+  .sent { height:1px; }
+  /* Kopf: absolut nach Koordinaten der Vorlage (pt relativ zum Satzspiegel) */
+  .kopf { position:relative; height:142.3pt; font-size:10.5pt; line-height:1.15; }
+  .kopf > * { position:absolute; }
+  .kopf .wap { left:16.05pt; top:-17.6pt; width:68pt; height:82.2pt; }
+  .kopf .lina { left:378.5pt; top:-21.25pt; width:102pt; height:102pt; }
+  .kopf .schule { left:91.15pt; top:-20.2pt; width:285.6pt; text-align:center; }
+  .kopf .sn { font:700 16pt/18.4pt "Times New Roman", Times, serif; }
+  .kopf .su { font-size:12pt; line-height:13.8pt; letter-spacing:.4pt; margin-bottom:9.2pt; }
+  .kopf .za { font:700 18pt/20.7pt "Times New Roman", Times, serif; letter-spacing:.4pt; }
+  .kopf .t { white-space:nowrap; }
+  .kopf .l1 { left:5.5pt; top:97.2pt; }
+  .kopf .v1 { left:128.3pt; width:365pt; top:97.2pt; padding-left:5.6pt; box-sizing:border-box; border-bottom:.5pt solid #000; padding-bottom:var(--ulpad, 2pt); }
+  .kopf .l2 { right:calc(100% - 99.2pt); top:131pt; }
+  .kopf .v2 { left:128.3pt; width:141pt; top:131pt; padding-left:5.6pt; box-sizing:border-box; border-bottom:.5pt solid #000; padding-bottom:var(--ulpad, 2pt); }
+  .kopf .l3 { right:calc(100% - 366.6pt); top:131pt; }
+  .kopf .v3 { left:383.9pt; width:109.4pt; top:131pt; padding-left:5.3pt; box-sizing:border-box; border-bottom:.5pt solid #000; padding-bottom:var(--ulpad, 2pt); }
+  .abs { font-weight:700; font-size:11pt; margin:7mm 0 1.6mm; }
+  .vt { font-weight:700; font-size:11pt; margin:4mm 0 2mm; }
+  .gap + .vt { margin-top:calc(4mm - 6.5pt); }
+  .abs + .fk-medien { margin-top:calc(1mm - 7.7pt); }
+  .gap.gap-medien { height:calc(4.7mm - 3.1pt); }
+  .g { display:grid; grid-template-columns: 101.6mm 11mm 2.3mm 3.23mm 3.22mm 6.46mm 6.46mm 6.47mm 6.46mm 6.46mm 6.46mm 6.47mm 3.16mm 10.58mm; align-items:center; }
+  .fk { margin-top:1mm; align-items:end; padding-bottom:1.2mm; grid-template-columns: 101.6mm 11mm 2.3mm 8.27mm 14.46mm 14.46mm 14.48mm 3.16mm 10.58mm; }
+  .fk .c13 { grid-column:9; } .fk .s1 { grid-column:4; } .fk .s2 { grid-column:5; } .fk .s3 { grid-column:6; } .fk .s4 { grid-column:7; text-align:right; }
+  .fkt { font-size:10.5pt; grid-column:1; } .fkt b { font-size:11pt; } .fkt .fs { font-size:8pt; color:#555; }
+  .lab { font-size:7pt; text-align:center; line-height:1.1; hyphens:manual; overflow-wrap:break-word; }
+  .c2 { grid-column:2; } .c13 { grid-column:14; }
+  .s1 { grid-column:4 / span 2; } .s2 { grid-column:6 / span 2; } .s3 { grid-column:8 / span 2; } .s4 { grid-column:10 / span 3; }
+  .ber { font-weight:700; font-size:10pt; margin:1.2mm 0 .4mm; }
+  .kr { margin:.85mm 0; align-items:stretch; min-height:12.92pt; }
+  .kt { font-size:10pt; line-height:11.55pt; padding-top:0; padding-bottom:0; padding-left:4mm; text-indent:-4mm; padding-right:0; align-self:start; }
+  .sc { align-self:center; height:11pt; box-sizing:border-box; border-top:.75pt solid #595959; border-bottom:.75pt solid #595959; background:#fff; }
+  .sc.first { grid-column:4; border-left:.75pt solid #595959; }
+  .sc.last { border-right:.75pt solid #595959; }
+  .sc.f { background:var(--blue); }
+  .scw { grid-column:4 / span 9; align-self:start; height:11pt; margin-top:var(--bar-top, .3pt); display:flex; }
+  .scw .bar { width:100%; height:100%; display:block; }
+  .cb { display:inline-block; width:3.2mm; height:3.2mm; vertical-align:middle; }
+  @media screen { .kr.missing { background:#fdecea; outline:1.5px dashed #d93025; outline-offset:1px; } }
+  .cbw { text-align:center; align-self:start; margin-top:var(--cb-top, 1.2pt); line-height:0; position:relative; }
+  .cbw .nfn { position:absolute; left:calc(50% + 2.6mm); top:-1.5pt; font:7pt/1 "Times New Roman", Times, serif; }
+  .gap { height:4.7mm; }
+  .gap + .abs { margin-top:2mm; }
+  .schluss { padding-top:7.1mm; font-size:10.5pt; line-height:1.15; }
+  .schluss > div { margin-left:39.1mm; }
+  .schluss .ul { display:inline-block; border-bottom:.5pt solid #595959; text-align:center; }
+  .schluss .s1 { height:12.24mm; } .s1 .n { width:8.47mm; margin:0 .95mm 0 2.3mm; }
+  .schluss .s2 { position:relative; min-height:27.94mm; } .s2 .bl { position:absolute; left:-3.1mm; top:0; transform:translateX(-100%); white-space:nowrap; }
+  .gap + .schluss, .schluss.nogap { padding-top:2.9mm; }
+  .schluss .s3 { height:8.75mm; }
+  .schluss .s4 { height:19.26mm; } .s4 .d { width:29.45mm; margin-left:2.2mm; text-align:left; padding-left:1mm; box-sizing:border-box; }
+  .schluss .sig { display:flex; height:16.05mm; } .sig div { border-top:.5pt solid #595959; font:italic 7.5pt/1.15 "Times New Roman", Times, serif; padding-top:.6mm; box-sizing:border-box; }
+  .sig .a { width:60.3mm; flex-shrink:0; } .sig .b { width:70.6mm; flex-shrink:0; margin-left:11mm; padding-left:1mm; }
+  .schluss .sig + .sig { height:10.3mm; }
+  .leg { font-size:8pt; line-height:1.15; padding-left:1.9mm; }
+  .leg .lt { display:block; height:5.64mm; }
+  .leg .lr { display:grid; grid-template-columns:39.2mm 1fr; column-gap:3.8mm; min-height:4.04mm; } .leg .lr span:first-child { font-weight:700; text-align:right; }
+  .imgs { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .imgdrop { border:2px dashed var(--line); border-radius:8px; padding:6px; text-align:center; cursor:pointer; font-size:12px; color:var(--muted); background:#fafbfc; }
+  .imgdrop.over { border-color:var(--accent); background:#eef4fb; }
+  .imgdrop img { display:block; margin:0 auto 4px; height:64px; width:auto; max-width:100%; object-fit:contain; }
+  .imgdrop .rst { display:inline-block; margin-top:2px; color:var(--accent); text-decoration:underline; cursor:pointer; }
+  .imgdrop .rst[hidden] { display:none; }
+  .preview .kopf img.dropok { outline:2px dashed var(--accent); outline-offset:2px; }
+  dialog.dlg { border:1px solid var(--line); border-radius:12px; padding:18px 20px; max-width:560px; width:calc(100% - 32px); box-shadow:0 10px 40px rgba(0,0,0,.25); }
+  dialog.dlg::backdrop { background:rgba(20,30,45,.35); }
+  dialog.dlg h2 { margin:0 0 10px; font-size:17px; }
+  dialog.dlg label { display:block; margin:10px 0 4px; }
+  dialog.dlg select, dialog.dlg input[type=text], dialog.dlg input[type=number] { font:inherit; padding:5px 8px; border:1px solid var(--line); border-radius:6px; }
+  dialog.dlg select { width:100%; }
+  dialog.dlg .row { display:flex; gap:16px; flex-wrap:wrap; }
+  dialog.dlg .acts { display:flex; justify-content:flex-end; gap:8px; margin-top:16px; }
+  dialog.dlg ul { margin:8px 0 0; padding-left:18px; color:var(--muted); font-size:12.5px; }
+  .drop .vl { margin-top:14px; }
+  #measure { position:absolute; left:-10000px; top:0; visibility:hidden; }
+  #printArea { display:none; }
+  html, body, .page, .page * { -webkit-print-color-adjust:exact; print-color-adjust:exact; color-adjust:exact; }
+  .preview .page { overflow:visible; }
+  .kr { position:relative; }
+  .wert { position:absolute; left:calc(100% + 17mm); top:50%; transform:translateY(-50%); width:12mm; padding:1px 2px; font:9pt/1.2 system-ui, sans-serif; text-align:center; border:1px solid #b9c3d0; border-radius:3px; background:#f7f9fc; color:#1f2937; }
+  .wert.edited { background:#fff4c2; border-color:#d4a017; }
+  .page .tfk { font-size:11pt; margin:4pt 0 3pt; } .page .tfk i { font-weight:normal; font-size:9pt; }
+  .page .tft { font-size:10pt; line-height:1.15; text-align:justify; margin:0 0 5pt; } .page .tft.cnt { margin-bottom:0; }
+  .wert.bad { background:#fdecea; border-color:#d93025; }
+  .page .noten { display:grid; grid-template-columns:1fr 1fr; column-gap:9mm; row-gap:2.4mm; font-size:10pt; margin:1mm 0 2mm; }
+  .page .noten .nr { display:flex; align-items:center; gap:3mm; }
+  .page .noten .nfa { flex:1; font-weight:bold; }
+  .page .noten .nw { width:34mm; background:#d9d9d9; text-align:center; padding:1mm 0; }
+  #printArea .wert { display:none; }
+  @media print { .wert { display:none !important; } }
+  @page { size:A4; margin:0; }
+  @media print {
+    body { background:#fff; }
+    body > *:not(#printArea) { display:none !important; }
+    #printArea { display:block; }
+    #printArea .page { break-after:page; zoom:1; box-shadow:none; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="https://www.i2d.info" target="_blank" rel="noopener" title="Innovation2Didactics – www.i2d.info"><img src="__I2DLOGO__" alt="I2D"><h1>Zeugnis-Generator V7<small>by <b>Innovation2Didactics</b></small></h1></a>
+  <label class="file btn primary">Lehrer-Excel wählen<input type="file" id="inExcel" accept=".xlsx,.xlsm"></label>
+  <button class="btn" id="btnVorlage" title="Leere Kompetenz-Excel mit Fächern und Bereichsüberschriften">Excel-Vorlage …</button>
+  <label class="file btn" title="Formatierung für den Word-Export">Mustervorlage …<input type="file" id="inMuster" accept=".docx"></label>
+  <span class="muted" id="excelName">Läuft offline, keine Daten verlassen diesen PC.</span>
+  <button class="btn" id="btnPrintOne" disabled>Drucken / PDF (diese Person)</button>
+  <button class="btn primary" id="btnPrintSel" disabled>Drucken / PDF (Auswahl)</button>
+  <button class="btn" id="btnDocxOne" disabled>Word (diese Person)</button>
+  <button class="btn" id="btnDocx" disabled>Word-Dateien (ZIP)</button>
+  <button class="btn" id="btnXlsx" disabled title="Geänderte Werte und Bemerkungen in eine Kopie der Excel schreiben (Formate, Formeln und Auswahllisten bleiben erhalten)">Excel mit Änderungen</button>
+</header>
+<!--__EXTRA_HTML__-->
+
+<div id="startWrap"><div class="hero" role="img" aria-label="Innovation2Didactics"></div>
+<div id="start" class="drop">
+  <b>Lehrer-Excel hierher ziehen</b><br><span class="muted">oder oben „Lehrer-Excel wählen“. Word-Vorlagen werden nicht mehr gebraucht.</span>
+  <div class="vl"><span class="muted">Noch keine Excel?</span> <button class="btn" id="btnVorlage2">Excel-Vorlage herunterladen</button></div>
+</div>
+<p class="credit">Ein Werkzeug von <a href="https://www.i2d.info" target="_blank" rel="noopener">Innovation2Didactics</a> · www.i2d.info</p></div>
+
+<dialog class="dlg" id="dlgVorlage">
+  <h2>Kompetenz-Excel als Vorlage</h2>
+  <div class="muted">Ein Blatt „Schülerliste“ und ein Blatt pro Fach. In jedem Fachblatt steht oben ausdrücklich das Fach (Zelle B1) und in Spalte B die Bereichsüberschrift, so wie sie im Zeugnis erscheint.</div>
+  <label for="vQuelle"><b>Fächer und Kompetenztexte</b></label>
+  <select id="vQuelle"></select>
+  <div class="row">
+    <div><label for="vKlasse"><b>Klasse</b></label><input type="text" id="vKlasse" placeholder="z. B. 5a" size="8"></div>
+    <div><label for="vPlaetze"><b>Plätze für Schüler:innen</b></label><input type="number" id="vPlaetze" min="5" max="60" value="32" style="width:80px"></div>
+  </div>
+  <label><input type="checkbox" id="vSchueler"> Schülerliste aus der geladenen Excel übernehmen (Namen, Klasse, Rel/Ethik, Wahlfach – ohne Bewertungen, Fehlzeiten, Bemerkungen)</label>
+  <ul>
+    <li>Bewertungen 0–8, nf, ng direkt in die Fachblätter eintragen; die Namen kommen automatisch aus der Schülerliste.</li>
+    <li>Bereich in Spalte B gilt bis zum nächsten Eintrag. Leer = keine Überschrift.</li>
+    <li>Zeilen dürfen ergänzt, gelöscht oder umformuliert werden.</li>
+  </ul>
+  <div class="acts"><button class="btn" id="vAbbr">Abbrechen</button><button class="btn primary" id="vLos">Herunterladen</button></div>
+</dialog>
+
+<div class="layout" id="app" hidden>
+  <aside class="panel">
+    <h2>Schüler:innen</h2>
+    <label class="muted"><input type="checkbox" id="selAll" checked> alle für Druck/Export auswählen</label>
+    <div class="slist" id="slist"></div>
+  </aside>
+  <main class="preview" id="preview"></main>
+  <aside class="side">
+    <div class="panel">
+      <h2 id="pname">–</h2>
+      <div class="fl" id="faecher"></div>
+      <label style="margin-top:8px"><b>Bemerkungen</b> (erscheint im Zeugnis) <a href="#" id="bemReset" class="muted" hidden>Excel-Text wiederherstellen</a></label>
+      <textarea id="bem" placeholder="leer = „- keine –“"></textarea>
+      <div class="muted" id="bemExcel"></div>
+    </div>
+    <div class="panel">
+      <details><summary>Prüfliste <span id="msgCount" class="muted"></span></summary><ul class="msgs" id="msgs"></ul></details>
+    </div>
+    <div class="panel">
+      <details id="imgPanel"><summary>Logo &amp; Wappen</summary>
+        <p class="muted" style="margin:6px 0">Bild hierher ziehen (oder anklicken), auch direkt auf das Bild in der Vorschau. Gilt für Vorschau, PDF und Word.</p>
+        <div class="imgs">
+          <div class="imgdrop" data-img="wappen"><img alt=""><div>Wappen (links)</div><span class="rst" hidden>Standard</span><input type="file" accept="image/*" hidden></div>
+          <div class="imgdrop" data-img="lina"><img alt=""><div>Logo (rechts)</div><span class="rst" hidden>Standard</span><input type="file" accept="image/*" hidden></div>
+        </div>
+      </details>
+    </div>
+    <div class="panel">
+      <details><summary>Einstellungen</summary>
+        <label>Zeugnisart <select id="sArt"><option>Halbjahreszeugnis</option><option>Jahreszeugnis</option></select></label>
+        <label>Schuljahr <input type="text" id="sJahr"></label>
+        <label>Datum <input type="text" id="sDatum"></label>
+        <label>Ort <input type="text" id="sOrt"></label>
+        <label>Fehlzeiten aus <select id="sFehl"><option value="hj1">1. Block (Halbjahr)</option><option value="hj2">2. Block (Jahr / JZ)</option><option value="sum">Summe beider Blöcke</option></select></label>
+        <label>Schulname <textarea id="sSchule" style="min-height:44px"></textarea></label>
+        <label>Untertitel <input type="text" id="sUnter"></label>
+      </details>
+    </div>
+    <div class="panel">
+      <details><summary>Bereichsüberschriften</summary>
+        <p class="muted">Kürzel aus der Spalte „Bereich“ im Excel und die Überschrift im Zeugnis. Leer lassen = keine Überschrift.</p>
+        <table class="btable" id="btable"></table>
+      </details>
+    </div>
+  </aside>
+</div>
+<div id="measure"></div>
+<div id="printArea"></div>
+
+<script>window.ZEUGNIS_ASSETS = { wappen: "__WAPPEN__", lina: "__LINA__", muster: "__MUSTER__" };
+window.ZEUGNIS_ASSETS.std = { wappen: window.ZEUGNIS_ASSETS.wappen, lina: window.ZEUGNIS_ASSETS.lina };
+window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
+<script>/*__XLSX__*/</script>
+<script>/*__JSZIP__*/</script>
+<script>/*__CORE__*/</script>
+<script>/*__V6__*/</script>
+<script>/*__MASTER__*/</script>
+<script>/*__PATCH__*/</script>
+<script>
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const C = window.ZeugnisCore, V = window.ZeugnisV6;
+  const LS = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  };
+  const state = { master: null, excel: null, excelName: "", settings: null, ov: {}, cur: 0, sel: new Set(), heights: null };
+  const sid = (st) => `${st.nachname}|${st.vorname}`;
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  // ------------------------------------------------ Mustervorlage (Formatierung für Word)
+  async function loadMaster(buf, name) {
+    try {
+      const zip = await JSZip.loadAsync(buf);
+      const xml = await zip.file("word/document.xml").async("string");
+      state.master = { zip, A: window.ZeugnisMaster.analyse(xml, DOMParser), name };
+    } catch (e) { alert("Mustervorlage konnte nicht gelesen werden: " + e.message); }
+  }
+  (async () => {
+    const b = atob(window.ZEUGNIS_ASSETS.muster.split(",")[1]); const u = new Uint8Array(b.length);
+    for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
+    await loadMaster(u, "eingebaute Vorlage");
+  })();
+  $("inMuster").addEventListener("change", async (e) => { const f = e.target.files[0]; if (f) { await loadMaster(await f.arrayBuffer(), f.name); alert("Mustervorlage geladen: " + f.name); } });
+
+  // ------------------------------------------------ Logo & Wappen (Drag & Drop)
+  // Bild wird auf das Seitenverhältnis des Platzes im Zeugnis gebracht (zentriert, transparenter Rand),
+  // damit Vorschau, PDF und Word exakt gleich aussehen.
+  const IMG_BOX = { wappen: [425, 514], lina: [640, 640] };
+  const IMG_LS = (k) => "zv7:img:" + k;
+  const A = window.ZEUGNIS_ASSETS;
+  for (const k of Object.keys(IMG_BOX)) { try { const v = localStorage.getItem(IMG_LS(k)); if (v) A[k] = v; } catch (e) {} }
+  function normImage(file, k) {
+    return new Promise((res, rej) => {
+      const url = URL.createObjectURL(file);
+      const im = new Image();
+      im.onload = () => {
+        const [W, H] = IMG_BOX[k];
+        const f = Math.min(W / im.naturalWidth, H / im.naturalHeight);
+        const w = Math.round(im.naturalWidth * f), h = Math.round(im.naturalHeight * f);
+        const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+        const g = cv.getContext("2d"); g.imageSmoothingQuality = "high";
+        g.drawImage(im, Math.round((W - w) / 2), Math.round((H - h) / 2), w, h);
+        URL.revokeObjectURL(url);
+        res(cv.toDataURL("image/png"));
+      };
+      im.onerror = () => { URL.revokeObjectURL(url); rej(new Error("Bild konnte nicht gelesen werden")); };
+      im.src = url;
+    });
+  }
+  async function setImage(k, file) {
+    if (!file || !/^image\//.test(file.type)) { alert("Bitte eine Bilddatei (PNG, JPG, …) verwenden."); return; }
+    try { A[k] = await normImage(file, k); } catch (e) { alert(e.message); return; }
+    try { localStorage.setItem(IMG_LS(k), A[k]); } catch (e) { alert("Bild wird verwendet, konnte aber nicht dauerhaft gespeichert werden (Speicher voll)."); }
+    showImages(); if (state.excel) render();
+  }
+  function resetImage(k) { A[k] = A.std[k]; try { localStorage.removeItem(IMG_LS(k)); } catch (e) {} showImages(); if (state.excel) render(); }
+  function showImages() {
+    document.querySelectorAll(".imgdrop").forEach((d) => { const k = d.dataset.img; d.querySelector("img").src = A[k]; d.querySelector(".rst").hidden = A[k] === A.std[k]; });
+  }
+  const isCustom = (k) => A[k] !== A.std[k];
+  const dataBytes = (u) => { const b = atob(u.split(",")[1]); const a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
+  document.querySelectorAll(".imgdrop").forEach((d) => {
+    const k = d.dataset.img, inp = d.querySelector("input");
+    d.addEventListener("click", (e) => { if (e.target.classList.contains("rst")) { e.stopPropagation(); resetImage(k); } else inp.click(); });
+    inp.addEventListener("change", () => { if (inp.files[0]) setImage(k, inp.files[0]); inp.value = ""; });
+    d.addEventListener("dragover", (e) => { e.preventDefault(); e.stopPropagation(); d.classList.add("over"); });
+    d.addEventListener("dragleave", () => d.classList.remove("over"));
+    d.addEventListener("drop", (e) => { e.preventDefault(); e.stopPropagation(); d.classList.remove("over"); setImage(k, e.dataTransfer.files[0]); });
+  });
+  showImages();
+  const kopfImg = (t) => t && t.closest && t.closest(".preview .kopf img");
+  const imgKey = (el) => (el.classList.contains("wap") ? "wappen" : "lina");
+  $("preview").addEventListener("dragover", (e) => { const im = kopfImg(e.target); if (!im) return; e.preventDefault(); e.stopPropagation(); im.classList.add("dropok"); });
+  $("preview").addEventListener("dragleave", (e) => { const im = kopfImg(e.target); if (im) im.classList.remove("dropok"); });
+  $("preview").addEventListener("drop", (e) => { const im = kopfImg(e.target); if (!im) return; e.preventDefault(); e.stopPropagation(); setImage(imgKey(im), e.dataTransfer.files[0]); });
+
+  // ------------------------------------------------ Excel-Vorlage herunterladen
+  function openVorlage() {
+    const q = $("vQuelle");
+    const opts = window.ZEUGNIS_VORLAGEN.map((v) => `<option value="${esc(v.id)}">${esc(v.label)}</option>`);
+    if (state.excel) opts.unshift(`<option value="geladen">Aufbau der geladenen Excel (${esc(state.excelName)})</option>`);
+    q.innerHTML = opts.join("");
+    $("vSchueler").disabled = !state.excel; $("vSchueler").checked = false;
+    const kl = state.excel ? (state.excel.students.find((s) => s.klasse) || {}).klasse || "" : "";
+    if (kl && !$("vKlasse").value) $("vKlasse").value = kl;
+    $("dlgVorlage").showModal();
+  }
+  $("btnVorlage").addEventListener("click", openVorlage);
+  $("btnVorlage2").addEventListener("click", (e) => { e.stopPropagation(); openVorlage(); });
+  $("vAbbr").addEventListener("click", () => $("dlgVorlage").close());
+  $("vLos").addEventListener("click", async () => {
+    const id = $("vQuelle").value;
+    const spec = id === "geladen" ? V.vorlageSpec(state.excel, state.settings) : (window.ZEUGNIS_VORLAGEN.find((v) => v.id === id) || {}).spec;
+    if (!spec) return;
+    const klasse = $("vKlasse").value.trim();
+    const students = $("vSchueler").checked && state.excel ? state.excel.students.map((s) => ({ nachname: s.nachname, vorname: s.vorname, klasse: s.klasse || klasse, relEthik: s.relEthik, wahlfach: s.wahlfach })) : [];
+    const bytes = await V.vorlageXlsx(JSZip, spec, { klasse, students, plaetze: Math.min(60, Math.max(5, +$("vPlaetze").value || 32)) });
+    const blob = new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `Kompetenzen_${(klasse || "Klasse" + (id === "geladen" ? "" : id)).replace(/[\\/:*?"<>|\s]+/g, "_")}.xlsx`;
+    document.body.appendChild(a); a.click(); a.remove();
+    $("dlgVorlage").close();
+  });
+
+  // ------------------------------------------------ Excel laden
+  async function loadExcel(f) {
+    try {
+      state.bytes = new Uint8Array(await f.arrayBuffer());
+      state.excel = C.parseExcel(XLSX, state.bytes);
+    } catch (e) { alert("Excel konnte nicht gelesen werden: " + e.message); return; }
+    state.excelName = f.name;
+    $("excelName").textContent = f.name;
+    const base = V.defaultSettings(f.name);
+    const saved = LS.get("zv6:settings", {});
+    state.settings = Object.assign(base, { schule: saved.schule || base.schule, untertitel: saved.untertitel || base.untertitel, ort: saved.ort || base.ort, bereiche: saved.bereiche || {} });
+    state.ov = LS.get("zv6:ov:" + f.name, {});
+    state.sel = new Set(state.excel.students.map(sid));
+    state.cur = 0;
+    $("startWrap").hidden = true; $("app").hidden = false;
+    ["btnPrintOne", "btnPrintSel", "btnDocx", "btnDocxOne", "btnXlsx"].forEach((b) => ($(b).disabled = false));
+    if (window.ZG_afterLoad) window.ZG_afterLoad(state);
+    fillSettings();
+    renderMessages();
+    renderList();
+    renderBereiche();
+    render();
+  }
+  $("inExcel").addEventListener("change", (e) => e.target.files[0] && loadExcel(e.target.files[0]));
+  const dz = $("start");
+  ["dragenter", "dragover"].forEach((ev) => document.addEventListener(ev, (e) => { e.preventDefault(); dz.classList.add("over"); }));
+  ["dragleave", "drop"].forEach((ev) => document.addEventListener(ev, (e) => { e.preventDefault(); dz.classList.remove("over"); }));
+  document.addEventListener("drop", (e) => { const f = [...e.dataTransfer.files].find((x) => /\.xls[xm]$/i.test(x.name)); if (f) loadExcel(f); });
+  dz.addEventListener("click", () => $("inExcel").click());
+
+  // ------------------------------------------------ Einstellungen
+  const SMAP = { sArt: "zeugnisart", sJahr: "schuljahr", sDatum: "datum", sOrt: "ort", sFehl: "fehlzeiten", sSchule: "schule", sUnter: "untertitel" };
+  function fillSettings() { for (const [id, k] of Object.entries(SMAP)) $(id).value = state.settings[k]; }
+  for (const [id, k] of Object.entries(SMAP)) $(id).addEventListener("input", () => { state.settings[k] = $(id).value; saveSettings(); renderList(); render(); });
+  function saveSettings() { const s = state.settings; LS.set("zv6:settings", { schule: s.schule, untertitel: s.untertitel, ort: s.ort, bereiche: s.bereiche }); }
+  const saveOv = () => { LS.set("zv6:ov:" + state.excelName, state.ov); if (window.ZG_onOv) window.ZG_onOv(state); };
+
+  function renderBereiche() {
+    const rows = V.listBereiche(state.excel, state.settings);
+    $("btable").innerHTML = rows.map((r, i) => `<tr><td class="muted">${esc(r.fach || "Soz./Arb.")}</td><td class="muted">${esc(r.kuerzel)}</td><td><input data-k="${esc(r.key)}" value="${esc(r.titel)}"></td></tr>`).join("");
+    $("btable").querySelectorAll("input").forEach((inp) => inp.addEventListener("input", () => { state.settings.bereiche[inp.dataset.k] = inp.value; saveSettings(); render(); }));
+  }
+
+  // ------------------------------------------------ Prüfliste
+  function renderMessages() {
+    const ms = [...state.excel.messages, ...C.checkStudents(state.excel)].filter((m) => m.level !== "info" || !/übersprungen/.test(m.text));
+    const order = { error: 0, warn: 1, info: 2 };
+    ms.sort((a, b) => order[a.level] - order[b.level]);
+    $("msgs").innerHTML = ms.map((m) => `<li class="${m.level}">${esc(m.text)}</li>`).join("") || '<li class="info">Keine Auffälligkeiten.</li>';
+    const e = ms.filter((m) => m.level === "error").length, w = ms.filter((m) => m.level === "warn").length;
+    $("msgCount").textContent = `(${e} Fehler, ${w} Warnungen, ${ms.length - e - w} Hinweise)`;
+  }
+
+  // ------------------------------------------------ Liste
+  function renderList() {
+    const L = $("slist");
+    L.innerHTML = "";
+    state.excel.students.forEach((st, i) => {
+      const d = document.createElement("div");
+      d.className = "it" + (i === state.cur ? " sel" : "");
+      const m = model(st);
+      const nk = m.faecher.filter((f) => f.on).length, tag = (m.typ === "noten" ? "Noten" : nk + " Fächer" + (m.typ === "beide" ? " + Noten" : "")) + (m.typ === "noten" && nk ? " + " + nk : "");
+      d.innerHTML = `<input type="checkbox"${state.sel.has(sid(st)) ? " checked" : ""}><span>${esc(st.nachname)}, ${esc(st.vorname)}</span><span class="tag">${tag}</span>`;
+      d.querySelector("input").addEventListener("click", (e) => { e.stopPropagation(); e.target.checked ? state.sel.add(sid(st)) : state.sel.delete(sid(st)); });
+      d.addEventListener("click", () => { state.cur = i; renderList(); render(); });
+      L.appendChild(d);
+    });
+  }
+  $("selAll").addEventListener("change", (e) => { state.sel = e.target.checked ? new Set(state.excel.students.map(sid)) : new Set(); renderList(); });
+
+  // ------------------------------------------------ Vorschau
+  const model = (st) => V.buildModel(state.excel, st, state.settings, state.ov[sid(st)]);
+  function heights() {
+    if (state.heights) return state.heights;
+    const t = document.createElement("div"); t.style.height = "100mm"; $("measure").appendChild(t);
+    const px = t.getBoundingClientRect().height / 100; t.remove();
+    return (state.heights = { first: 268.55 * px, other: 270.2 * px });
+  }
+  function pagesFor(st) {
+    const m = model(st);
+    $("measure").className = "zw";
+    const pages = V.paginate(m, $("measure"), heights());
+    $("measure").innerHTML = "";
+    return V.pagesHtml(m, pages);
+  }
+  let timer = null;
+  function render() { clearTimeout(timer); timer = setTimeout(renderNow, 60); }
+  function renderNow() {
+    const st = state.excel.students[state.cur];
+    if (!st) return;
+    const m = model(st);
+    $("preview").innerHTML = pagesFor(st);
+    $("pname").textContent = `${st.vorname} ${st.nachname} (${st.klasse || "?"})`;
+    const ov = state.ov[sid(st)] || {};
+    $("faecher").innerHTML = (m.noten && m.noten.length ? `<b>Noten im Zeugnis</b><div class="leer" style="margin:2px 0 8px">${m.noten.map((n) => esc(n.fach) + ": " + esc(window.ZeugnisV6.notenWort(n.note))).join(" · ")}</div>` : "") + "<b>Fächer im Zeugnis</b>" + m.faecher.map((f) => `<label><input type="checkbox" data-id="${esc(f.id)}"${f.on ? " checked" : ""}> ${esc(f.titel || "Sozial- und Arbeitsverhalten")}${f.auto ? "" : ' <span class="leer">(nichts eingetragen)</span>'}</label>`).join("");
+    $("faecher").querySelectorAll("input").forEach((inp) => inp.addEventListener("change", () => {
+      const o = (state.ov[sid(st)] = state.ov[sid(st)] || {}); o.faecher = o.faecher || {}; o.faecher[inp.dataset.id] = inp.checked; saveOv(); renderList(); render();
+    }));
+    if (document.activeElement !== $("bem")) $("bem").value = m.bemerkung || "";
+    $("bemReset").hidden = m.bemerkungQuelle !== "manuell" || !st.zeugnisBem;
+    const fehlt = m.nfNrs.filter((n) => !new RegExp(`(^|\\D)${n}\\)`).test(m.bemerkung || ""));
+    $("bemExcel").innerHTML = [
+      m.bemerkungQuelle === "excel" ? (state.excel.bemSheet ? "Aus dem Blatt „Bemerkungen“, Spalte „Zeugnisbemerkung“." : "Aus der Spalte „Zeugnisbemerkungen“ im Excel.") : m.bemerkungQuelle === "manuell" ? "Hier geändert (Excel bleibt unverändert)." : state.excel.bemSheet ? "Im Blatt „Bemerkungen“ ist keine Zeugnisbemerkung eingetragen." : "",
+      m.nfBegr && m.nfBegr.length ? `Begründungen aus den Fachblättern: <i>${m.nfBegr.map(esc).join("<br>")}</i> <a href="#" id="bemBegr">in die Bemerkung übernehmen</a>` : "",
+      (m.nfWarn || []).filter((w) => w.level !== "info").length ? `<b style="color:var(--err)">${m.nfWarn.filter((w) => w.level !== "info").map((w) => esc(w.text)).join("<br>")}</b>` : "",
+      m.nfNrs.length ? `nf im Zeugnis mit Nummer ${m.nfNrs.join(", ")}${fehlt.length ? ` – <b style="color:var(--err)">Begründung ${fehlt.map((n) => n + ")").join(", ")} fehlt in der Bemerkung</b>` : " – Begründung vorhanden"}.` : "",
+      st.bemerkung ? `Interne Notiz im Excel (kommt nicht ins Zeugnis): <i>${esc(st.bemerkung)}</i>` : "",
+    ].filter(Boolean).join("<br>");
+    const bb = $("bemBegr");
+    if (bb) bb.addEventListener("click", (e) => {
+      e.preventDefault();
+      // Begründungen vor den übrigen Text setzen (vorhandene nummerierte Zeilen ersetzen), Abschluss „-/-“
+      const rest = (m.bemerkung || "").split("\n").filter((l) => !/^\s*\d+\)/.test(l)).join("\n").replace(/\s*-\/-\s*$/, "").trim();
+      const o = (state.ov[sid(st)] = state.ov[sid(st)] || {});
+      o.bemerkung = [...m.nfBegr, ...(rest ? [rest] : [])].join("\n") + " -/-";
+      saveOv(); renderNow();
+    });
+  }
+  // Werte neben der Vorschau bearbeiten
+  $("preview").addEventListener("keydown", (e) => {
+    if (e.target.classList.contains("wert") && (e.key === "Enter" || e.key === "ArrowDown" || e.key === "ArrowUp")) {
+      e.preventDefault();
+      const all = [...$("preview").querySelectorAll("input.wert")];
+      const i = all.indexOf(e.target) + (e.key === "ArrowUp" ? -1 : 1);
+      state.focusKey = all[i] ? all[i].dataset.key : null;
+      if (e.target.value === e.target.defaultValue) { state.focusKey = null; if (all[i]) { all[i].focus(); all[i].select(); } }
+      else e.target.blur();
+    }
+  });
+  $("preview").addEventListener("change", (e) => {
+    const inp = e.target;
+    if (!inp.classList.contains("wert")) return;
+    const st = state.excel.students[state.cur];
+    const o = (state.ov[sid(st)] = state.ov[sid(st)] || {});
+    o.werte = o.werte || {};
+    const m = model(st);
+    let excelRaw = "";
+    for (const f of m.faecher) for (const r of f.rows) if (r.key === inp.dataset.key) excelRaw = r.excelRaw;
+    const v = inp.value.trim();
+    if (v === excelRaw) delete o.werte[inp.dataset.key]; else o.werte[inp.dataset.key] = v;
+    saveOv(); renderList(); renderNow();
+    const next = state.focusKey && $("preview").querySelector(`input.wert[data-key="${CSS.escape(state.focusKey)}"]`);
+    if (next) { next.focus(); next.select(); }
+    state.focusKey = null;
+  });
+
+  $("bemReset").addEventListener("click", (e) => {
+    e.preventDefault();
+    const st = state.excel.students[state.cur];
+    const o = state.ov[sid(st)] || {}; delete o.bemerkung; saveOv(); renderNow();
+  });
+  $("bem").addEventListener("input", () => {
+    const st = state.excel.students[state.cur];
+    const o = (state.ov[sid(st)] = state.ov[sid(st)] || {}); o.bemerkung = $("bem").value; saveOv(); render();
+  });
+
+  // ------------------------------------------------ Drucken / PDF
+  function printStudents(list) {
+    $("printArea").innerHTML = list.map(pagesFor).join("");
+    setTimeout(() => { window.print(); }, 50);
+  }
+  window.addEventListener("afterprint", () => { $("printArea").innerHTML = ""; });
+  $("btnPrintOne").addEventListener("click", () => printStudents([state.excel.students[state.cur]]));
+  $("btnPrintSel").addEventListener("click", () => printStudents(state.excel.students.filter((s) => state.sel.has(sid(s)))));
+
+  // ------------------------------------------------ Word-Export
+  async function docxFor(st) {
+    const m = model(st);
+    $("measure").className = "zw";
+    const pg = V.paginate(m, $("measure"), heights()), n = pg.length;
+    m.vtBreak = new Set(pg.slice(1).filter((p) => p[0] && p[0].kind === "vortitel").map((p) => (p.find((b) => b.kind === "fachkopf") || {}).fach).filter(Boolean).map((f) => f.id));
+    $("measure").innerHTML = "";
+    const name = `${st.klasse ? st.klasse + "_" : ""}${st.nachname}_${st.vorname}`.replace(/[\\/:*?"<>|]+/g, "").replace(/\s+/g, "_") + ".docx";
+    const bytes = await window.ZeugnisMaster.docx(JSZip, state.master.zip, state.master.A, m, DOMParser, XMLSerializer, n, { wappen: isCustom("wappen") ? dataBytes(A.wappen) : null, logo: isCustom("lina") ? dataBytes(A.lina) : null });
+    return { name, bytes };
+  }
+  function download(blob, name) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  $("btnDocxOne").addEventListener("click", async () => {
+    const st = state.excel.students[state.cur];
+    if (!st) return;
+    const b = $("btnDocxOne"); b.disabled = true;
+    const { name, bytes } = await docxFor(st);
+    download(new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" }), name);
+    b.disabled = false;
+  });
+  $("btnDocx").addEventListener("click", async () => {
+    const list = state.excel.students.filter((s) => state.sel.has(sid(s)));
+    if (!list.length) return;
+    const b = $("btnDocx"); b.disabled = true;
+    const z = new JSZip();
+    let i = 0;
+    for (const st of list) {
+      b.textContent = `Word-Dateien … ${++i}/${list.length}`;
+      const name = `${st.klasse ? st.klasse + "_" : ""}${st.nachname}_${st.vorname}`.replace(/[\\/:*?"<>|]+/g, "").replace(/\s+/g, "_") + ".docx";
+      const m = model(st);
+      $("measure").className = "zw";
+      const pg = V.paginate(m, $("measure"), heights()), n = pg.length;
+      m.vtBreak = new Set(pg.slice(1).filter((p) => p[0] && p[0].kind === "vortitel").map((p) => (p.find((b) => b.kind === "fachkopf") || {}).fach).filter(Boolean).map((f) => f.id));
+      $("measure").innerHTML = "";
+      z.file(name, await window.ZeugnisMaster.docx(JSZip, state.master.zip, state.master.A, m, DOMParser, XMLSerializer, n, { wappen: isCustom("wappen") ? dataBytes(A.wappen) : null, logo: isCustom("lina") ? dataBytes(A.lina) : null }));
+    }
+    const blob = await z.generateAsync({ type: "blob" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `Zeugnisse_${state.excelName.replace(/\.[^.]+$/, "").replace(/\s+/g, "_")}.zip`;
+    document.body.appendChild(a); a.click(); a.remove();
+    b.textContent = "Word-Dateien (ZIP)"; b.disabled = false;
+  });
+
+  // ------------------------------------------------ Änderungen in eine neue Excel schreiben
+  // Geänderte Werte (neben der Vorschau) und Bemerkungen werden in eine Kopie der Ursprungs-Excel geschrieben.
+  // Nur die betroffenen Zellen werden ersetzt: Formate, Formeln, Auswahllisten und Farbregeln bleiben erhalten.
+  function changeEdits() {
+    const edits = {}, miss = [];
+    let n = 0;
+    const put = (sheet, row, col0, v) => { (edits[sheet] = edits[sheet] || {})[XlsxPatch.colName(col0 + 1) + row] = v; n++; };
+    for (const st of state.excel.students) {
+      const o = state.ov[sid(st)];
+      if (!o) continue;
+      for (const [k, v] of Object.entries(o.werte || {})) {
+        const i = k.lastIndexOf("|"), sn = k.slice(0, i), row = +k.slice(i + 1);
+        const sh = state.excel.sheets.find((x) => x.name === sn);
+        const ci = sh ? C.findStudentCol(sh, st) : -1;
+        if (ci < 0) { miss.push(`${st.vorname} ${st.nachname}: Spalte in „${sn}“ nicht gefunden`); continue; }
+        const val = String(v).trim();
+        put(sn, row, sh.cols[ci].col, /^[0-8]$/.test(val) ? +val : val);
+      }
+      if (o.bemerkung != null) {
+        if (st.bemRef) put(st.bemRef.sheet, st.bemRef.row, st.bemRef.col, o.bemerkung.trim() || "-keine-");
+        else miss.push(`${st.vorname} ${st.nachname}: Bemerkung (die Excel hat keine Spalte „Zeugnisbemerkung“)`);
+      }
+    }
+    return { edits, n, miss };
+  }
+  $("btnXlsx").addEventListener("click", async () => {
+    const { edits, n, miss } = changeEdits();
+    if (!n) { alert("Es gibt keine Änderungen gegenüber der Excel." + (miss.length ? "\n\nNicht übertragbar:\n" + miss.join("\n") : "")); return; }
+    const P = { parse: (x) => new DOMParser().parseFromString(x, "application/xml"), serialize: (d) => new XMLSerializer().serializeToString(d) };
+    let bytes;
+    try { bytes = await XlsxPatch.patchXlsx(JSZip, state.bytes, edits, P); }
+    catch (e) { alert("Excel konnte nicht geschrieben werden: " + e.message); return; }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }));
+    const d = new Date(), pad = (x) => String(x).padStart(2, "0");
+    a.download = state.excelName.replace(/\.xls[xm]$/i, "") + `_geändert_${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}_${pad(d.getHours())}${pad(d.getMinutes())}.xlsx`;
+    document.body.appendChild(a); a.click(); a.remove();
+    alert(`${n} geänderte Zelle${n === 1 ? "" : "n"} in die neue Excel geschrieben.` + (miss.length ? "\n\nNicht übertragbar:\n" + miss.join("\n") : "") + "\n\nDie Ursprungs-Excel bleibt unverändert.");
+  });
+
+  // Schnittstelle für die Browser-Version (Dateneingabe im selben Fenster)
+  window.ZG = { state, loadExcel, renderAll: () => { renderMessages(); renderList(); render(); }, sid,
+    // Einstellungen (Browser-Version: JSON-Export/-Import)
+    getSettings: () => LS.get("zv6:settings", {}),
+    setSettings: (o) => { LS.set("zv6:settings", o); if (state.settings) { Object.assign(state.settings, o); fillSettings(); renderBereiche(); render(); } },
+    getImages: () => ({ wappen: isCustom("wappen") ? A.wappen : null, lina: isCustom("lina") ? A.lina : null }),
+    setImage: async (k, dataUrl) => { if (!dataUrl) { resetImage(k); return; } const blob = await (await fetch(dataUrl)).blob(); await setImage(k, blob); } };
+})();
+</script>
+<script>/*__EXTRA_JS__*/</script>
+</body>
+</html>

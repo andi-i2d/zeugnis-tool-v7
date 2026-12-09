@@ -1,0 +1,373 @@
+<style>
+  /* ---------- Browser-Version: Dateneingabe im selben Fenster ---------- */
+  body.bmode #startWrap { display:none !important; }
+  body.bmode:not(.t-zeug) #app { display:none !important; }
+  body.bmode header.top > :not(.brand) { display:none !important; }
+  body.bmode.t-zeug header.top > #btnPrintOne, body.bmode.t-zeug header.top > #btnPrintSel,
+  body.bmode.t-zeug header.top > #btnDocxOne, body.bmode.t-zeug header.top > #btnDocx,
+  body.bmode.t-zeug header.top > label.file:has(#inMuster) { display:inline-flex !important; }
+  body.bmode header.top { position:static; }
+  nav.btabs { position:sticky; top:0; z-index:6; background:#fff; border-bottom:1px solid var(--line); display:flex; gap:4px; align-items:center; padding:6px 12px; flex-wrap:wrap; }
+  nav.btabs .tab { font:inherit; border:0; background:none; padding:7px 12px; border-radius:8px; cursor:pointer; color:var(--ink); }
+  nav.btabs .tab:hover { background:var(--teal-hell); }
+  nav.btabs .tab.on { background:var(--teal-hell); box-shadow:inset 0 -3px 0 var(--i2d); font-weight:600; }
+  nav.btabs .tab:disabled { opacity:.4; cursor:default; background:none; }
+  nav.btabs .sp { flex:1; }
+  #bInfo { font-size:12px; color:var(--muted); margin-right:6px; }
+  section.bt { padding:14px 18px 40px; }
+  section.bt[hidden] { display:none; }
+  .bcard { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:0 0 14px; }
+  .bcard h2 { font-size:15px; margin:0 0 8px; }
+  .bcard h3 { font-size:14px; margin:12px 0 6px; }
+  .bgrid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; max-width:1100px; margin:0 auto; }
+  .brow { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin:6px 0; }
+  .brow label { display:flex; flex-direction:column; font-size:12px; color:var(--muted); gap:2px; }
+  .brow input, .brow select { font:inherit; padding:5px 7px; border:1px solid var(--line); border-radius:6px; color:var(--ink); }
+  .bnote { font-size:12.5px; color:var(--muted); }
+  .bwarn { background:#fff4e5; border:1px solid #f3c58b; border-radius:8px; padding:8px 12px; font-size:13px; }
+  .bok { color:#2e7d32; } .berr { color:var(--err); font-weight:600; }
+  /* Schülerliste */
+  table.bst { border-collapse:collapse; background:#fff; font-size:13px; }
+  table.bst th { background:#f3f6f6; font-weight:600; text-align:left; padding:5px 6px; border-bottom:1px solid var(--line); position:sticky; top:46px; z-index:2; }
+  table.bst td { padding:2px 3px; border-bottom:1px solid #eef1f3; }
+  table.bst input, table.bst select { font:inherit; border:1px solid transparent; border-radius:4px; padding:3px 5px; width:100%; background:transparent; }
+  table.bst input:hover, table.bst select:hover { border-color:var(--line); }
+  table.bst input:focus, table.bst select:focus { border-color:var(--teal); background:#fff; outline:none; }
+  table.bst .n { width:52px; text-align:center; }
+  table.bst .del { border:0; background:none; color:#a33; cursor:pointer; font-size:16px; }
+  /* Tabelle (alle Kinder × Kompetenzen) */
+  .gwrap { overflow:auto; max-height:calc(100vh - 210px); border:1px solid var(--line); border-radius:8px; background:#fff; }
+  table.gt { border-collapse:separate; border-spacing:0; font-size:12.5px; }
+  table.gt th, table.gt td { border-right:1px solid #eef1f3; border-bottom:1px solid #eef1f3; }
+  table.gt thead th { position:sticky; top:0; background:#f3f6f6; z-index:3; font-weight:600; padding:4px 2px; vertical-align:bottom; }
+  table.gt thead th.nm { writing-mode:vertical-rl; transform:rotate(180deg); white-space:nowrap; height:150px; min-width:40px; font-size:12px; }
+  table.gt thead th.nm.na { color:#aaa; } table.gt thead th.nm.tx { color:var(--teal); }
+  table.gt td.ktx, table.gt th.ktx { position:sticky; left:0; background:#fff; z-index:2; min-width:330px; max-width:420px; padding:3px 8px; text-align:left; }
+  table.gt thead th.ktx { z-index:4; background:#f3f6f6; }
+  table.gt tr.ber td { background:#f7faf9; font-weight:600; color:var(--accent); padding:4px 8px; }
+  table.gt td.c { padding:0; text-align:center; }
+  table.gt td.c input { width:40px; height:26px; border:0; text-align:center; font:inherit; background:transparent; }
+  table.gt td.c input:focus { outline:2px solid var(--teal); background:#fff; }
+  table.gt td.c.na { background:repeating-linear-gradient(45deg,#f6f6f6,#f6f6f6 4px,#fff 4px,#fff 8px); }
+  table.gt td.c.tx input { color:#9aa; }
+  table.gt td.c.bad { background:#fdecea; } table.gt td.c.nfm { background:#ffd9d4; } table.gt td.c.v0 input, table.gt td.c.vng input { color:#777; }
+  table.gt td.c.nfok { background:#fff6d6; }
+  table.gt tr.st td { background:#fafbfb; font-size:11px; text-align:center; color:var(--muted); }
+  /* Assistent */
+  .alay { display:grid; grid-template-columns:250px 1fr 270px; gap:14px; align-items:start; }
+  .alay.kmin { grid-template-columns:250px 1fr 46px; }
+  .akeys { position:sticky; top:12px; background:#fff; border:2px solid var(--teal,#4D888E); border-radius:10px; padding:12px 14px; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+  .akeys .khead { display:flex; align-items:center; gap:8px; margin-bottom:8px; }
+  .akeys .khead b { font-size:16px; color:#245A89; flex:1; }
+  .akeys .kmin-btn { border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; font-size:13px; padding:2px 8px; }
+  .akeys .kr { display:flex; align-items:center; gap:10px; padding:5px 0; border-bottom:1px solid #eef1f3; font-size:14px; }
+  .akeys .kr:last-of-type { border-bottom:0; }
+  .akeys .kk { min-width:92px; display:flex; gap:3px; flex-wrap:wrap; }
+  .akeys kbd { display:inline-block; min-width:22px; text-align:center; font:600 14px/1.2 ui-monospace,Consolas,monospace; padding:4px 6px; border:1px solid #b9c3c8; border-bottom-width:3px; border-radius:6px; background:#f7f9fa; color:#222; }
+  .akeys .kr.aus { opacity:.4; }
+  .akeys:empty { display:none; }
+  .akeys .kn { font-size:12px; color:var(--muted); margin-top:8px; }
+  .alay.kmin .akeys { padding:10px 4px; cursor:pointer; text-align:center; }
+  .alay.kmin .akeys .kv { writing-mode:vertical-rl; transform:rotate(180deg); font-weight:600; color:#245A89; font-size:14px; margin:6px auto 0; }
+  @media (max-width: 1150px) { .alay, .alay.kmin { grid-template-columns:220px 1fr; } .akeys { grid-column:1 / -1; position:static; } .alay.kmin .akeys .kv { writing-mode:horizontal-tb; transform:none; } }
+  .alist { background:#fff; border:1px solid var(--line); border-radius:10px; padding:8px; max-height:calc(100vh - 140px); overflow:auto; position:sticky; top:56px; }
+  .alist .it { display:flex; justify-content:space-between; gap:6px; padding:5px 7px; border-radius:6px; cursor:pointer; font-size:13.5px; }
+  .alist .it:hover { background:#f2f8f7; } .alist .it.sel { background:var(--teal-hell); box-shadow:inset 3px 0 0 var(--i2d); font-weight:600; }
+  .badge { font-size:11px; border-radius:10px; padding:0 7px; white-space:nowrap; align-self:center; }
+  .b-ok { background:#d9ead3; color:#2e6b1f; } .b-of { background:#eee; color:#555; } .b-rot { background:#ffd9d4; color:#a1150d; font-weight:600; }
+  .steps { display:flex; gap:4px; flex-wrap:wrap; margin:6px 0 12px; }
+  .steps button { font:inherit; font-size:12px; border:1px solid var(--line); background:#fff; border-radius:14px; padding:2px 9px; cursor:pointer; }
+  .steps button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .steps button.ok { border-color:#9c9; background:#eef7ea; } .steps button.err { border-color:#e99; background:#fdecea; } .steps button.tx { border-color:var(--teal); }
+  .steps button.on.ok, .steps button.on.err { background:var(--accent); color:#fff; }
+  .acard { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 20px; max-width:1000px; }
+  .ahead { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .ahead h2 { margin:0; font-size:22px; } .ahead .fach { font-size:18px; color:var(--accent); font-weight:600; }
+  .modus { display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; margin:10px 0; }
+  .modus button { font:inherit; border:0; background:#fff; padding:6px 12px; cursor:pointer; }
+  .modus button.on { background:var(--teal); color:#fff; font-weight:600; }
+  .krow { display:grid; grid-template-columns:1fr auto; gap:10px; align-items:center; padding:6px 8px; border-radius:8px; border:1px solid transparent; }
+  .krow.cur { border-color:var(--teal); background:#f5fbfa; }
+  .krow .ktx { font-size:14.5px; } .krow .kb { font-size:12px; color:var(--accent); font-weight:600; }
+  .wb { display:flex; gap:3px; align-items:center; }
+  .wb button { font:inherit; min-width:30px; height:30px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; font-weight:600; padding:0 6px; }
+  .wb button.sel { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .wb button.nf { min-width:46px; }
+  .wb button.sel.nf { background:#8a5a00; border-color:#8a5a00; } .wb button.sel.ng { background:#666; border-color:#666; }
+  .wb select { font:inherit; font-size:12px; height:30px; border:1px solid var(--line); border-radius:6px; }
+  .wb .sep { width:8px; }
+  .begr { margin-top:14px; background:#fff8e1; border:1px solid #ecd27a; border-radius:8px; padding:10px 12px; }
+  .begr.fehlt { border-color:var(--err); box-shadow:0 0 0 2px #fdecea; }
+  .begr h3 { margin:0 0 6px; font-size:14px; }
+  .begr.fremd { background:#f3f5f6; border-color:#cfd6da; }
+  .begr .btxt { background:#fff; border:1px solid var(--line); border-radius:6px; padding:7px; margin-bottom:6px; white-space:pre-wrap; color:#444; }
+  .begr .bnote .btn { margin-left:6px; }
+  .begr textarea, .acard textarea { width:100%; font:inherit; padding:7px; border:1px solid var(--line); border-radius:6px; min-height:54px; }
+  textarea.big { min-height:320px; }
+  .bsel { width:100%; font:inherit; font-size:12.5px; margin:4px 0; }
+  .anav { display:flex; justify-content:space-between; margin-top:16px; gap:8px; }
+  .keys { color:var(--muted); font-size:12px; margin-top:8px; }
+  /* Bemerkungen */
+  .adb { display:grid; grid-template-columns: 260px 1fr; gap:14px; margin-top:10px; }
+  .adb.zu { opacity:.75; }
+  .adb .adf { display:flex; flex-direction:column; gap:4px; }
+  .adb .adfi { display:flex; align-items:center; gap:4px; padding:4px 6px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+  .adb .adfi.on { border-color:var(--teal,#4D888E); background:#e3f0ef; font-weight:600; }
+  .adb .adfi span { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .adb .adfi small { color:#777; font-weight:normal; }
+  .adb button.mini { border:1px solid var(--line); background:#fff; border-radius:5px; padding:1px 6px; cursor:pointer; font-size:12px; }
+  .adb button.mini:disabled { opacity:.35; cursor:default; }
+  .adb table.bm input, .adb table.bm textarea { width:100%; font:inherit; font-size:13px; padding:4px; border:1px solid var(--line); border-radius:5px; box-sizing:border-box; }
+  .adb table.bm textarea { resize:vertical; min-height:34px; }
+  .adb table.bm input::placeholder { color:#aaa; font-style:italic; }
+  .adb table.bm tr.neub td { border-top:2px solid #cfe0df; }
+  .adb .adk { white-space:nowrap; }
+  .adb .adw { font-size:11px; color:#777; }
+  .adb td.adsp { display:flex; flex-wrap:wrap; gap:4px; }
+  .adb .adspi { display:inline-flex; border:1px solid var(--line); border-radius:5px; overflow:hidden; }
+  .adb table.bm .adspi input { border:0; border-radius:0; width:84px; padding:3px 4px; }
+  .adb table.bm .adspi input + input { width:34px; border-left:1px solid var(--line); background:#f6f8f8; text-align:center; }
+  .adb h3 { font-size:14px; }
+  .adb .adl { margin-top:14px; border-top:1px solid var(--line); padding-top:8px; }
+  .adb .adl .adli { display:flex; gap:4px; align-items:center; margin:3px 0; }
+  .adb .adl .adli input { flex:1; font:inherit; font-size:13px; padding:3px 5px; border:1px solid var(--line); border-radius:5px; min-width:0; }
+  .adb .adl small { color:#777; }
+  .sacc { max-width:920px; margin:16px auto 0; display:flex; flex-direction:column; gap:10px; }
+  .sacc .sakt { margin:0; }
+  details.acc { background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  details.acc > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; padding:12px 16px; user-select:none; }
+  details.acc > summary::-webkit-details-marker { display:none; }
+  details.acc > summary::after { content:"›"; margin-left:auto; font-size:22px; color:#888; transition:transform .15s; }
+  details.acc[open] > summary::after { transform:rotate(90deg); }
+  details.acc > summary:hover { background:#f6f9f9; }
+  details.acc[open] > summary { border-bottom:1px solid var(--line); background:#e3f0ef; }
+  details.acc .ai { width:30px; height:30px; border-radius:8px; background:#f3f6f6; display:grid; place-items:center; font-size:16px; flex:none; }
+  details.acc .at { display:flex; flex-direction:column; font-weight:600; font-size:15px; color:#245A89; }
+  details.acc .at small { font-weight:normal; font-size:12px; color:var(--muted); margin-top:2px; }
+  details.acc .ab { padding:12px 16px 14px; }
+  details.acc.gefahr .at { color:#a33; }
+  table.bm { border-collapse:collapse; background:#fff; width:100%; font-size:13px; }
+  table.bm th { text-align:left; background:#f3f6f6; padding:6px; border-bottom:1px solid var(--line); }
+  table.bm td { padding:6px; border-bottom:1px solid #eef1f3; vertical-align:top; }
+  table.bm textarea { width:100%; min-height:70px; font:inherit; padding:5px; border:1px solid var(--line); border-radius:6px; }
+  table.bm .auto { color:#555; font-size:12.5px; white-space:pre-line; }
+  /* Notenklasse: Reiter „Noten“ statt „Tabelle“ */
+  body.bmode:not(.nmode) nav.btabs .tab[data-tab=noten], body.bmode.nmode nav.btabs .tab[data-tab=tabelle] { display:none; }
+  body.nb-kopf #nbGr, body.nb-kopf #nbAlle, body.nb-kopf .nbf { display:none !important; }
+  #bDb { font-size:12.5px; padding:5px 10px; margin-right:6px; } #bDb.warn { border-color:#e0a030; background:#fff4e5; }
+  /* Noten */
+  label.chk { flex-direction:row !important; align-items:center; gap:6px !important; color:var(--ink) !important; font-size:13px !important; }
+  table.nbt thead th { vertical-align:top; }
+  table.nbt th.gr { background:#e8f1f0; border-bottom:2px solid var(--teal); padding:4px 6px; }
+  table.nbt .gh { display:flex; gap:4px; align-items:center; white-space:nowrap; }
+  table.nbt .gh label, table.nbt th.sp label { font-size:11px; color:var(--muted); font-weight:normal; }
+  table.nbt th input { font:inherit; font-size:12px; border:1px solid var(--line); border-radius:4px; padding:2px 4px; width:92px; background:#fff; }
+  table.nbt th input.gw { width:34px; text-align:center; }
+  table.nbt th.sp { min-width:70px; font-weight:normal; }
+  table.nbt th.sp input[data-sname] { width:70px; }
+  table.nbt th.sp div { display:flex; gap:2px; justify-content:center; align-items:center; margin-top:2px; }
+  table.nbt .mini { font:inherit; font-size:11px; border:1px solid var(--line); background:#fff; border-radius:4px; padding:1px 5px; cursor:pointer; }
+  table.nbt .mini.del { color:#a33; }
+  table.nbt th.ga, table.nbt td.ga { background:#f3f8f7; font-size:11.5px; color:var(--accent); text-align:center; min-width:58px; padding:0 4px; }
+  table.nbt th.sum { background:#e8f1f0; padding:4px 8px; }
+  table.nbt td.nges { text-align:center; font-weight:700; min-width:50px; background:#fafbfb; }
+  table.nbt td.nwort { padding:0 8px; white-space:nowrap; font-size:12.5px; }
+  table.nbt td.nmn, table.nbt th.nmn { position:sticky; left:0; background:#fff; z-index:2; padding:3px 8px; white-space:nowrap; text-align:left; }
+  table.nbt thead th.nmn { z-index:4; background:#f3f6f6; }
+  table.nbt td.c input.bad { background:#fdecea; }
+  table.nbt td.c input[data-z] { width:58px; font-weight:700; }
+  table.nbt td.c input.ov { background:#fff4c2; }
+  table.nbt tr.na td { background:repeating-linear-gradient(45deg,#f6f6f6,#f6f6f6 4px,#fff 4px,#fff 8px); }
+  table.nbt tr.kt td:not(.nm) { opacity:.55; }
+  table.ntab td { vertical-align:middle; }
+  .ngr { display:flex; align-items:center; gap:4px; margin:2px 0; flex-wrap:wrap; }
+  .ngl { min-width:110px; font-size:12.5px; color:var(--muted); }
+  .ngr .ni { width:46px; font:inherit; text-align:center; padding:3px; border:1px solid var(--line); border-radius:5px; }
+  .ngr .ni.bad, .nz.bad { background:#fdecea; }
+  .nga { font-size:12px; color:var(--accent); margin-left:4px; }
+  td.nges { font-weight:700; text-align:center; }
+  .nz { font:inherit; font-weight:700; padding:3px 6px; border:1px solid var(--line); border-radius:5px; }
+  .nz.ov { background:#fff4c2; }
+</style>
+<nav class="btabs" id="bTabs">
+  <button class="tab" data-tab="start">Start</button>
+  <button class="tab" data-tab="schueler">1 Schüler:innen</button>
+  <button class="tab" data-tab="assist">2 Assistent</button>
+  <button class="tab" data-tab="tabelle">3 Tabelle</button>
+  <button class="tab" data-tab="noten">3 Noten</button>
+  <button class="tab" data-tab="bem">4 Bemerkungen</button>
+  <button class="tab" data-tab="zeug">5 Zeugnisse</button>
+  <button class="tab" data-tab="einst">Einstellungen</button>
+  <span class="sp"></span>
+  <span id="bInfo"></span>
+  <button class="btn" id="bDb" hidden></button>
+  <button class="btn primary" id="bSaveX" title="Alle Daten als Kompetenz-Excel (V7-Aufbau) speichern">Als Excel speichern</button>
+</nav>
+
+<section class="bt" id="tab-start">
+  <div class="hero" role="img" aria-label="Innovation2Didactics"></div>
+  <div class="sacc">
+    <div class="bcard sakt">
+      <div class="brow" style="align-items:center"><div style="flex:1"><h2 style="margin:0 0 4px">Aktuelle Klasse</h2><div id="sAkt" class="bnote">–</div></div>
+        <button class="btn primary" id="sWeiter" hidden>Weiter im Assistenten →</button></div>
+    </div>
+
+    <details class="acc" data-acc="neu">
+      <summary><span class="ai">＋</span><span class="at">Neue Klasse anlegen<small>aus einer Vorlage der Klassenstufe, mit Kompetenzen oder Noten</small></span></summary>
+      <div class="ab">
+        <div class="brow">
+          <label>Klasse <input id="nKlasse" placeholder="z. B. 5a" size="6"></label>
+          <label>Fächer und Kompetenzen <select id="nVorlage"></select></label>
+        </div>
+        <div class="brow">
+          <label>Bewertung <select id="nBew"><option value="kompetenz">Kompetenzen</option><option value="noten">Noten</option></select></label>
+          <label>Zeugnisart <select id="nArt"><option>Halbjahreszeugnis</option><option>Jahreszeugnis</option></select></label>
+          <label>Schuljahr <input id="nJahr" size="9"></label>
+        </div>
+        <div class="brow"><button class="btn primary" id="nLos">Klasse anlegen</button></div>
+        <div class="bnote">Danach unter „Schüler:innen“ die Namen eintragen oder eine CSV-Liste importieren.</div>
+      </div>
+    </details>
+
+    <details class="acc" data-acc="oeffnen">
+      <summary><span class="ai">📂</span><span class="at">Klasse öffnen<small>Kompetenz-Excel, Klassendaten-CSV oder gespeicherten Stand (JSON)</small></span></summary>
+      <div class="ab">
+        <div class="bnote">Excel: übernimmt Schülerliste, Bewertungen, nf-Begründungen, Texte statt Tabelle, Fehltage und Bemerkungen (V7-Excel oder ältere Lehrer-Excel).</div>
+        <div class="brow"><label class="file btn primary">Excel wählen …<input type="file" id="oExcel" accept=".xlsx,.xlsm"></label>
+          <label class="file btn" title="Klassendaten-CSV (Stammdaten, Bewertungen, Begründungen, Texte, Bemerkungen)">Klassendaten-CSV öffnen …<input type="file" id="oCsv" accept=".csv,.txt"></label>
+          <label class="file btn" title="Einen gespeicherten Stand laden">JSON öffnen …<input type="file" id="dbIn" accept=".json"></label></div>
+      </div>
+    </details>
+
+    <details class="acc" data-acc="db">
+      <summary><span class="ai">👥</span><span class="at">Gemeinsam arbeiten (Datenbank-Datei)<small id="dbKurz">mehrere Personen arbeiten gleichzeitig in einer JSON-Datei, z. B. auf dem Netzlaufwerk</small></span></summary>
+      <div class="ab">
+        <div class="brow"><button class="btn primary" id="dbNeu" title="Neue JSON-Datei anlegen; jede Änderung wird automatisch dort gespeichert">Neue Datenbank-Datei anlegen …</button>
+          <button class="btn" id="dbVerk" title="Vorhandene JSON-Datei laden und verknüpfen; jede Änderung wird automatisch dort gespeichert">Datenbank-Datei verknüpfen …</button>
+          <button class="btn" id="dbLos" hidden>Verknüpfung lösen</button></div>
+        <div id="dbStat" class="bnote"></div>
+        <div class="bnote">Jede Änderung wird nach etwa einer Sekunde in die Datei geschrieben, Änderungen anderer kommen alle 10 Sekunden dazu. Geht in Edge und Chrome.</div>
+      </div>
+    </details>
+
+    <details class="acc" data-acc="sichern">
+      <summary><span class="ai">💾</span><span class="at">Sichern und weitergeben<small>Stand als JSON, Klassendaten als CSV (Excel: Knopf oben rechts)</small></span></summary>
+      <div class="ab">
+        <div class="brow"><button class="btn" id="dbDown" title="Den kompletten Stand (Klasse, Noten, Kompetenzen, Einstellungen) als JSON-Datei herunterladen">Stand als JSON speichern</button>
+          <button class="btn" id="dCsvOut" title="Alle Daten der Klasse in einer CSV: Stammdaten, Bewertungen, nf-Begründungen, Texte statt Tabelle, Bemerkungen">Klassendaten als CSV</button>
+          <label class="file btn" title="Klassendaten-CSV in diese Klasse übernehmen (gleiche Namen werden aktualisiert)">Klassendaten aus CSV übernehmen …<input type="file" id="dCsvIn" accept=".csv,.txt"></label></div>
+        <div class="bnote">Die Daten bleiben nur in diesem Browser auf diesem Rechner und werden automatisch gespeichert. Zum Sichern oder Weitergeben eine der Dateien speichern; „Als Excel speichern“ (oben rechts) lässt sich auch im Zeugnis-Generator öffnen.</div>
+      </div>
+    </details>
+
+    <details class="acc gefahr" data-acc="loeschen">
+      <summary><span class="ai">🗑</span><span class="at">Daten löschen<small>alle Daten dieser Klasse aus diesem Browser entfernen</small></span></summary>
+      <div class="ab"><div class="brow"><button class="btn" id="sLeeren">Alle Daten in diesem Browser löschen</button></div>
+        <div class="bnote">Lässt sich nicht rückgängig machen. Vorher sichern.</div></div>
+    </details>
+  </div>
+  <p class="credit" style="margin-top:20px">Ein Werkzeug von <a href="https://www.i2d.info" target="_blank" rel="noopener">Innovation2Didactics</a> · www.i2d.info</p>
+</section>
+
+<section class="bt" id="tab-schueler" hidden>
+  <div class="bcard">
+    <div class="brow">
+      <label>Klasse <input id="mKlasse" size="6"></label>
+      <label>Bewertung <select id="mBew"><option value="kompetenz">Kompetenzen</option><option value="noten">Noten</option></select></label>
+      <label>Zeugnisart <select id="mArt"><option>Halbjahreszeugnis</option><option>Jahreszeugnis</option></select></label>
+      <label>Schuljahr <input id="mJahr" size="9"></label>
+      <span style="flex:1"></span>
+      <button class="btn" id="sAdd">+ Schüler:in</button>
+      <label class="file btn">CSV importieren …<input type="file" id="sCsvIn" accept=".csv,.txt"></label>
+      <button class="btn" id="sCsvOut">CSV exportieren</button>
+    </div>
+    <div class="bnote">CSV mit Semikolon, wie Excel sie speichert („CSV UTF-8“). Spalten: Klasse; Name; Vorname; Rel/Ethik; Wahlfach; e; ue; versp. (Halbjahr); e; ue; versp. (Jahr); Notiz. Beim Import werden vorhandene Personen (gleicher Name) aktualisiert und neue ergänzt.</div>
+  </div>
+  <table class="bst" id="sTab"></table>
+</section>
+
+<section class="bt" id="tab-assist" hidden>
+  <div class="alay">
+    <div class="alist" id="aList"></div>
+    <div id="aMain"></div>
+    <aside id="aKeys" class="akeys"></aside>
+  </div>
+</section>
+
+<section class="bt" id="tab-tabelle" hidden>
+  <div class="bcard">
+    <div class="brow">
+      <label>Fach <select id="gFach"></select></label>
+      <span style="flex:1"></span>
+      <button class="btn" id="kCsvOut" title="Fächer, Bereiche und Kompetenztexte als CSV">Kompetenzen als CSV</button>
+      <label class="file btn" title="Fächer und Kompetenztexte aus CSV übernehmen (Bewertungen gleicher Texte bleiben erhalten)">Kompetenzen aus CSV …<input type="file" id="kCsvIn" accept=".csv,.txt"></label>
+    </div>
+    <div class="bnote">Werte: 0–8, ng, nf (= Begründung 1), nf 2 … nf 10. Pfeiltasten und Enter bewegen. Gestreift = Fach gilt nicht für diese Person (Rel/Ethik, Wahlfach, Notenzeugnis ohne Kompetenzen). Grau = Person hat in diesem Fach „Text statt Tabelle“. Rot = nf ohne Begründung (im Assistenten eintragen).</div>
+  </div>
+  <div class="gwrap"><table class="gt" id="gTab"></table></div>
+</section>
+
+<section class="bt" id="tab-noten" hidden>
+  <div class="bcard">
+    <div class="brow">
+      <label>Fach <select id="nbFach"></select></label>
+      <span class="nbf adw" id="nbInfo"></span>
+      <span style="flex:1"></span>
+      <button class="btn nbf" id="nbAdmin" title="Leistungsarten, Anzahl der Noten und Gewichte festlegen">Aufbau im Admin-Bereich ändern …</button>
+    </div>
+    <div class="bnote">Noten: 1–6, mit Tendenz (2+, 3-) oder als Dezimalzahl (2,5). Die <b>Leistungsarten</b> (z. B. Klassenarbeiten, Tests, mündlich), die Anzahl der Noten und die Gewichte legt der <b>Admin-Bereich</b> unter „Einstellungen“ je Fach fest. Jede Leistungsart bildet einen eigenen Unterschnitt; das Gewicht „×“ gilt für die Leistungsart im Gesamtdurchschnitt bzw. für die Note in der Leistungsart. Leere Leistungsarten zählen nicht. Die <b>Zeugnisnote</b> ist der gerundete Durchschnitt (Rundung unter „Einstellungen“) und lässt sich überschreiben, z. B. mit einer pädagogischen Note oder „befreit“. <b>Kopfnoten</b> (z. B. Mitarbeit, Benehmen) stehen im Notenzeugnis anstelle der Tabelle zum Sozial- und Arbeitsverhalten; ihre Namen lassen sich unter „Einstellungen“ ändern.</div>
+  </div>
+  <div class="gwrap"><table class="gt nbt" id="nbTab"></table></div>
+</section>
+
+<section class="bt" id="tab-einst" hidden>
+  <div class="bcard">
+    <div class="brow"><b>Einstellungen</b><span style="flex:1"></span>
+      <button class="btn primary" id="eOut">Einstellungen exportieren (JSON)</button>
+      <label class="file btn">Einstellungen importieren (JSON) …<input type="file" id="eIn" accept=".json"></label></div>
+    <div class="bnote">Die JSON-Datei enthält Schulname, Logo und Wappen, die Vorlagen der Klassenstufen (Fächer und Kompetenzen), die Textbausteine für nf-Begründungen, die Auswahllisten und die Bereichsüberschriften. Klassendaten (Namen, Bewertungen) sind nicht darin, die stehen in der Excel oder der Klassendaten-CSV.</div>
+  </div>
+  <div class="bgrid2" style="max-width:none">
+    <div class="bcard">
+      <h2>Schule</h2>
+      <div class="brow"><label style="flex:1">Schulname (zwei Zeilen möglich)<textarea id="eSchule" rows="2" style="font:inherit;padding:5px;border:1px solid var(--line);border-radius:6px"></textarea></label></div>
+      <div class="brow"><label style="flex:1">Untertitel<input id="eUnter"></label><label>Ort<input id="eOrt"></label></div>
+      <h3>Wappen (links) und Logo (rechts)</h3>
+      <div class="brow" id="eBilder"></div>
+      <div class="bnote">Gilt für Vorschau, PDF und Word.</div>
+    </div>
+    <div class="bcard">
+      <h2>Textbausteine für nf-Begründungen</h2>
+      <div class="bnote">Ein Baustein pro Zeile. Sie stehen im Assistenten zur Auswahl und in der exportierten Excel.</div>
+      <textarea id="eBaust" style="width:100%;min-height:150px;font:inherit;font-size:13px;padding:6px;border:1px solid var(--line);border-radius:6px"></textarea>
+      <h3>Auswahllisten</h3>
+      <div class="bnote" id="eListen"></div>
+      <h3>Notenberechnung</h3>
+      <div class="brow"><label style="flex:1">Kopfnoten der Notenklassen (durch Komma getrennt)<input id="eKopf"></label></div>
+      <div class="brow"><label>Wert von + und − (2+ = 2 − x)<input id="eTend" size="5"></label><label>Aufrunden zur schlechteren Note ab Nachkomma<input id="eGrenze" size="5"></label></div>
+      <div class="bnote">Standard: 2+ = 1,75 und 2− = 2,25; ab x,50 wird die schlechtere Note vorgeschlagen (2,50 → 3).</div>
+    </div>
+  </div>
+  <div class="bcard" id="adCard">
+    <div class="brow"><h2 style="margin:0">Admin: Fächer und Kompetenzen bearbeiten</h2><span style="flex:1"></span>
+      <label>Bearbeiten: <select id="adZiel"></select></label>
+      <button class="btn" id="adLock">🔒 Bearbeiten freischalten</button></div>
+    <div class="bnote">Hier lassen sich Fächer umbenennen, sortieren, löschen und ergänzen, ebenso die Kompetenzen und Bereichsüberschriften eines Fachs. „Aktuelle Klasse“ ändert die geöffnete Klasse (Bewertungen wandern mit, beim Löschen gehen die Bewertungen dieser Zeile verloren). Eine <b>Vorlage</b> ändern wirkt erst auf Klassen, die danach aus ihr angelegt werden. Die Sperre schützt nur vor versehentlichen Änderungen, sie ist kein Passwortschutz.</div>
+    <div id="adBody" class="adb"></div>
+  </div>
+  <div class="bcard">
+    <div class="brow"><h2 style="margin:0">Vorlagen der Klassenstufen</h2><span style="flex:1"></span>
+      <button class="btn" id="eVAkt">Fächer der aktuellen Klasse als Vorlage speichern …</button>
+      <label class="file btn">Vorlage aus Kompetenzen-CSV …<input type="file" id="eVCsv" accept=".csv,.txt"></label></div>
+    <div class="bnote">Aus einer Vorlage wird unter „Start“ eine neue Klasse angelegt. Auch die „Excel-Vorlage“ im Zeugnis-Teil nutzt diese Liste.</div>
+    <table class="bm" id="eVTab" style="margin-top:8px"></table>
+  </div>
+</section>
+
+<section class="bt" id="tab-bem" hidden>
+  <div class="bcard">
+    <div class="brow"><b>Zeugnisbemerkungen</b><span style="flex:1"></span><button class="btn" id="bAlle">Begründungen in alle leeren Bemerkungen übernehmen</button></div>
+    <div class="bnote">Nur die Spalte „Zeugnisbemerkung“ kommt ins Zeugnis. Ohne Text erscheint „- keine –“.</div>
+  </div>
+  <table class="bm" id="bTab"></table>
+</section>

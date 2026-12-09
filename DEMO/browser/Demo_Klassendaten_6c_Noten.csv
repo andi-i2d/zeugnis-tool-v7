@@ -1,0 +1,1159 @@
+﻿Name;Vorname;Fach;Nr;Bereich;Kompetenz;Wert
+;;Klasse;;;Klasse;6c
+;;Klasse;;;Zeugnisart;Jahreszeugnis
+;;Klasse;;;Schuljahr;2026/27
+;;Klasse;;;Bewertung;Noten
+;;Klasse;;;Kopfnoten;Mitarbeit, Benehmen
+Albers;Jonas;Stammdaten;;;Klasse;6c
+Albers;Jonas;Stammdaten;;;Rel/Ethik;ev. Religion
+Albers;Jonas;Stammdaten;;;Wahlfach;Französisch
+Albers;Jonas;Stammdaten;;;e (Halbjahr);2
+Albers;Jonas;Stammdaten;;;ue (Halbjahr);0
+Albers;Jonas;Stammdaten;;;e (Jahr);3
+Albers;Jonas;Stammdaten;;;ue (Jahr);0
+Albers;Jonas;Stammdaten;;;versp. (Jahr);0
+Albers;Jonas;Religion;Note;schriftlich;Test 1;1
+Albers;Jonas;Religion;Note;schriftlich;Test 2;3
+Albers;Jonas;Religion;Note;mündlich;mündlich 1;2+
+Albers;Jonas;Religion;Note;mündlich;mündlich 2;3
+Albers;Jonas;Deutsch;Note;schriftlich;KA 1;2
+Albers;Jonas;Deutsch;Note;schriftlich;KA 2;1-
+Albers;Jonas;Deutsch;Note;schriftlich;KA 3;3
+Albers;Jonas;Deutsch;Note;mündlich;mündlich 1;1
+Albers;Jonas;Deutsch;Note;mündlich;mündlich 2;1
+Albers;Jonas;Deutsch;Note;mündlich;Vokabeltest;1-
+Albers;Jonas;Englisch;Note;schriftlich;KA 1;2-
+Albers;Jonas;Englisch;Note;schriftlich;KA 2;3+
+Albers;Jonas;Englisch;Note;schriftlich;KA 3;2+
+Albers;Jonas;Englisch;Note;mündlich;mündlich 1;3
+Albers;Jonas;Englisch;Note;mündlich;mündlich 2;2
+Albers;Jonas;Englisch;Note;mündlich;Vokabeltest;1
+Albers;Jonas;Mathematik;Note;schriftlich;KA 1;1-
+Albers;Jonas;Mathematik;Note;schriftlich;KA 2;3-
+Albers;Jonas;Mathematik;Note;schriftlich;KA 3;2-
+Albers;Jonas;Mathematik;Note;mündlich;mündlich 1;3
+Albers;Jonas;Mathematik;Note;mündlich;mündlich 2;2
+Albers;Jonas;Mathematik;Note;mündlich;Vokabeltest;2
+Albers;Jonas;Gesellschaftslehre;Note;schriftlich;Test 1;2+
+Albers;Jonas;Gesellschaftslehre;Note;schriftlich;Test 2;2+
+Albers;Jonas;Gesellschaftslehre;Note;mündlich;mündlich 1;2
+Albers;Jonas;Gesellschaftslehre;Note;mündlich;mündlich 2;1
+Albers;Jonas;Französisch;Note;schriftlich;KA 1;3
+Albers;Jonas;Französisch;Note;schriftlich;KA 2;1-
+Albers;Jonas;Französisch;Note;schriftlich;KA 3;2
+Albers;Jonas;Französisch;Note;mündlich;mündlich 1;1
+Albers;Jonas;Französisch;Note;mündlich;mündlich 2;3+
+Albers;Jonas;Französisch;Note;mündlich;Vokabeltest;2
+Albers;Jonas;Sport;Note;praktisch;Leichtathletik;1
+Albers;Jonas;Sport;Note;praktisch;Ballspiele;1-
+Albers;Jonas;Sport;Note;praktisch;Turnen;2+
+Albers;Jonas;Sport;Note;Theorie;Test;1
+Albers;Jonas;Musik;Note;praktisch;Projekt 1;2
+Albers;Jonas;Musik;Note;praktisch;Projekt 2;1
+Albers;Jonas;Musik;Note;mündlich;mündlich;2+
+Albers;Jonas;Bildende Kunst;Note;praktisch;Projekt 1;3
+Albers;Jonas;Bildende Kunst;Note;praktisch;Projekt 2;2
+Albers;Jonas;Bildende Kunst;Note;mündlich;mündlich;2-
+Albers;Jonas;Naturwissenschaften;Note;schriftlich;Test 1;2
+Albers;Jonas;Naturwissenschaften;Note;schriftlich;Test 2;3
+Albers;Jonas;Naturwissenschaften;Note;mündlich;mündlich 1;3
+Albers;Jonas;Naturwissenschaften;Note;mündlich;mündlich 2;3-
+Albers;Jonas;Kopfnote;;;Mitarbeit;2
+Albers;Jonas;Kopfnote;;;Benehmen;1
+Bauer;Mila;Stammdaten;;;Klasse;6c
+Bauer;Mila;Stammdaten;;;Rel/Ethik;kath. Religion
+Bauer;Mila;Stammdaten;;;Wahlfach;Orientierungsangebot
+Bauer;Mila;Stammdaten;;;e (Halbjahr);3
+Bauer;Mila;Stammdaten;;;ue (Halbjahr);0
+Bauer;Mila;Stammdaten;;;e (Jahr);6
+Bauer;Mila;Stammdaten;;;ue (Jahr);0
+Bauer;Mila;Stammdaten;;;versp. (Jahr);0
+Bauer;Mila;Religion;Note;schriftlich;Test 1;4
+Bauer;Mila;Religion;Note;schriftlich;Test 2;4
+Bauer;Mila;Religion;Note;mündlich;mündlich 1;3
+Bauer;Mila;Religion;Note;mündlich;mündlich 2;3
+Bauer;Mila;Deutsch;Note;schriftlich;KA 1;3
+Bauer;Mila;Deutsch;Note;schriftlich;KA 2;2
+Bauer;Mila;Deutsch;Note;schriftlich;KA 3;3+
+Bauer;Mila;Deutsch;Note;mündlich;mündlich 1;3
+Bauer;Mila;Deutsch;Note;mündlich;mündlich 2;3-
+Bauer;Mila;Deutsch;Note;mündlich;Vokabeltest;2
+Bauer;Mila;Englisch;Note;schriftlich;KA 1;3
+Bauer;Mila;Englisch;Note;schriftlich;KA 2;2
+Bauer;Mila;Englisch;Note;schriftlich;KA 3;4-
+Bauer;Mila;Englisch;Note;mündlich;mündlich 1;2
+Bauer;Mila;Englisch;Note;mündlich;mündlich 2;4
+Bauer;Mila;Englisch;Note;mündlich;Vokabeltest;2
+Bauer;Mila;Mathematik;Note;schriftlich;KA 1;2-
+Bauer;Mila;Mathematik;Note;schriftlich;KA 2;3+
+Bauer;Mila;Mathematik;Note;schriftlich;KA 3;4
+Bauer;Mila;Mathematik;Note;mündlich;mündlich 1;3
+Bauer;Mila;Mathematik;Note;mündlich;mündlich 2;3
+Bauer;Mila;Mathematik;Note;mündlich;Vokabeltest;3
+Bauer;Mila;Gesellschaftslehre;Note;schriftlich;Test 1;4+
+Bauer;Mila;Gesellschaftslehre;Note;schriftlich;Test 2;3
+Bauer;Mila;Gesellschaftslehre;Note;mündlich;mündlich 1;4+
+Bauer;Mila;Gesellschaftslehre;Note;mündlich;mündlich 2;3+
+Bauer;Mila;Orientierungsangebot;Note;schriftlich;Test 1;3+
+Bauer;Mila;Orientierungsangebot;Note;schriftlich;Test 2;4
+Bauer;Mila;Orientierungsangebot;Note;mündlich;mündlich 1;3
+Bauer;Mila;Orientierungsangebot;Note;mündlich;mündlich 2;3
+Bauer;Mila;Sport;Note;praktisch;Leichtathletik;2
+Bauer;Mila;Sport;Note;praktisch;Ballspiele;2
+Bauer;Mila;Sport;Note;praktisch;Turnen;2
+Bauer;Mila;Sport;Note;Theorie;Test;2
+Bauer;Mila;Musik;Note;praktisch;Projekt 1;2+
+Bauer;Mila;Musik;Note;praktisch;Projekt 2;2
+Bauer;Mila;Musik;Note;mündlich;mündlich;2-
+Bauer;Mila;Bildende Kunst;Note;praktisch;Projekt 1;3-
+Bauer;Mila;Bildende Kunst;Note;praktisch;Projekt 2;3+
+Bauer;Mila;Bildende Kunst;Note;mündlich;mündlich;3+
+Bauer;Mila;Naturwissenschaften;Note;schriftlich;Test 1;4-
+Bauer;Mila;Naturwissenschaften;Note;schriftlich;Test 2;4
+Bauer;Mila;Naturwissenschaften;Note;mündlich;mündlich 1;3
+Bauer;Mila;Naturwissenschaften;Note;mündlich;mündlich 2;4+
+Bauer;Mila;Kopfnote;;;Mitarbeit;3
+Bauer;Mila;Kopfnote;;;Benehmen;2
+Çelik;Deniz;Stammdaten;;;Klasse;6c
+Çelik;Deniz;Stammdaten;;;Rel/Ethik;Ethik
+Çelik;Deniz;Stammdaten;;;Wahlfach;Orientierungsangebot
+Çelik;Deniz;Stammdaten;;;e (Halbjahr);6
+Çelik;Deniz;Stammdaten;;;ue (Halbjahr);1
+Çelik;Deniz;Stammdaten;;;e (Jahr);12
+Çelik;Deniz;Stammdaten;;;ue (Jahr);2
+Çelik;Deniz;Stammdaten;;;versp. (Jahr);2
+Çelik;Deniz;Ethik;Note;schriftlich;Test 1;4-
+Çelik;Deniz;Ethik;Note;schriftlich;Test 2;5+
+Çelik;Deniz;Ethik;Note;mündlich;mündlich 1;3+
+Çelik;Deniz;Ethik;Note;mündlich;mündlich 2;4+
+Çelik;Deniz;Deutsch;Note;schriftlich;KA 1;4+
+Çelik;Deniz;Deutsch;Note;schriftlich;KA 2;4
+Çelik;Deniz;Deutsch;Note;schriftlich;KA 3;3
+Çelik;Deniz;Deutsch;Note;mündlich;mündlich 1;4
+Çelik;Deniz;Deutsch;Note;mündlich;mündlich 2;5
+Çelik;Deniz;Deutsch;Note;mündlich;Vokabeltest;3
+Çelik;Deniz;Englisch;Note;schriftlich;KA 1;5
+Çelik;Deniz;Englisch;Note;schriftlich;KA 2;4+
+Çelik;Deniz;Englisch;Note;schriftlich;KA 3;4+
+Çelik;Deniz;Englisch;Note;mündlich;mündlich 1;4
+Çelik;Deniz;Englisch;Note;mündlich;mündlich 2;3
+Çelik;Deniz;Englisch;Note;mündlich;Vokabeltest;3-
+Çelik;Deniz;Mathematik;Note;schriftlich;KA 1;4
+Çelik;Deniz;Mathematik;Note;schriftlich;KA 2;4+
+Çelik;Deniz;Mathematik;Note;schriftlich;KA 3;4
+Çelik;Deniz;Mathematik;Note;mündlich;mündlich 1;3-
+Çelik;Deniz;Mathematik;Note;mündlich;mündlich 2;3+
+Çelik;Deniz;Mathematik;Note;mündlich;Vokabeltest;4
+Çelik;Deniz;Gesellschaftslehre;Note;schriftlich;Test 1;5
+Çelik;Deniz;Gesellschaftslehre;Note;schriftlich;Test 2;3
+Çelik;Deniz;Gesellschaftslehre;Note;mündlich;mündlich 1;3
+Çelik;Deniz;Gesellschaftslehre;Note;mündlich;mündlich 2;3
+Çelik;Deniz;Orientierungsangebot;Note;schriftlich;Test 1;4-
+Çelik;Deniz;Orientierungsangebot;Note;schriftlich;Test 2;5
+Çelik;Deniz;Orientierungsangebot;Note;mündlich;mündlich 1;3
+Çelik;Deniz;Orientierungsangebot;Note;mündlich;mündlich 2;3
+Çelik;Deniz;Sport;Note;praktisch;Leichtathletik;2
+Çelik;Deniz;Sport;Note;praktisch;Ballspiele;3-
+Çelik;Deniz;Sport;Note;praktisch;Turnen;3-
+Çelik;Deniz;Sport;Note;Theorie;Test;4
+Çelik;Deniz;Musik;Note;praktisch;Projekt 1;3-
+Çelik;Deniz;Musik;Note;praktisch;Projekt 2;2+
+Çelik;Deniz;Musik;Note;mündlich;mündlich;3
+Çelik;Deniz;Bildende Kunst;Note;praktisch;Projekt 1;3
+Çelik;Deniz;Bildende Kunst;Note;praktisch;Projekt 2;3
+Çelik;Deniz;Bildende Kunst;Note;mündlich;mündlich;3+
+Çelik;Deniz;Naturwissenschaften;Note;schriftlich;Test 1;4-
+Çelik;Deniz;Naturwissenschaften;Note;schriftlich;Test 2;5
+Çelik;Deniz;Naturwissenschaften;Note;mündlich;mündlich 1;3
+Çelik;Deniz;Naturwissenschaften;Note;mündlich;mündlich 2;5-
+Çelik;Deniz;Kopfnote;;;Mitarbeit;4
+Çelik;Deniz;Kopfnote;;;Benehmen;3
+Çelik;Deniz;Zeugnisbemerkung;;;;Deniz nahm an der Streitschlichter-AG teil. -/-
+Dietrich;Lea Marie;Stammdaten;;;Klasse;6c
+Dietrich;Lea Marie;Stammdaten;;;Rel/Ethik;ev. Religion
+Dietrich;Lea Marie;Stammdaten;;;Wahlfach;Französisch
+Dietrich;Lea Marie;Stammdaten;;;e (Halbjahr);0
+Dietrich;Lea Marie;Stammdaten;;;ue (Halbjahr);0
+Dietrich;Lea Marie;Stammdaten;;;e (Jahr);0
+Dietrich;Lea Marie;Stammdaten;;;ue (Jahr);0
+Dietrich;Lea Marie;Stammdaten;;;versp. (Jahr);0
+Dietrich;Lea Marie;Religion;Note;schriftlich;Test 1;1
+Dietrich;Lea Marie;Religion;Note;schriftlich;Test 2;2-
+Dietrich;Lea Marie;Religion;Note;mündlich;mündlich 1;1
+Dietrich;Lea Marie;Religion;Note;mündlich;mündlich 2;1-
+Dietrich;Lea Marie;Deutsch;Note;schriftlich;KA 1;2-
+Dietrich;Lea Marie;Deutsch;Note;schriftlich;KA 2;2-
+Dietrich;Lea Marie;Deutsch;Note;schriftlich;KA 3;1
+Dietrich;Lea Marie;Deutsch;Note;mündlich;mündlich 1;1
+Dietrich;Lea Marie;Deutsch;Note;mündlich;mündlich 2;1
+Dietrich;Lea Marie;Deutsch;Note;mündlich;Vokabeltest;2
+Dietrich;Lea Marie;Englisch;Note;schriftlich;KA 1;1
+Dietrich;Lea Marie;Englisch;Note;schriftlich;KA 2;2
+Dietrich;Lea Marie;Englisch;Note;schriftlich;KA 3;1-
+Dietrich;Lea Marie;Englisch;Note;mündlich;mündlich 1;2
+Dietrich;Lea Marie;Englisch;Note;mündlich;mündlich 2;1
+Dietrich;Lea Marie;Englisch;Note;mündlich;Vokabeltest;1
+Dietrich;Lea Marie;Mathematik;Note;schriftlich;KA 1;1
+Dietrich;Lea Marie;Mathematik;Note;schriftlich;KA 2;1
+Dietrich;Lea Marie;Mathematik;Note;schriftlich;KA 3;1
+Dietrich;Lea Marie;Mathematik;Note;mündlich;mündlich 1;2
+Dietrich;Lea Marie;Mathematik;Note;mündlich;mündlich 2;1-
+Dietrich;Lea Marie;Mathematik;Note;mündlich;Vokabeltest;1
+Dietrich;Lea Marie;Gesellschaftslehre;Note;schriftlich;Test 1;1
+Dietrich;Lea Marie;Gesellschaftslehre;Note;schriftlich;Test 2;2
+Dietrich;Lea Marie;Gesellschaftslehre;Note;mündlich;mündlich 1;1-
+Dietrich;Lea Marie;Gesellschaftslehre;Note;mündlich;mündlich 2;1
+Dietrich;Lea Marie;Französisch;Note;schriftlich;KA 1;1
+Dietrich;Lea Marie;Französisch;Note;schriftlich;KA 2;1
+Dietrich;Lea Marie;Französisch;Note;schriftlich;KA 3;2+
+Dietrich;Lea Marie;Französisch;Note;mündlich;mündlich 1;1
+Dietrich;Lea Marie;Französisch;Note;mündlich;mündlich 2;2+
+Dietrich;Lea Marie;Französisch;Note;mündlich;Vokabeltest;2
+Dietrich;Lea Marie;Sport;Note;praktisch;Leichtathletik;1-
+Dietrich;Lea Marie;Sport;Note;praktisch;Ballspiele;2
+Dietrich;Lea Marie;Sport;Note;praktisch;Turnen;1
+Dietrich;Lea Marie;Sport;Note;Theorie;Test;1
+Dietrich;Lea Marie;Musik;Note;praktisch;Projekt 1;1
+Dietrich;Lea Marie;Musik;Note;praktisch;Projekt 2;1
+Dietrich;Lea Marie;Musik;Note;mündlich;mündlich;1
+Dietrich;Lea Marie;Bildende Kunst;Note;praktisch;Projekt 1;1
+Dietrich;Lea Marie;Bildende Kunst;Note;praktisch;Projekt 2;1
+Dietrich;Lea Marie;Bildende Kunst;Note;mündlich;mündlich;1-
+Dietrich;Lea Marie;Naturwissenschaften;Note;schriftlich;Test 1;2
+Dietrich;Lea Marie;Naturwissenschaften;Note;schriftlich;Test 2;1
+Dietrich;Lea Marie;Naturwissenschaften;Note;mündlich;mündlich 1;1
+Dietrich;Lea Marie;Naturwissenschaften;Note;mündlich;mündlich 2;2-
+Dietrich;Lea Marie;Kopfnote;;;Mitarbeit;1
+Dietrich;Lea Marie;Kopfnote;;;Benehmen;1
+Dietrich;Lea Marie;Zeugnisbemerkung;;;;Lea Marie vertrat die Klasse als Klassensprecherin. -/-
+Engel;Tim;Stammdaten;;;Klasse;6c
+Engel;Tim;Stammdaten;;;Rel/Ethik;kath. Religion
+Engel;Tim;Stammdaten;;;Wahlfach;Orientierungsangebot
+Engel;Tim;Stammdaten;;;e (Halbjahr);9
+Engel;Tim;Stammdaten;;;ue (Halbjahr);2
+Engel;Tim;Stammdaten;;;e (Jahr);18
+Engel;Tim;Stammdaten;;;ue (Jahr);4
+Engel;Tim;Stammdaten;;;versp. (Jahr);2
+Engel;Tim;Religion;Note;schriftlich;Test 1;5
+Engel;Tim;Religion;Note;schriftlich;Test 2;4+
+Engel;Tim;Religion;Note;mündlich;mündlich 1;5
+Engel;Tim;Religion;Note;mündlich;mündlich 2;3
+Engel;Tim;Deutsch;Note;schriftlich;KA 1;4
+Engel;Tim;Deutsch;Note;schriftlich;KA 2;3+
+Engel;Tim;Deutsch;Note;schriftlich;KA 3;4-
+Engel;Tim;Deutsch;Note;mündlich;mündlich 1;5
+Engel;Tim;Deutsch;Note;mündlich;mündlich 2;5
+Engel;Tim;Deutsch;Note;mündlich;Vokabeltest;4
+Engel;Tim;Englisch;Note;schriftlich;KA 1;5+
+Engel;Tim;Englisch;Note;schriftlich;KA 2;5
+Engel;Tim;Englisch;Note;mündlich;mündlich 1;3+
+Engel;Tim;Englisch;Note;mündlich;mündlich 2;5
+Engel;Tim;Englisch;Note;mündlich;Vokabeltest;5-
+Engel;Tim;Mathematik;Note;schriftlich;KA 1;5
+Engel;Tim;Mathematik;Note;schriftlich;KA 2;4
+Engel;Tim;Mathematik;Note;schriftlich;KA 3;5-
+Engel;Tim;Mathematik;Note;mündlich;mündlich 1;5-
+Engel;Tim;Mathematik;Note;mündlich;mündlich 2;4+
+Engel;Tim;Mathematik;Note;mündlich;Vokabeltest;4
+Engel;Tim;Gesellschaftslehre;Note;schriftlich;Test 1;5-
+Engel;Tim;Gesellschaftslehre;Note;schriftlich;Test 2;4-
+Engel;Tim;Gesellschaftslehre;Note;mündlich;mündlich 1;4
+Engel;Tim;Gesellschaftslehre;Note;mündlich;mündlich 2;5+
+Engel;Tim;Orientierungsangebot;Note;schriftlich;Test 1;4
+Engel;Tim;Orientierungsangebot;Note;schriftlich;Test 2;5
+Engel;Tim;Orientierungsangebot;Note;mündlich;mündlich 1;4
+Engel;Tim;Orientierungsangebot;Note;mündlich;mündlich 2;5
+Engel;Tim;Sport;Note;praktisch;Leichtathletik;3
+Engel;Tim;Sport;Note;praktisch;Ballspiele;3+
+Engel;Tim;Sport;Note;praktisch;Turnen;3-
+Engel;Tim;Sport;Note;Theorie;Test;4
+Engel;Tim;Musik;Note;praktisch;Projekt 1;3+
+Engel;Tim;Musik;Note;praktisch;Projekt 2;3
+Engel;Tim;Musik;Note;mündlich;mündlich;4-
+Engel;Tim;Bildende Kunst;Note;praktisch;Projekt 1;3
+Engel;Tim;Bildende Kunst;Note;praktisch;Projekt 2;4+
+Engel;Tim;Bildende Kunst;Note;mündlich;mündlich;5+
+Engel;Tim;Naturwissenschaften;Note;schriftlich;Test 1;5
+Engel;Tim;Naturwissenschaften;Note;schriftlich;Test 2;3+
+Engel;Tim;Naturwissenschaften;Note;mündlich;mündlich 1;4
+Engel;Tim;Naturwissenschaften;Note;mündlich;mündlich 2;4+
+Engel;Tim;Kopfnote;;;Mitarbeit;4
+Engel;Tim;Kopfnote;;;Benehmen;4
+Fuchs;Hannah;Stammdaten;;;Klasse;6c
+Fuchs;Hannah;Stammdaten;;;Rel/Ethik;Ethik
+Fuchs;Hannah;Stammdaten;;;Wahlfach;Französisch
+Fuchs;Hannah;Stammdaten;;;e (Halbjahr);1
+Fuchs;Hannah;Stammdaten;;;ue (Halbjahr);0
+Fuchs;Hannah;Stammdaten;;;e (Jahr);2
+Fuchs;Hannah;Stammdaten;;;ue (Jahr);0
+Fuchs;Hannah;Stammdaten;;;versp. (Jahr);0
+Fuchs;Hannah;Ethik;Note;schriftlich;Test 1;3-
+Fuchs;Hannah;Ethik;Note;schriftlich;Test 2;3-
+Fuchs;Hannah;Ethik;Note;mündlich;mündlich 1;2
+Fuchs;Hannah;Ethik;Note;mündlich;mündlich 2;2+
+Fuchs;Hannah;Deutsch;Note;schriftlich;KA 1;4+
+Fuchs;Hannah;Deutsch;Note;schriftlich;KA 2;3-
+Fuchs;Hannah;Deutsch;Note;schriftlich;KA 3;3-
+Fuchs;Hannah;Deutsch;Note;mündlich;mündlich 1;2
+Fuchs;Hannah;Deutsch;Note;mündlich;mündlich 2;2-
+Fuchs;Hannah;Deutsch;Note;mündlich;Vokabeltest;2-
+Fuchs;Hannah;Englisch;Note;schriftlich;KA 1;1-
+Fuchs;Hannah;Englisch;Note;schriftlich;KA 2;3-
+Fuchs;Hannah;Englisch;Note;schriftlich;KA 3;3-
+Fuchs;Hannah;Englisch;Note;mündlich;mündlich 1;2
+Fuchs;Hannah;Englisch;Note;mündlich;mündlich 2;2+
+Fuchs;Hannah;Englisch;Note;mündlich;Vokabeltest;2-
+Fuchs;Hannah;Mathematik;Note;schriftlich;KA 1;3+
+Fuchs;Hannah;Mathematik;Note;schriftlich;KA 2;2-
+Fuchs;Hannah;Mathematik;Note;schriftlich;KA 3;2
+Fuchs;Hannah;Mathematik;Note;mündlich;mündlich 1;3
+Fuchs;Hannah;Mathematik;Note;mündlich;mündlich 2;2
+Fuchs;Hannah;Mathematik;Note;mündlich;Vokabeltest;2
+Fuchs;Hannah;Gesellschaftslehre;Note;schriftlich;Test 1;4
+Fuchs;Hannah;Gesellschaftslehre;Note;schriftlich;Test 2;2
+Fuchs;Hannah;Gesellschaftslehre;Note;mündlich;mündlich 1;3
+Fuchs;Hannah;Gesellschaftslehre;Note;mündlich;mündlich 2;3
+Fuchs;Hannah;Französisch;Note;schriftlich;KA 1;3
+Fuchs;Hannah;Französisch;Note;schriftlich;KA 2;3
+Fuchs;Hannah;Französisch;Note;schriftlich;KA 3;2-
+Fuchs;Hannah;Französisch;Note;mündlich;mündlich 1;2-
+Fuchs;Hannah;Französisch;Note;mündlich;mündlich 2;2
+Fuchs;Hannah;Französisch;Note;mündlich;Vokabeltest;1-
+Fuchs;Hannah;Sport;Note;praktisch;Leichtathletik;1-
+Fuchs;Hannah;Sport;Note;praktisch;Ballspiele;2+
+Fuchs;Hannah;Sport;Note;praktisch;Turnen;2-
+Fuchs;Hannah;Sport;Note;Theorie;Test;3
+Fuchs;Hannah;Musik;Note;praktisch;Projekt 1;3
+Fuchs;Hannah;Musik;Note;praktisch;Projekt 2;2-
+Fuchs;Hannah;Musik;Note;mündlich;mündlich;2
+Fuchs;Hannah;Bildende Kunst;Note;praktisch;Projekt 1;2+
+Fuchs;Hannah;Bildende Kunst;Note;praktisch;Projekt 2;2-
+Fuchs;Hannah;Bildende Kunst;Note;mündlich;mündlich;2+
+Fuchs;Hannah;Naturwissenschaften;Note;schriftlich;Test 1;3+
+Fuchs;Hannah;Naturwissenschaften;Note;schriftlich;Test 2;3
+Fuchs;Hannah;Naturwissenschaften;Note;mündlich;mündlich 1;2
+Fuchs;Hannah;Naturwissenschaften;Note;mündlich;mündlich 2;3+
+Fuchs;Hannah;Kopfnote;;;Mitarbeit;2
+Fuchs;Hannah;Kopfnote;;;Benehmen;2
+Gashi;Arben;Stammdaten;;;Klasse;6c
+Gashi;Arben;Stammdaten;;;Rel/Ethik;Ethik
+Gashi;Arben;Stammdaten;;;Wahlfach;Orientierungsangebot
+Gashi;Arben;Stammdaten;;;e (Halbjahr);3
+Gashi;Arben;Stammdaten;;;ue (Halbjahr);0
+Gashi;Arben;Stammdaten;;;e (Jahr);5
+Gashi;Arben;Stammdaten;;;ue (Jahr);0
+Gashi;Arben;Stammdaten;;;versp. (Jahr);0
+Gashi;Arben;Ethik;Note;schriftlich;Test 1;2
+Gashi;Arben;Ethik;Note;schriftlich;Test 2;4
+Gashi;Arben;Ethik;Note;mündlich;mündlich 1;3
+Gashi;Arben;Ethik;Note;mündlich;mündlich 2;4
+Gashi;Arben;Deutsch;Note;schriftlich;KA 1;4+
+Gashi;Arben;Deutsch;Note;schriftlich;KA 2;3-
+Gashi;Arben;Deutsch;Note;schriftlich;KA 3;2
+Gashi;Arben;Deutsch;Note;mündlich;mündlich 1;3
+Gashi;Arben;Deutsch;Note;mündlich;mündlich 2;3+
+Gashi;Arben;Deutsch;Note;mündlich;Vokabeltest;4+
+Gashi;Arben;Englisch;Note;schriftlich;KA 1;4+
+Gashi;Arben;Englisch;Note;schriftlich;KA 2;3
+Gashi;Arben;Englisch;Note;schriftlich;KA 3;4+
+Gashi;Arben;Englisch;Note;mündlich;mündlich 1;3+
+Gashi;Arben;Englisch;Note;mündlich;mündlich 2;4+
+Gashi;Arben;Englisch;Note;mündlich;Vokabeltest;2
+Gashi;Arben;Mathematik;Note;schriftlich;KA 1;3-
+Gashi;Arben;Mathematik;Note;schriftlich;KA 2;2+
+Gashi;Arben;Mathematik;Note;schriftlich;KA 3;3
+Gashi;Arben;Mathematik;Note;mündlich;mündlich 1;4
+Gashi;Arben;Mathematik;Note;mündlich;mündlich 2;4+
+Gashi;Arben;Mathematik;Note;mündlich;Vokabeltest;3-
+Gashi;Arben;Gesellschaftslehre;Note;schriftlich;Test 1;4-
+Gashi;Arben;Gesellschaftslehre;Note;schriftlich;Test 2;3
+Gashi;Arben;Gesellschaftslehre;Note;mündlich;mündlich 1;3
+Gashi;Arben;Gesellschaftslehre;Note;mündlich;mündlich 2;2
+Gashi;Arben;Orientierungsangebot;Note;schriftlich;Test 1;4
+Gashi;Arben;Orientierungsangebot;Note;schriftlich;Test 2;3
+Gashi;Arben;Orientierungsangebot;Note;mündlich;mündlich 1;4+
+Gashi;Arben;Orientierungsangebot;Note;mündlich;mündlich 2;3-
+Gashi;Arben;Sport;Note;praktisch;Leichtathletik;3
+Gashi;Arben;Sport;Note;praktisch;Ballspiele;4
+Gashi;Arben;Sport;Note;praktisch;Turnen;3+
+Gashi;Arben;Sport;Note;Theorie;Test;3-
+Gashi;Arben;Musik;Note;praktisch;Projekt 1;2
+Gashi;Arben;Musik;Note;praktisch;Projekt 2;3
+Gashi;Arben;Musik;Note;mündlich;mündlich;2
+Gashi;Arben;Bildende Kunst;Note;praktisch;Projekt 1;3-
+Gashi;Arben;Bildende Kunst;Note;praktisch;Projekt 2;4-
+Gashi;Arben;Bildende Kunst;Note;mündlich;mündlich;3-
+Gashi;Arben;Naturwissenschaften;Note;schriftlich;Test 1;3
+Gashi;Arben;Naturwissenschaften;Note;schriftlich;Test 2;2+
+Gashi;Arben;Naturwissenschaften;Note;mündlich;mündlich 1;4
+Gashi;Arben;Naturwissenschaften;Note;mündlich;mündlich 2;4
+Gashi;Arben;Kopfnote;;;Mitarbeit;3
+Gashi;Arben;Kopfnote;;;Benehmen;3
+Hartmann;Ole;Stammdaten;;;Klasse;6c
+Hartmann;Ole;Stammdaten;;;Rel/Ethik;ev. Religion
+Hartmann;Ole;Stammdaten;;;Wahlfach;Orientierungsangebot
+Hartmann;Ole;Stammdaten;;;e (Halbjahr);2
+Hartmann;Ole;Stammdaten;;;ue (Halbjahr);1
+Hartmann;Ole;Stammdaten;;;e (Jahr);4
+Hartmann;Ole;Stammdaten;;;ue (Jahr);1
+Hartmann;Ole;Stammdaten;;;versp. (Jahr);2
+Hartmann;Ole;Religion;Note;schriftlich;Test 1;3-
+Hartmann;Ole;Religion;Note;schriftlich;Test 2;3-
+Hartmann;Ole;Religion;Note;mündlich;mündlich 1;3
+Hartmann;Ole;Religion;Note;mündlich;mündlich 2;2-
+Hartmann;Ole;Deutsch;Note;schriftlich;KA 1;3
+Hartmann;Ole;Deutsch;Note;schriftlich;KA 2;3
+Hartmann;Ole;Deutsch;Note;schriftlich;KA 3;2+
+Hartmann;Ole;Deutsch;Note;mündlich;mündlich 1;4-
+Hartmann;Ole;Deutsch;Note;mündlich;mündlich 2;3+
+Hartmann;Ole;Deutsch;Note;mündlich;Vokabeltest;2+
+Hartmann;Ole;Englisch;Note;schriftlich;KA 1;3+
+Hartmann;Ole;Englisch;Note;schriftlich;KA 2;3
+Hartmann;Ole;Englisch;Note;schriftlich;KA 3;3
+Hartmann;Ole;Englisch;Note;mündlich;mündlich 1;3
+Hartmann;Ole;Englisch;Note;mündlich;mündlich 2;3+
+Hartmann;Ole;Englisch;Note;mündlich;Vokabeltest;3-
+Hartmann;Ole;Mathematik;Note;schriftlich;KA 1;3-
+Hartmann;Ole;Mathematik;Note;schriftlich;KA 2;4
+Hartmann;Ole;Mathematik;Note;schriftlich;KA 3;4
+Hartmann;Ole;Mathematik;Note;mündlich;mündlich 1;4+
+Hartmann;Ole;Mathematik;Note;mündlich;mündlich 2;2
+Hartmann;Ole;Mathematik;Note;mündlich;Vokabeltest;4-
+Hartmann;Ole;Gesellschaftslehre;Note;schriftlich;Test 1;3
+Hartmann;Ole;Gesellschaftslehre;Note;schriftlich;Test 2;4
+Hartmann;Ole;Gesellschaftslehre;Note;mündlich;mündlich 1;2+
+Hartmann;Ole;Gesellschaftslehre;Note;mündlich;mündlich 2;2+
+Hartmann;Ole;Orientierungsangebot;Note;schriftlich;Test 1;4+
+Hartmann;Ole;Orientierungsangebot;Note;schriftlich;Test 2;3-
+Hartmann;Ole;Orientierungsangebot;Note;mündlich;mündlich 1;2+
+Hartmann;Ole;Orientierungsangebot;Note;mündlich;mündlich 2;2-
+Hartmann;Ole;Sport;Note;praktisch;Leichtathletik;3
+Hartmann;Ole;Sport;Note;praktisch;Ballspiele;2-
+Hartmann;Ole;Sport;Note;praktisch;Turnen;3-
+Hartmann;Ole;Sport;Note;Theorie;Test;3+
+Hartmann;Ole;Musik;Note;praktisch;Projekt 1;2
+Hartmann;Ole;Musik;Note;praktisch;Projekt 2;2+
+Hartmann;Ole;Musik;Note;mündlich;mündlich;1
+Hartmann;Ole;Bildende Kunst;Note;praktisch;Projekt 1;3+
+Hartmann;Ole;Bildende Kunst;Note;praktisch;Projekt 2;3+
+Hartmann;Ole;Bildende Kunst;Note;mündlich;mündlich;3
+Hartmann;Ole;Naturwissenschaften;Note;schriftlich;Test 1;2+
+Hartmann;Ole;Naturwissenschaften;Note;schriftlich;Test 2;3
+Hartmann;Ole;Naturwissenschaften;Note;mündlich;mündlich 1;2-
+Hartmann;Ole;Naturwissenschaften;Note;mündlich;mündlich 2;3
+Hartmann;Ole;Kopfnote;;;Mitarbeit;2
+Hartmann;Ole;Kopfnote;;;Benehmen;3
+Ivanova;Sofia;Stammdaten;;;Klasse;6c
+Ivanova;Sofia;Stammdaten;;;Rel/Ethik;Ethik
+Ivanova;Sofia;Stammdaten;;;Wahlfach;Französisch
+Ivanova;Sofia;Stammdaten;;;e (Halbjahr);1
+Ivanova;Sofia;Stammdaten;;;ue (Halbjahr);0
+Ivanova;Sofia;Stammdaten;;;e (Jahr);1
+Ivanova;Sofia;Stammdaten;;;ue (Jahr);0
+Ivanova;Sofia;Stammdaten;;;versp. (Jahr);0
+Ivanova;Sofia;Ethik;Note;schriftlich;Test 1;2
+Ivanova;Sofia;Ethik;Note;schriftlich;Test 2;1
+Ivanova;Sofia;Ethik;Note;mündlich;mündlich 1;1
+Ivanova;Sofia;Ethik;Note;mündlich;mündlich 2;2
+Ivanova;Sofia;Deutsch;Note;schriftlich;KA 1;2
+Ivanova;Sofia;Deutsch;Note;schriftlich;KA 2;2
+Ivanova;Sofia;Deutsch;Note;schriftlich;KA 3;1
+Ivanova;Sofia;Deutsch;Note;mündlich;mündlich 1;1-
+Ivanova;Sofia;Deutsch;Note;mündlich;mündlich 2;2
+Ivanova;Sofia;Deutsch;Note;mündlich;Vokabeltest;2-
+Ivanova;Sofia;Englisch;Note;schriftlich;KA 1;2
+Ivanova;Sofia;Englisch;Note;schriftlich;KA 2;2-
+Ivanova;Sofia;Englisch;Note;schriftlich;KA 3;2+
+Ivanova;Sofia;Englisch;Note;mündlich;mündlich 1;3
+Ivanova;Sofia;Englisch;Note;mündlich;mündlich 2;2
+Ivanova;Sofia;Englisch;Note;mündlich;Vokabeltest;1
+Ivanova;Sofia;Mathematik;Note;schriftlich;KA 1;1-
+Ivanova;Sofia;Mathematik;Note;schriftlich;KA 2;3
+Ivanova;Sofia;Mathematik;Note;schriftlich;KA 3;2
+Ivanova;Sofia;Mathematik;Note;mündlich;mündlich 1;3+
+Ivanova;Sofia;Mathematik;Note;mündlich;mündlich 2;3+
+Ivanova;Sofia;Mathematik;Note;mündlich;Vokabeltest;2+
+Ivanova;Sofia;Gesellschaftslehre;Note;schriftlich;Test 1;2
+Ivanova;Sofia;Gesellschaftslehre;Note;schriftlich;Test 2;2
+Ivanova;Sofia;Gesellschaftslehre;Note;mündlich;mündlich 1;1
+Ivanova;Sofia;Gesellschaftslehre;Note;mündlich;mündlich 2;2
+Ivanova;Sofia;Französisch;Note;schriftlich;KA 1;2-
+Ivanova;Sofia;Französisch;Note;schriftlich;KA 2;1-
+Ivanova;Sofia;Französisch;Note;schriftlich;KA 3;2+
+Ivanova;Sofia;Französisch;Note;mündlich;mündlich 1;2
+Ivanova;Sofia;Französisch;Note;mündlich;mündlich 2;3-
+Ivanova;Sofia;Französisch;Note;mündlich;Vokabeltest;2
+Ivanova;Sofia;Sport;Note;praktisch;Leichtathletik;1-
+Ivanova;Sofia;Sport;Note;praktisch;Ballspiele;2
+Ivanova;Sofia;Sport;Note;praktisch;Turnen;1
+Ivanova;Sofia;Sport;Note;Theorie;Test;2-
+Ivanova;Sofia;Musik;Note;praktisch;Projekt 1;1-
+Ivanova;Sofia;Musik;Note;praktisch;Projekt 2;1
+Ivanova;Sofia;Musik;Note;mündlich;mündlich;3
+Ivanova;Sofia;Bildende Kunst;Note;praktisch;Projekt 1;1
+Ivanova;Sofia;Bildende Kunst;Note;praktisch;Projekt 2;2-
+Ivanova;Sofia;Bildende Kunst;Note;mündlich;mündlich;1
+Ivanova;Sofia;Naturwissenschaften;Note;schriftlich;Test 1;1
+Ivanova;Sofia;Naturwissenschaften;Note;schriftlich;Test 2;3-
+Ivanova;Sofia;Naturwissenschaften;Note;mündlich;mündlich 1;1
+Ivanova;Sofia;Naturwissenschaften;Note;mündlich;mündlich 2;2
+Ivanova;Sofia;Kopfnote;;;Mitarbeit;1
+Ivanova;Sofia;Kopfnote;;;Benehmen;2
+Jansen;Luis;Stammdaten;;;Klasse;6c
+Jansen;Luis;Stammdaten;;;Rel/Ethik;kath. Religion
+Jansen;Luis;Stammdaten;;;Wahlfach;Orientierungsangebot
+Jansen;Luis;Stammdaten;;;e (Halbjahr);5
+Jansen;Luis;Stammdaten;;;ue (Halbjahr);0
+Jansen;Luis;Stammdaten;;;e (Jahr);9
+Jansen;Luis;Stammdaten;;;ue (Jahr);0
+Jansen;Luis;Stammdaten;;;versp. (Jahr);0
+Jansen;Luis;Religion;Note;schriftlich;Test 1;3+
+Jansen;Luis;Religion;Note;schriftlich;Test 2;3
+Jansen;Luis;Religion;Note;mündlich;mündlich 1;4
+Jansen;Luis;Religion;Note;mündlich;mündlich 2;4-
+Jansen;Luis;Deutsch;Note;schriftlich;KA 1;3-
+Jansen;Luis;Deutsch;Note;schriftlich;KA 2;3+
+Jansen;Luis;Deutsch;Note;schriftlich;KA 3;5+
+Jansen;Luis;Deutsch;Note;mündlich;mündlich 1;5-
+Jansen;Luis;Deutsch;Note;mündlich;mündlich 2;3-
+Jansen;Luis;Deutsch;Note;mündlich;Vokabeltest;4
+Jansen;Luis;Englisch;Note;schriftlich;KA 1;3
+Jansen;Luis;Englisch;Note;schriftlich;KA 2;4+
+Jansen;Luis;Englisch;Note;schriftlich;KA 3;5
+Jansen;Luis;Englisch;Note;mündlich;mündlich 1;4
+Jansen;Luis;Englisch;Note;mündlich;mündlich 2;5
+Jansen;Luis;Englisch;Note;mündlich;Vokabeltest;4-
+Jansen;Luis;Mathematik;Note;schriftlich;KA 1;3-
+Jansen;Luis;Mathematik;Note;schriftlich;KA 2;3+
+Jansen;Luis;Mathematik;Note;schriftlich;KA 3;3+
+Jansen;Luis;Mathematik;Note;mündlich;mündlich 1;5-
+Jansen;Luis;Mathematik;Note;mündlich;mündlich 2;4-
+Jansen;Luis;Mathematik;Note;mündlich;Vokabeltest;4
+Jansen;Luis;Gesellschaftslehre;Note;schriftlich;Test 1;3+
+Jansen;Luis;Gesellschaftslehre;Note;schriftlich;Test 2;3
+Jansen;Luis;Gesellschaftslehre;Note;mündlich;mündlich 1;3+
+Jansen;Luis;Gesellschaftslehre;Note;mündlich;mündlich 2;5
+Jansen;Luis;Orientierungsangebot;Note;schriftlich;Test 1;5-
+Jansen;Luis;Orientierungsangebot;Note;schriftlich;Test 2;3+
+Jansen;Luis;Orientierungsangebot;Note;mündlich;mündlich 1;4+
+Jansen;Luis;Orientierungsangebot;Note;mündlich;mündlich 2;4
+Jansen;Luis;Sport;Note;praktisch;Leichtathletik;4+
+Jansen;Luis;Sport;Note;praktisch;Ballspiele;2
+Jansen;Luis;Sport;Note;praktisch;Turnen;2
+Jansen;Luis;Sport;Note;Theorie;Test;3+
+Jansen;Luis;Musik;Note;praktisch;Projekt 1;3+
+Jansen;Luis;Musik;Note;praktisch;Projekt 2;3
+Jansen;Luis;Musik;Note;mündlich;mündlich;3
+Jansen;Luis;Bildende Kunst;Note;praktisch;Projekt 1;2+
+Jansen;Luis;Bildende Kunst;Note;praktisch;Projekt 2;2+
+Jansen;Luis;Bildende Kunst;Note;mündlich;mündlich;2-
+Jansen;Luis;Naturwissenschaften;Note;schriftlich;Test 1;3-
+Jansen;Luis;Naturwissenschaften;Note;schriftlich;Test 2;4
+Jansen;Luis;Naturwissenschaften;Note;mündlich;mündlich 1;3
+Jansen;Luis;Naturwissenschaften;Note;mündlich;mündlich 2;4+
+Jansen;Luis;Kopfnote;;;Mitarbeit;3
+Jansen;Luis;Kopfnote;;;Benehmen;2
+Krüger;Emma;Stammdaten;;;Klasse;6c
+Krüger;Emma;Stammdaten;;;Rel/Ethik;ev. Religion
+Krüger;Emma;Stammdaten;;;Wahlfach;Französisch
+Krüger;Emma;Stammdaten;;;e (Halbjahr);0
+Krüger;Emma;Stammdaten;;;ue (Halbjahr);0
+Krüger;Emma;Stammdaten;;;e (Jahr);0
+Krüger;Emma;Stammdaten;;;ue (Jahr);0
+Krüger;Emma;Stammdaten;;;versp. (Jahr);0
+Krüger;Emma;Religion;Note;schriftlich;Test 1;3+
+Krüger;Emma;Religion;Note;schriftlich;Test 2;1
+Krüger;Emma;Religion;Note;mündlich;mündlich 1;3+
+Krüger;Emma;Religion;Note;mündlich;mündlich 2;1
+Krüger;Emma;Deutsch;Note;schriftlich;KA 1;1
+Krüger;Emma;Deutsch;Note;schriftlich;KA 2;1
+Krüger;Emma;Deutsch;Note;schriftlich;KA 3;3+
+Krüger;Emma;Deutsch;Note;mündlich;mündlich 1;1
+Krüger;Emma;Deutsch;Note;mündlich;mündlich 2;1
+Krüger;Emma;Deutsch;Note;mündlich;Vokabeltest;1
+Krüger;Emma;Englisch;Note;schriftlich;KA 1;2+
+Krüger;Emma;Englisch;Note;schriftlich;KA 2;1
+Krüger;Emma;Englisch;Note;schriftlich;KA 3;1
+Krüger;Emma;Englisch;Note;mündlich;mündlich 1;1
+Krüger;Emma;Englisch;Note;mündlich;mündlich 2;3
+Krüger;Emma;Englisch;Note;mündlich;Vokabeltest;2-
+Krüger;Emma;Mathematik;Note;schriftlich;KA 1;2
+Krüger;Emma;Mathematik;Note;schriftlich;KA 2;2+
+Krüger;Emma;Mathematik;Note;schriftlich;KA 3;2
+Krüger;Emma;Mathematik;Note;mündlich;mündlich 1;2+
+Krüger;Emma;Mathematik;Note;mündlich;mündlich 2;2
+Krüger;Emma;Mathematik;Note;mündlich;Vokabeltest;2
+Krüger;Emma;Gesellschaftslehre;Note;schriftlich;Test 1;1
+Krüger;Emma;Gesellschaftslehre;Note;schriftlich;Test 2;2-
+Krüger;Emma;Gesellschaftslehre;Note;mündlich;mündlich 1;3
+Krüger;Emma;Gesellschaftslehre;Note;mündlich;mündlich 2;1
+Krüger;Emma;Französisch;Note;schriftlich;KA 1;2+
+Krüger;Emma;Französisch;Note;schriftlich;KA 2;1-
+Krüger;Emma;Französisch;Note;schriftlich;KA 3;2
+Krüger;Emma;Französisch;Note;mündlich;mündlich 1;1
+Krüger;Emma;Französisch;Note;mündlich;mündlich 2;1
+Krüger;Emma;Französisch;Note;mündlich;Vokabeltest;2+
+Krüger;Emma;Sport;Note;praktisch;Leichtathletik;1
+Krüger;Emma;Sport;Note;praktisch;Ballspiele;1
+Krüger;Emma;Sport;Note;praktisch;Turnen;2+
+Krüger;Emma;Sport;Note;Theorie;Test;1
+Krüger;Emma;Musik;Note;praktisch;Projekt 1;1-
+Krüger;Emma;Musik;Note;praktisch;Projekt 2;2+
+Krüger;Emma;Musik;Note;mündlich;mündlich;2-
+Krüger;Emma;Bildende Kunst;Note;praktisch;Projekt 1;2+
+Krüger;Emma;Bildende Kunst;Note;praktisch;Projekt 2;2+
+Krüger;Emma;Bildende Kunst;Note;mündlich;mündlich;1
+Krüger;Emma;Naturwissenschaften;Note;schriftlich;Test 1;2+
+Krüger;Emma;Naturwissenschaften;Note;schriftlich;Test 2;2
+Krüger;Emma;Naturwissenschaften;Note;mündlich;mündlich 1;3
+Krüger;Emma;Naturwissenschaften;Note;mündlich;mündlich 2;2
+Krüger;Emma;Kopfnote;;;Mitarbeit;2
+Krüger;Emma;Kopfnote;;;Benehmen;1
+Lehmann;Ben;Stammdaten;;;Klasse;6c
+Lehmann;Ben;Stammdaten;;;Rel/Ethik;ev. Religion
+Lehmann;Ben;Stammdaten;;;Wahlfach;Orientierungsangebot
+Lehmann;Ben;Stammdaten;;;e (Halbjahr);4
+Lehmann;Ben;Stammdaten;;;ue (Halbjahr);0
+Lehmann;Ben;Stammdaten;;;e (Jahr);7
+Lehmann;Ben;Stammdaten;;;ue (Jahr);0
+Lehmann;Ben;Stammdaten;;;versp. (Jahr);0
+Lehmann;Ben;Religion;Note;schriftlich;Test 1;3
+Lehmann;Ben;Religion;Note;schriftlich;Test 2;4-
+Lehmann;Ben;Religion;Note;mündlich;mündlich 1;3+
+Lehmann;Ben;Religion;Note;mündlich;mündlich 2;3-
+Lehmann;Ben;Deutsch;Note;schriftlich;KA 1;2
+Lehmann;Ben;Deutsch;Note;schriftlich;KA 2;3+
+Lehmann;Ben;Deutsch;Note;schriftlich;KA 3;4+
+Lehmann;Ben;Deutsch;Note;mündlich;mündlich 1;3+
+Lehmann;Ben;Deutsch;Note;mündlich;mündlich 2;2
+Lehmann;Ben;Deutsch;Note;mündlich;Vokabeltest;2+
+Lehmann;Ben;Englisch;Note;schriftlich;KA 1;4+
+Lehmann;Ben;Englisch;Note;schriftlich;KA 2;2+
+Lehmann;Ben;Englisch;Note;schriftlich;KA 3;2+
+Lehmann;Ben;Englisch;Note;mündlich;mündlich 1;3
+Lehmann;Ben;Englisch;Note;mündlich;mündlich 2;2-
+Lehmann;Ben;Englisch;Note;mündlich;Vokabeltest;2
+Lehmann;Ben;Mathematik;Note;schriftlich;KA 1;3+
+Lehmann;Ben;Mathematik;Note;schriftlich;KA 2;2
+Lehmann;Ben;Mathematik;Note;schriftlich;KA 3;4-
+Lehmann;Ben;Mathematik;Note;mündlich;mündlich 1;3-
+Lehmann;Ben;Mathematik;Note;mündlich;mündlich 2;3
+Lehmann;Ben;Mathematik;Note;mündlich;Vokabeltest;3
+Lehmann;Ben;Gesellschaftslehre;Note;schriftlich;Test 1;3
+Lehmann;Ben;Gesellschaftslehre;Note;schriftlich;Test 2;4
+Lehmann;Ben;Gesellschaftslehre;Note;mündlich;mündlich 1;3-
+Lehmann;Ben;Gesellschaftslehre;Note;mündlich;mündlich 2;3+
+Lehmann;Ben;Orientierungsangebot;Note;schriftlich;Test 1;3-
+Lehmann;Ben;Orientierungsangebot;Note;schriftlich;Test 2;3+
+Lehmann;Ben;Orientierungsangebot;Note;mündlich;mündlich 1;4
+Lehmann;Ben;Orientierungsangebot;Note;mündlich;mündlich 2;2
+Lehmann;Ben;Sport;Zeugnisnote;;;befreit
+Lehmann;Ben;Musik;Note;praktisch;Projekt 1;3
+Lehmann;Ben;Musik;Note;praktisch;Projekt 2;1
+Lehmann;Ben;Musik;Note;mündlich;mündlich;2
+Lehmann;Ben;Bildende Kunst;Note;praktisch;Projekt 1;1
+Lehmann;Ben;Bildende Kunst;Note;praktisch;Projekt 2;2-
+Lehmann;Ben;Bildende Kunst;Note;mündlich;mündlich;1
+Lehmann;Ben;Naturwissenschaften;Note;schriftlich;Test 1;4+
+Lehmann;Ben;Naturwissenschaften;Note;schriftlich;Test 2;4
+Lehmann;Ben;Naturwissenschaften;Note;mündlich;mündlich 1;3+
+Lehmann;Ben;Naturwissenschaften;Note;mündlich;mündlich 2;3+
+Lehmann;Ben;Kopfnote;;;Mitarbeit;3
+Lehmann;Ben;Kopfnote;;;Benehmen;3
+Lehmann;Ben;Zeugnisbemerkung;;;;Ben ist vom Sportunterricht befreit (ärztliches Attest). -/-
+Mansour;Yara;Stammdaten;;;Klasse;6c
+Mansour;Yara;Stammdaten;;;Rel/Ethik;Ethik
+Mansour;Yara;Stammdaten;;;Wahlfach;Orientierungsangebot
+Mansour;Yara;Stammdaten;;;e (Halbjahr);2
+Mansour;Yara;Stammdaten;;;ue (Halbjahr);0
+Mansour;Yara;Stammdaten;;;e (Jahr);3
+Mansour;Yara;Stammdaten;;;ue (Jahr);0
+Mansour;Yara;Stammdaten;;;versp. (Jahr);0
+Mansour;Yara;Ethik;Note;schriftlich;Test 2;2-
+Mansour;Yara;Ethik;Note;mündlich;mündlich 2;4+
+Mansour;Yara;Deutsch;Note;schriftlich;KA 2;4+
+Mansour;Yara;Deutsch;Note;schriftlich;KA 3;3-
+Mansour;Yara;Deutsch;Note;mündlich;mündlich 2;3+
+Mansour;Yara;Deutsch;Note;mündlich;Vokabeltest;4+
+Mansour;Yara;Englisch;Note;schriftlich;KA 2;3
+Mansour;Yara;Englisch;Note;schriftlich;KA 3;4
+Mansour;Yara;Englisch;Note;mündlich;mündlich 2;4+
+Mansour;Yara;Englisch;Note;mündlich;Vokabeltest;4+
+Mansour;Yara;Mathematik;Note;schriftlich;KA 2;5
+Mansour;Yara;Mathematik;Note;schriftlich;KA 3;4
+Mansour;Yara;Mathematik;Note;mündlich;mündlich 2;3+
+Mansour;Yara;Mathematik;Note;mündlich;Vokabeltest;3+
+Mansour;Yara;Gesellschaftslehre;Note;schriftlich;Test 2;2+
+Mansour;Yara;Gesellschaftslehre;Note;mündlich;mündlich 2;3
+Mansour;Yara;Orientierungsangebot;Note;schriftlich;Test 2;3
+Mansour;Yara;Orientierungsangebot;Note;mündlich;mündlich 2;2
+Mansour;Yara;Sport;Note;praktisch;Ballspiele;3-
+Mansour;Yara;Sport;Note;praktisch;Turnen;2+
+Mansour;Yara;Musik;Note;praktisch;Projekt 2;3+
+Mansour;Yara;Bildende Kunst;Note;praktisch;Projekt 2;4
+Mansour;Yara;Naturwissenschaften;Note;schriftlich;Test 2;2-
+Mansour;Yara;Naturwissenschaften;Note;mündlich;mündlich 2;4
+Mansour;Yara;Kopfnote;;;Mitarbeit;2
+Mansour;Yara;Kopfnote;;;Benehmen;2
+Mansour;Yara;Zeugnisbemerkung;;;;Yara kam im Februar neu in die Klasse. -/-
+Neumann;Paula;Stammdaten;;;Klasse;6c
+Neumann;Paula;Stammdaten;;;Rel/Ethik;kath. Religion
+Neumann;Paula;Stammdaten;;;Wahlfach;Französisch
+Neumann;Paula;Stammdaten;;;e (Halbjahr);1
+Neumann;Paula;Stammdaten;;;ue (Halbjahr);0
+Neumann;Paula;Stammdaten;;;e (Jahr);2
+Neumann;Paula;Stammdaten;;;ue (Jahr);0
+Neumann;Paula;Stammdaten;;;versp. (Jahr);0
+Neumann;Paula;Religion;Note;schriftlich;Test 1;4+
+Neumann;Paula;Religion;Note;schriftlich;Test 2;2+
+Neumann;Paula;Religion;Note;mündlich;mündlich 1;2+
+Neumann;Paula;Religion;Note;mündlich;mündlich 2;2
+Neumann;Paula;Deutsch;Note;schriftlich;KA 1;3-
+Neumann;Paula;Deutsch;Note;schriftlich;KA 2;3-
+Neumann;Paula;Deutsch;Note;schriftlich;KA 3;3-
+Neumann;Paula;Deutsch;Note;mündlich;mündlich 1;2-
+Neumann;Paula;Deutsch;Note;mündlich;mündlich 2;2-
+Neumann;Paula;Deutsch;Note;mündlich;Vokabeltest;2
+Neumann;Paula;Englisch;Note;schriftlich;KA 1;3+
+Neumann;Paula;Englisch;Note;schriftlich;KA 2;2-
+Neumann;Paula;Englisch;Note;schriftlich;KA 3;2-
+Neumann;Paula;Englisch;Note;mündlich;mündlich 1;3
+Neumann;Paula;Englisch;Note;mündlich;mündlich 2;3+
+Neumann;Paula;Englisch;Note;mündlich;Vokabeltest;1-
+Neumann;Paula;Mathematik;Note;schriftlich;KA 1;3
+Neumann;Paula;Mathematik;Note;schriftlich;KA 2;4
+Neumann;Paula;Mathematik;Note;schriftlich;KA 3;3-
+Neumann;Paula;Mathematik;Note;mündlich;mündlich 1;4
+Neumann;Paula;Mathematik;Note;mündlich;mündlich 2;3
+Neumann;Paula;Mathematik;Note;mündlich;Vokabeltest;2-
+Neumann;Paula;Gesellschaftslehre;Note;schriftlich;Test 1;2+
+Neumann;Paula;Gesellschaftslehre;Note;schriftlich;Test 2;3
+Neumann;Paula;Gesellschaftslehre;Note;mündlich;mündlich 1;3
+Neumann;Paula;Gesellschaftslehre;Note;mündlich;mündlich 2;4
+Neumann;Paula;Französisch;Note;schriftlich;KA 1;3
+Neumann;Paula;Französisch;Note;schriftlich;KA 2;3
+Neumann;Paula;Französisch;Note;schriftlich;KA 3;2
+Neumann;Paula;Französisch;Note;mündlich;mündlich 1;3
+Neumann;Paula;Französisch;Note;mündlich;mündlich 2;3
+Neumann;Paula;Französisch;Note;mündlich;Vokabeltest;4+
+Neumann;Paula;Sport;Note;praktisch;Leichtathletik;2
+Neumann;Paula;Sport;Note;praktisch;Ballspiele;3
+Neumann;Paula;Sport;Note;praktisch;Turnen;3
+Neumann;Paula;Sport;Note;Theorie;Test;2
+Neumann;Paula;Musik;Note;praktisch;Projekt 1;3
+Neumann;Paula;Musik;Note;praktisch;Projekt 2;2-
+Neumann;Paula;Musik;Note;mündlich;mündlich;2
+Neumann;Paula;Bildende Kunst;Note;praktisch;Projekt 1;2-
+Neumann;Paula;Bildende Kunst;Note;praktisch;Projekt 2;2+
+Neumann;Paula;Bildende Kunst;Note;mündlich;mündlich;3
+Neumann;Paula;Naturwissenschaften;Note;schriftlich;Test 1;4
+Neumann;Paula;Naturwissenschaften;Note;schriftlich;Test 2;3-
+Neumann;Paula;Naturwissenschaften;Note;mündlich;mündlich 1;3
+Neumann;Paula;Naturwissenschaften;Note;mündlich;mündlich 2;3+
+Neumann;Paula;Kopfnote;;;Mitarbeit;2
+Neumann;Paula;Kopfnote;;;Benehmen;2
+Ozturk;Emir;Stammdaten;;;Klasse;6c
+Ozturk;Emir;Stammdaten;;;Rel/Ethik;Ethik
+Ozturk;Emir;Stammdaten;;;Wahlfach;Orientierungsangebot
+Ozturk;Emir;Stammdaten;;;e (Halbjahr);13
+Ozturk;Emir;Stammdaten;;;ue (Halbjahr);3
+Ozturk;Emir;Stammdaten;;;e (Jahr);25
+Ozturk;Emir;Stammdaten;;;ue (Jahr);6
+Ozturk;Emir;Stammdaten;;;versp. (Jahr);2
+Ozturk;Emir;Ethik;Note;schriftlich;Test 1;5
+Ozturk;Emir;Ethik;Note;schriftlich;Test 2;4+
+Ozturk;Emir;Ethik;Note;mündlich;mündlich 1;4
+Ozturk;Emir;Ethik;Note;mündlich;mündlich 2;5-
+Ozturk;Emir;Deutsch;Note;schriftlich;KA 1;4+
+Ozturk;Emir;Deutsch;Note;schriftlich;KA 2;4+
+Ozturk;Emir;Deutsch;Note;schriftlich;KA 3;4-
+Ozturk;Emir;Deutsch;Note;mündlich;mündlich 1;4
+Ozturk;Emir;Deutsch;Note;mündlich;mündlich 2;4-
+Ozturk;Emir;Deutsch;Note;mündlich;Vokabeltest;4+
+Ozturk;Emir;Englisch;Note;schriftlich;KA 1;6
+Ozturk;Emir;Englisch;Note;schriftlich;KA 2;5+
+Ozturk;Emir;Englisch;Note;schriftlich;KA 3;4
+Ozturk;Emir;Englisch;Note;mündlich;mündlich 1;6+
+Ozturk;Emir;Englisch;Note;mündlich;mündlich 2;5+
+Ozturk;Emir;Englisch;Note;mündlich;Vokabeltest;6+
+Ozturk;Emir;Mathematik;Note;schriftlich;KA 1;5
+Ozturk;Emir;Mathematik;Note;schriftlich;KA 2;6
+Ozturk;Emir;Mathematik;Note;schriftlich;KA 3;6+
+Ozturk;Emir;Mathematik;Note;mündlich;mündlich 1;6
+Ozturk;Emir;Mathematik;Note;mündlich;mündlich 2;5-
+Ozturk;Emir;Mathematik;Note;mündlich;Vokabeltest;4+
+Ozturk;Emir;Mathematik;Zeugnisnote;;;4
+Ozturk;Emir;Gesellschaftslehre;Note;schriftlich;Test 1;4+
+Ozturk;Emir;Gesellschaftslehre;Note;schriftlich;Test 2;4
+Ozturk;Emir;Gesellschaftslehre;Note;mündlich;mündlich 1;4
+Ozturk;Emir;Gesellschaftslehre;Note;mündlich;mündlich 2;5-
+Ozturk;Emir;Orientierungsangebot;Note;schriftlich;Test 1;4
+Ozturk;Emir;Orientierungsangebot;Note;schriftlich;Test 2;4-
+Ozturk;Emir;Orientierungsangebot;Note;mündlich;mündlich 1;6+
+Ozturk;Emir;Orientierungsangebot;Note;mündlich;mündlich 2;4
+Ozturk;Emir;Sport;Note;praktisch;Leichtathletik;3-
+Ozturk;Emir;Sport;Note;praktisch;Ballspiele;3
+Ozturk;Emir;Sport;Note;praktisch;Turnen;5
+Ozturk;Emir;Sport;Note;Theorie;Test;4-
+Ozturk;Emir;Musik;Note;praktisch;Projekt 1;4-
+Ozturk;Emir;Musik;Note;praktisch;Projekt 2;4-
+Ozturk;Emir;Musik;Note;mündlich;mündlich;5+
+Ozturk;Emir;Bildende Kunst;Note;praktisch;Projekt 1;3
+Ozturk;Emir;Bildende Kunst;Note;praktisch;Projekt 2;5+
+Ozturk;Emir;Bildende Kunst;Note;mündlich;mündlich;3
+Ozturk;Emir;Naturwissenschaften;Note;schriftlich;Test 1;4+
+Ozturk;Emir;Naturwissenschaften;Note;schriftlich;Test 2;6
+Ozturk;Emir;Naturwissenschaften;Note;mündlich;mündlich 1;4
+Ozturk;Emir;Naturwissenschaften;Note;mündlich;mündlich 2;5+
+Ozturk;Emir;Kopfnote;;;Mitarbeit;5
+Ozturk;Emir;Kopfnote;;;Benehmen;3
+Peters;Clara;Stammdaten;;;Klasse;6c
+Peters;Clara;Stammdaten;;;Rel/Ethik;ev. Religion
+Peters;Clara;Stammdaten;;;Wahlfach;Französisch
+Peters;Clara;Stammdaten;;;e (Halbjahr);1
+Peters;Clara;Stammdaten;;;ue (Halbjahr);0
+Peters;Clara;Stammdaten;;;e (Jahr);1
+Peters;Clara;Stammdaten;;;ue (Jahr);0
+Peters;Clara;Stammdaten;;;versp. (Jahr);0
+Peters;Clara;Religion;Note;schriftlich;Test 1;1
+Peters;Clara;Religion;Note;schriftlich;Test 2;2
+Peters;Clara;Religion;Note;mündlich;mündlich 1;1
+Peters;Clara;Religion;Note;mündlich;mündlich 2;1-
+Peters;Clara;Deutsch;Note;schriftlich;KA 1;2
+Peters;Clara;Deutsch;Note;schriftlich;KA 2;2
+Peters;Clara;Deutsch;Note;schriftlich;KA 3;1
+Peters;Clara;Deutsch;Note;mündlich;mündlich 1;1
+Peters;Clara;Deutsch;Note;mündlich;mündlich 2;3-
+Peters;Clara;Deutsch;Note;mündlich;Vokabeltest;1
+Peters;Clara;Englisch;Note;schriftlich;KA 1;1
+Peters;Clara;Englisch;Note;schriftlich;KA 2;1-
+Peters;Clara;Englisch;Note;schriftlich;KA 3;2
+Peters;Clara;Englisch;Note;mündlich;mündlich 1;1
+Peters;Clara;Englisch;Note;mündlich;mündlich 2;1
+Peters;Clara;Englisch;Note;mündlich;Vokabeltest;2
+Peters;Clara;Mathematik;Note;schriftlich;KA 1;1
+Peters;Clara;Mathematik;Note;schriftlich;KA 2;2-
+Peters;Clara;Mathematik;Note;schriftlich;KA 3;2+
+Peters;Clara;Mathematik;Note;mündlich;mündlich 1;1
+Peters;Clara;Mathematik;Note;mündlich;mündlich 2;3
+Peters;Clara;Mathematik;Note;mündlich;Vokabeltest;3-
+Peters;Clara;Gesellschaftslehre;Note;schriftlich;Test 1;1
+Peters;Clara;Gesellschaftslehre;Note;schriftlich;Test 2;2-
+Peters;Clara;Gesellschaftslehre;Note;mündlich;mündlich 1;2
+Peters;Clara;Gesellschaftslehre;Note;mündlich;mündlich 2;2-
+Peters;Clara;Französisch;Note;schriftlich;KA 1;2-
+Peters;Clara;Französisch;Note;schriftlich;KA 2;2
+Peters;Clara;Französisch;Note;schriftlich;KA 3;1
+Peters;Clara;Französisch;Note;mündlich;mündlich 1;1
+Peters;Clara;Französisch;Note;mündlich;mündlich 2;2-
+Peters;Clara;Französisch;Note;mündlich;Vokabeltest;2
+Peters;Clara;Sport;Note;praktisch;Leichtathletik;2
+Peters;Clara;Sport;Note;praktisch;Ballspiele;2
+Peters;Clara;Sport;Note;praktisch;Turnen;1
+Peters;Clara;Sport;Note;Theorie;Test;1
+Peters;Clara;Musik;Note;praktisch;Projekt 1;2
+Peters;Clara;Musik;Note;praktisch;Projekt 2;1
+Peters;Clara;Musik;Note;mündlich;mündlich;2
+Peters;Clara;Bildende Kunst;Note;praktisch;Projekt 1;2
+Peters;Clara;Bildende Kunst;Note;praktisch;Projekt 2;2+
+Peters;Clara;Bildende Kunst;Note;mündlich;mündlich;1
+Peters;Clara;Naturwissenschaften;Note;schriftlich;Test 1;3
+Peters;Clara;Naturwissenschaften;Note;schriftlich;Test 2;2
+Peters;Clara;Naturwissenschaften;Note;mündlich;mündlich 1;2+
+Peters;Clara;Naturwissenschaften;Note;mündlich;mündlich 2;3+
+Peters;Clara;Kopfnote;;;Mitarbeit;1
+Peters;Clara;Kopfnote;;;Benehmen;1
+Quast;Felix;Stammdaten;;;Klasse;6c
+Quast;Felix;Stammdaten;;;Rel/Ethik;kath. Religion
+Quast;Felix;Stammdaten;;;Wahlfach;Orientierungsangebot
+Quast;Felix;Stammdaten;;;e (Halbjahr);4
+Quast;Felix;Stammdaten;;;ue (Halbjahr);2
+Quast;Felix;Stammdaten;;;e (Jahr);8
+Quast;Felix;Stammdaten;;;ue (Jahr);3
+Quast;Felix;Stammdaten;;;versp. (Jahr);2
+Quast;Felix;Religion;Note;schriftlich;Test 1;2
+Quast;Felix;Religion;Note;schriftlich;Test 2;4-
+Quast;Felix;Religion;Note;mündlich;mündlich 1;3-
+Quast;Felix;Religion;Note;mündlich;mündlich 2;2
+Quast;Felix;Deutsch;Note;schriftlich;KA 1;4-
+Quast;Felix;Deutsch;Note;schriftlich;KA 2;4+
+Quast;Felix;Deutsch;Note;schriftlich;KA 3;4
+Quast;Felix;Deutsch;Note;mündlich;mündlich 1;4-
+Quast;Felix;Deutsch;Note;mündlich;mündlich 2;3-
+Quast;Felix;Deutsch;Note;mündlich;Vokabeltest;3+
+Quast;Felix;Englisch;Note;schriftlich;KA 1;3
+Quast;Felix;Englisch;Note;schriftlich;KA 2;2-
+Quast;Felix;Englisch;Note;schriftlich;KA 3;2
+Quast;Felix;Englisch;Note;mündlich;mündlich 1;3
+Quast;Felix;Englisch;Note;mündlich;mündlich 2;2+
+Quast;Felix;Englisch;Note;mündlich;Vokabeltest;4
+Quast;Felix;Mathematik;Note;schriftlich;KA 1;5+
+Quast;Felix;Mathematik;Note;schriftlich;KA 2;3
+Quast;Felix;Mathematik;Note;schriftlich;KA 3;3+
+Quast;Felix;Mathematik;Note;mündlich;mündlich 1;3
+Quast;Felix;Mathematik;Note;mündlich;mündlich 2;4
+Quast;Felix;Mathematik;Note;mündlich;Vokabeltest;3-
+Quast;Felix;Gesellschaftslehre;Note;schriftlich;Test 1;3
+Quast;Felix;Gesellschaftslehre;Note;schriftlich;Test 2;2
+Quast;Felix;Gesellschaftslehre;Note;mündlich;mündlich 1;3+
+Quast;Felix;Gesellschaftslehre;Note;mündlich;mündlich 2;4
+Quast;Felix;Orientierungsangebot;Note;schriftlich;Test 1;2
+Quast;Felix;Orientierungsangebot;Note;schriftlich;Test 2;4
+Quast;Felix;Orientierungsangebot;Note;mündlich;mündlich 1;2
+Quast;Felix;Orientierungsangebot;Note;mündlich;mündlich 2;3
+Quast;Felix;Sport;Note;praktisch;Leichtathletik;1
+Quast;Felix;Sport;Note;praktisch;Ballspiele;2+
+Quast;Felix;Sport;Note;praktisch;Turnen;2-
+Quast;Felix;Sport;Note;Theorie;Test;2
+Quast;Felix;Musik;Note;praktisch;Projekt 1;2
+Quast;Felix;Musik;Note;praktisch;Projekt 2;3+
+Quast;Felix;Musik;Note;mündlich;mündlich;3
+Quast;Felix;Bildende Kunst;Note;praktisch;Projekt 1;4+
+Quast;Felix;Bildende Kunst;Note;praktisch;Projekt 2;3-
+Quast;Felix;Bildende Kunst;Note;mündlich;mündlich;3
+Quast;Felix;Naturwissenschaften;Note;schriftlich;Test 1;2
+Quast;Felix;Naturwissenschaften;Note;schriftlich;Test 2;2
+Quast;Felix;Naturwissenschaften;Note;mündlich;mündlich 1;3
+Quast;Felix;Naturwissenschaften;Note;mündlich;mündlich 2;4
+Quast;Felix;Kopfnote;;;Mitarbeit;3
+Quast;Felix;Kopfnote;;;Benehmen;4
+Roth;Nele;Stammdaten;;;Klasse;6c
+Roth;Nele;Stammdaten;;;Rel/Ethik;ev. Religion
+Roth;Nele;Stammdaten;;;Wahlfach;Französisch
+Roth;Nele;Stammdaten;;;e (Halbjahr);2
+Roth;Nele;Stammdaten;;;ue (Halbjahr);0
+Roth;Nele;Stammdaten;;;e (Jahr);4
+Roth;Nele;Stammdaten;;;ue (Jahr);0
+Roth;Nele;Stammdaten;;;versp. (Jahr);0
+Roth;Nele;Religion;Note;schriftlich;Test 1;3-
+Roth;Nele;Religion;Note;schriftlich;Test 2;1
+Roth;Nele;Religion;Note;mündlich;mündlich 1;1-
+Roth;Nele;Religion;Note;mündlich;mündlich 2;3-
+Roth;Nele;Deutsch;Note;schriftlich;KA 1;1-
+Roth;Nele;Deutsch;Note;schriftlich;KA 2;3-
+Roth;Nele;Deutsch;Note;schriftlich;KA 3;1
+Roth;Nele;Deutsch;Note;mündlich;mündlich 1;3
+Roth;Nele;Deutsch;Note;mündlich;mündlich 2;3+
+Roth;Nele;Deutsch;Note;mündlich;Vokabeltest;2-
+Roth;Nele;Englisch;Note;schriftlich;KA 1;3+
+Roth;Nele;Englisch;Note;schriftlich;KA 2;2+
+Roth;Nele;Englisch;Note;schriftlich;KA 3;3
+Roth;Nele;Englisch;Note;mündlich;mündlich 1;3+
+Roth;Nele;Englisch;Note;mündlich;mündlich 2;3-
+Roth;Nele;Englisch;Note;mündlich;Vokabeltest;3
+Roth;Nele;Mathematik;Note;schriftlich;KA 1;4-
+Roth;Nele;Mathematik;Note;schriftlich;KA 2;2
+Roth;Nele;Mathematik;Note;schriftlich;KA 3;2
+Roth;Nele;Mathematik;Note;mündlich;mündlich 1;3
+Roth;Nele;Mathematik;Note;mündlich;mündlich 2;2
+Roth;Nele;Mathematik;Note;mündlich;Vokabeltest;2
+Roth;Nele;Gesellschaftslehre;Note;schriftlich;Test 1;3+
+Roth;Nele;Gesellschaftslehre;Note;schriftlich;Test 2;3+
+Roth;Nele;Gesellschaftslehre;Note;mündlich;mündlich 1;2+
+Roth;Nele;Gesellschaftslehre;Note;mündlich;mündlich 2;3-
+Roth;Nele;Französisch;Note;schriftlich;KA 1;2-
+Roth;Nele;Französisch;Note;schriftlich;KA 2;3
+Roth;Nele;Französisch;Note;schriftlich;KA 3;3
+Roth;Nele;Französisch;Note;mündlich;mündlich 1;2
+Roth;Nele;Französisch;Note;mündlich;mündlich 2;2+
+Roth;Nele;Französisch;Note;mündlich;Vokabeltest;3+
+Roth;Nele;Sport;Note;praktisch;Leichtathletik;1-
+Roth;Nele;Sport;Note;praktisch;Ballspiele;1
+Roth;Nele;Sport;Note;praktisch;Turnen;3-
+Roth;Nele;Sport;Note;Theorie;Test;3-
+Roth;Nele;Musik;Note;praktisch;Projekt 1;3-
+Roth;Nele;Musik;Note;praktisch;Projekt 2;3-
+Roth;Nele;Musik;Note;mündlich;mündlich;2
+Roth;Nele;Bildende Kunst;Note;praktisch;Projekt 1;2+
+Roth;Nele;Bildende Kunst;Note;praktisch;Projekt 2;1-
+Roth;Nele;Bildende Kunst;Note;mündlich;mündlich;2
+Roth;Nele;Naturwissenschaften;Note;schriftlich;Test 1;3
+Roth;Nele;Naturwissenschaften;Note;schriftlich;Test 2;1
+Roth;Nele;Naturwissenschaften;Note;mündlich;mündlich 1;3+
+Roth;Nele;Naturwissenschaften;Note;mündlich;mündlich 2;2-
+Roth;Nele;Kopfnote;;;Mitarbeit;2
+Roth;Nele;Kopfnote;;;Benehmen;1
+;;Sozial- und Arbeitsverhalten;1;Kooperationsfähigkeit;... benahm sich fair und respektvoll gegenüber Mitschüler(innen).;
+;;Sozial- und Arbeitsverhalten;2;Kooperationsfähigkeit;... zeigte sich respektvoll und angemessen gegenüber Erwachsenen.;
+;;Sozial- und Arbeitsverhalten;3;Kooperationsfähigkeit;... verhielt sich hilfsbereit.;
+;;Sozial- und Arbeitsverhalten;4;Kooperationsfähigkeit;... suchte bei Bedarf Unterstützung und nahm Hilfe an.;
+;;Sozial- und Arbeitsverhalten;5;Kooperationsfähigkeit;... brachte sich in Partner- und Gruppenarbeiten aktiv ein.;
+;;Sozial- und Arbeitsverhalten;6;Verantwortungsbereitschaft/-bewusstsein;... hielt vereinbarte Regeln ein.;
+;;Sozial- und Arbeitsverhalten;7;Verantwortungsbereitschaft/-bewusstsein;... engagierte sich innerhalb der Klassengemeinschaft.;
+;;Sozial- und Arbeitsverhalten;8;Verantwortungsbereitschaft/-bewusstsein;... ging sorgfältig mit eigenen und fremden Sachen um.;
+;;Sozial- und Arbeitsverhalten;9;Konfliktverhalten;... konnte eigenes Fehlverhalten erkennen und darüber nachdenken.;
+;;Sozial- und Arbeitsverhalten;10;Konfliktverhalten;... löste Konflikte angemessen.;
+;;Sozial- und Arbeitsverhalten;11;Konfliktverhalten;... drückte sich angemessen und rücksichtsvoll aus.;
+;;Sozial- und Arbeitsverhalten;12;Leistungsbereitschaft;... verfoglte den Unterricht aufmerksam.;
+;;Sozial- und Arbeitsverhalten;13;Leistungsbereitschaft;... beteiligte sich aktiv am Unterricht.;
+;;Sozial- und Arbeitsverhalten;14;Leistungsbereitschaft;... arbeitete zielstrebig über einen längeren Zeitraum.;
+;;Sozial- und Arbeitsverhalten;15;Leistungsbereitschaft;... blieb auch bei unbeliebten oder schwierigeren Aufgaben ausdauernd.;
+;;Sozial- und Arbeitsverhalten;16;Leistungsbereitschaft;... zeigte Interesse an neuen Themen und Aufgabenstellungen.;
+;;Sozial- und Arbeitsverhalten;17;Leistungsbereitschaft;... setzte sich selbst Ziele und verfolgte sie.;
+;;Sozial- und Arbeitsverhalten;18;Leistungsbereitschaft;... nutzte Beratungsangebote und Lernhilfen sinnvoll.;
+;;Sozial- und Arbeitsverhalten;19;Zuverlässigkeit und Sorgfalt;... erschien pünktlich zu den Unterrichtsstunden.;
+;;Sozial- und Arbeitsverhalten;20;Zuverlässigkeit und Sorgfalt;... hatte Arbeitsmaterialien vollständig.;
+;;Sozial- und Arbeitsverhalten;21;Zuverlässigkeit und Sorgfalt;... erledigte Arbeitsaufträge gewissenhaft.;
+;;Sozial- und Arbeitsverhalten;22;Zuverlässigkeit und Sorgfalt;... führte Arbeitspläne, Hefte und Mappen nach den Vorgaben.;
+;;Sozial- und Arbeitsverhalten;23;Medienkompetenz;... setzte Lernprogramme und audiovisuelle Medien gezielt und verantwortungsvoll zur Unterstützung schriftlicher Aufgaben ein.;
+;;Religion;1;;... erkannte religiöse Inhalte und beschrieb sie anschaulich.;
+;;Religion;2;;... verstand religiöse Begriffe und konnte deren Bedeutung erläutern.;
+;;Religion;3;;... äußerte gut begründete Meinungen zu religiösen und ethischen Themen.;
+;;Religion;4;;... sprach über religiöse Fragen und eigene Überzeugungen.;
+;;Religion;5;;... wendete religiöse Ausdrucks- und Gestaltungsmöglichkeiten an.;
+;;Ethik;1;;... erkannte ethische Themen im Alltag und nahm diese wahr.;
+;;Ethik;2;;... entwickelte eigene, gut begründete Haltungen zu ethischen Fragestellungen.;
+;;Ethik;3;;... handelte stets ethisch, reflektiert und verantwortungsvoll.;
+;;Ethik;4;;... stärkte demokratische Werte und brachte wichtige Lebenskompetenzen ein.;
+;;Deutsch;1;Rechtschreibung und Zeichensetzung;... erlernte grundlegende Strategien im Bereich Rechtschreibung.;
+;;Deutsch;2;Rechtschreibung und Zeichensetzung;... erkannte Fehlerschwerpunkte in Wörtern und kurzen Texten mithilfe von Rechtschreibstrategien.;
+;;Deutsch;3;Rechtschreibung und Zeichensetzung;... wandte die erworbenen Verfahren auf eigene Texte an.;
+;;Deutsch;4;Schreiben (Informieren u. Argumentieren);... lernte und nutzte Schreibstrategien (z.B. den Schreib-Profi).;
+;;Deutsch;5;Schreiben (Informieren u. Argumentieren);... schrieb zu einem vorgegebenen Thema adressatenbezogen und unter Berücksichtigung der erarbeiten Kriterien.;
+;;Deutsch;6;Schreiben (Informieren u. Argumentieren);... begründete Meinungen nach erarbeiteten Kriterien (in einfacher oder argumentativer Form).;
+;;Deutsch;7;Sprechen;... hörte aktiv zu und stellte Rückfragen.;
+;;Deutsch;8;Sprechen;... drückte sich themenbezogen und verständlich aus.;
+;;Deutsch;9;Lesen;... verbesserte die Leseflüssigkeit.;
+;;Deutsch;10;Lesen;... nutzte Lesestrategien zur Verbesserung der Lesefertigkeit und des Leseverständnisses.;
+;;Deutsch;11;Lesen;... tauschte sich über Leseerfahrungen aus und kann mit Textinhalten weiterarbeiten.;
+;;Deutsch;12;Sprachbetrachtung und Grammatik;... untersuchte sprachliche Besonderheiten (Wortarten, Satzglieder, Satzarten, ...).;
+;;Englisch;1;Hörverstehen und Hörsehverstehen;... verstand Fragen, Erklärungen und Beiträge mit bekanntem Wortschatz und mittlerem Sprechtempo.;
+;;Englisch;2;Hörverstehen und Hörsehverstehen;... entnahm gezielt Informationen aus einfachen, didaktisch aufbereiteten Hör- und Hörsehtexten.;
+;;Englisch;3;Sprechen;... stellte und beantwortete Fragen in vertrauten Situationen.;
+;;Englisch;4;Sprechen;... führte Gespräche zu vertrauten Themen und sprach über sich und sein Umfeld mithilfe eingeübter Sprachmuster.;
+;;Englisch;5;Leseverstehen;... verstand geläufige Arbeitsanweisungen und Aufgabenstellungen.;
+;;Englisch;6;Leseverstehen;... erfasste Hauptaussagen und Details aus Lesetexten zu vertrauten Themen.;
+;;Englisch;7;Schreiben;... verfasste kurze Mitteilungen und Texte zu Alltagssituationen, auch mit Redemitteln.;
+;;Englisch;8;Sprachmittlung;... gab Informationen aus kurzen Texten mit bekanntem Wortschatz mündlich wieder.;
+;;Englisch;9;Wortschatz;... verfügte über grundlegenden Wortschatz zu interkulturellen Themen.;
+;;Englisch;10;Grammatik;"... benannte und beschrieb Personen und Ereignisse; bildete Aussagen, Fragen und Aufforderungen korrekt.";
+;;Englisch;11;Aussprache und Intonation;... erkannte und unterschied englische Laut- und Intonationsmuster und bildete sie nach.;
+;;Mathematik;1;Basiskompetenzen;... nutzte das Stellenwertsystem, um Zahlen darzustellen und zu vergleichen.;
+;;Mathematik;2;Basiskompetenzen;... wandte Rechenoperationen zielgerichtet an und erklärte die Vorgehensweise in Fachsprache.;
+;;Mathematik;3;Basiskompetenzen;... wählte zur Lösung von Rechenaufgaben passende Strategien und überprüfte die Ergebnisse.;
+;;Mathematik;4;Körper;... kann Modelle von Körpern erkennen und herstellen.;
+;;Mathematik;5;Körper;... zeichnete Schrägbilder von Körpern.;
+;;Mathematik;6;Teilbarkeit und Vielfache;... bestimmte Teiler sowie Vielfache und erklärte, was Primzahlen sind.;
+;;Mathematik;7;Brüche;... kann Brüche darstellen.;
+;;Mathematik;8;Brüche;... erweiterte und kürzte Brüche.;
+;;Mathematik;9;Brüche;... verglich und ordnete Brüche.;
+;;Mathematik;10;Brüche;... rechnete mit Brüchen.;
+;;Mathematik;11;Dezimalbrüche;... schrieb, vergleich und rundete Dezimalzahlen.;
+;;Mathematik;12;Dezimalbrüche;... wandelte Brüche in Dezimalzahlen um und umgekehrt.;
+;;Mathematik;13;Dezimalbrüche;... beschrieb und erklärte Dezimalbrüche.;
+;;Gesellschaftslehre;1;;... beschrieb die Faktoren der ägyptischen Hochkulturen.;
+;;Gesellschaftslehre;2;;... lernte verschiedene Reisemöglichkeiten kennen und präsentierte ein Urlaubsziel.;
+;;Gesellschaftslehre;3;;... kannte die Entwicklung Roms vom Stadtstaat zur Weltmacht.;
+;;Gesellschaftslehre;4;;... beschrieb das Leben und den Alltag im antiken Rom.;
+;;Orientierungsangebot;1;;... vergleicht Produkte und Anbieter nach unterschiedlichen Kriterien.;
+;;Orientierungsangebot;2;;... traf aufgrund eigener Stärken eine für sich angemessene Wahlpflichtfachentscheidung.;
+;;Orientierungsangebot;3;Hauswirtschaft und Sozialwesen;... übernahm bei der Arbeitsorganisation Verantwortung für sich und das Team.;
+;;Orientierungsangebot;4;Hauswirtschaft und Sozialwesen;... beachtete bei der Zubereitung von Nahrungsmitteln persönliche Stärken, die Umwelt und das Budget.;
+;;Orientierungsangebot;5;Hauswirtschaft und Sozialwesen;... beschrieb Formen des Zusammenlebens.;
+;;Orientierungsangebot;6;Technik und Naturwissenschaft;... lernte den Aufbau und den sachgerechten Umgang mit der Standbohrmaschine.;
+;;Orientierungsangebot;7;Technik und Naturwissenschaft;... lernte verschiedene Werkzeuge kennen und ging fachgerecht mit ihnen um.;
+;;Orientierungsangebot;8;Wirtschaft und Verwaltung;... untersucht den Einfluss von Werbung auf die Kaufentscheidung.;
+;;Orientierungsangebot;9;Informatorische Bildung;... lernte den Aufbau, grundlegende Funktionen und verschiedene Programme des Computers kennen.;
+;;Französisch;1;Hören;... verstand einfache französische Wörter und kurze Sätze.;
+;;Französisch;2;Sprechen;... stellte sich mit einfachen Worten vor und verwendete kurze, gelernte Sätze.;
+;;Französisch;3;Lesen;... las bekannte Wörter sowie kurze Texte und verstand diese.;
+;;Französisch;4;Schreiben;... schrieb einzelne Wörter und kurze Sätze korrekt ab und verfasste einfache eigene Sätze.;
+;;Sport;1;;... kannte die Verhaltensregeln im Schwimmbad und beachtete sie.;
+;;Sport;2;;... spielte und bewegte sich angstfrei im Wasser.;
+;;Sport;3;;... setzte Technikanweisungen in Übungen um.;
+;;Sport;4;;... konnte 25 Meter ausdauernd schwimmen;
+;;Sport;5;;... ging angemessen mit Sieg und Niederlage um.;
+;;Musik;1;;... verglich und analysierte Werke verschiedener Epochen.;
+;;Musik;2;;... verstand Merkmale der Epochen sowie deren historische und kulturelle Hintergründe.;
+;;Musik;3;;... beschrieb die Weiterentwicklung von Musik in unterschiedlichen Kulturen und Ländern.;
+;;Musik;4;;... erkannte Merkmale von Musicals und Singspielen und erläuterte zentrale Handlungen.;
+;;Musik;5;;... gestaltete im Projekt kurze Ausschnitte eines Musiktheaters kreativ und szenisch.;
+;;Bildende Kunst;1;;... erkannte die Wechselbeziehung zwischen Figur und Hintergrund.;
+;;Bildende Kunst;2;;... beschrieb Kontraste und ihre bildgestaltende Wirkung.;
+;;Bildende Kunst;3;;... verstand plastische Objekte als Körper mit Masse und Volumen.;
+;;Bildende Kunst;4;;... unterschied Materialien und ihre Wirkung auf plastische Gestaltung.;
+;;Bildende Kunst;5;;... kennt grundlegende Entstehungstechniken (z. B. Verbinden, Antragen, Montieren).;
+;;Bildende Kunst;6;;... plante die Herstellung plastischer Werke in sinnvollen Arbeitsschritten.;
+;;Bildende Kunst;7;;... wählte geeignete Materialien nach deren Wirkung für plastische Arbeiten aus.;
+;;Bildende Kunst;8;;... erkannte Zusammenhänge zwischen Materialien und zugehörigen Werkzeugen.;
+;;Naturwissenschaften;1;;... erfasste naturwissenschaftliche Inhalte.;
+;;Naturwissenschaften;2;;... wandte Methoden der Naturwissenschaften praktisch an.;
+;;Naturwissenschaften;3;;... visualisierte und präsentierte wissenschaftliche Erkenntnisse.;
+;;Religion;Teilbereich;schriftlich;;1
+;;Religion;Leistung;schriftlich;Test 1;1
+;;Religion;Leistung;schriftlich;Test 2;1
+;;Religion;Teilbereich;mündlich;;1
+;;Religion;Leistung;mündlich;mündlich 1;1
+;;Religion;Leistung;mündlich;mündlich 2;1
+;;Ethik;Teilbereich;schriftlich;;1
+;;Ethik;Leistung;schriftlich;Test 1;1
+;;Ethik;Leistung;schriftlich;Test 2;1
+;;Ethik;Teilbereich;mündlich;;1
+;;Ethik;Leistung;mündlich;mündlich 1;1
+;;Ethik;Leistung;mündlich;mündlich 2;1
+;;Deutsch;Teilbereich;schriftlich;;2
+;;Deutsch;Leistung;schriftlich;KA 1;1
+;;Deutsch;Leistung;schriftlich;KA 2;1
+;;Deutsch;Leistung;schriftlich;KA 3;1
+;;Deutsch;Teilbereich;mündlich;;1
+;;Deutsch;Leistung;mündlich;mündlich 1;1
+;;Deutsch;Leistung;mündlich;mündlich 2;1
+;;Deutsch;Leistung;mündlich;Vokabeltest;0.5
+;;Englisch;Teilbereich;schriftlich;;2
+;;Englisch;Leistung;schriftlich;KA 1;1
+;;Englisch;Leistung;schriftlich;KA 2;1
+;;Englisch;Leistung;schriftlich;KA 3;1
+;;Englisch;Teilbereich;mündlich;;1
+;;Englisch;Leistung;mündlich;mündlich 1;1
+;;Englisch;Leistung;mündlich;mündlich 2;1
+;;Englisch;Leistung;mündlich;Vokabeltest;0.5
+;;Mathematik;Teilbereich;schriftlich;;2
+;;Mathematik;Leistung;schriftlich;KA 1;1
+;;Mathematik;Leistung;schriftlich;KA 2;1
+;;Mathematik;Leistung;schriftlich;KA 3;1
+;;Mathematik;Teilbereich;mündlich;;1
+;;Mathematik;Leistung;mündlich;mündlich 1;1
+;;Mathematik;Leistung;mündlich;mündlich 2;1
+;;Mathematik;Leistung;mündlich;Vokabeltest;0.5
+;;Gesellschaftslehre;Teilbereich;schriftlich;;1
+;;Gesellschaftslehre;Leistung;schriftlich;Test 1;1
+;;Gesellschaftslehre;Leistung;schriftlich;Test 2;1
+;;Gesellschaftslehre;Teilbereich;mündlich;;1
+;;Gesellschaftslehre;Leistung;mündlich;mündlich 1;1
+;;Gesellschaftslehre;Leistung;mündlich;mündlich 2;1
+;;Orientierungsangebot;Teilbereich;schriftlich;;1
+;;Orientierungsangebot;Leistung;schriftlich;Test 1;1
+;;Orientierungsangebot;Leistung;schriftlich;Test 2;1
+;;Orientierungsangebot;Teilbereich;mündlich;;1
+;;Orientierungsangebot;Leistung;mündlich;mündlich 1;1
+;;Orientierungsangebot;Leistung;mündlich;mündlich 2;1
+;;Französisch;Teilbereich;schriftlich;;2
+;;Französisch;Leistung;schriftlich;KA 1;1
+;;Französisch;Leistung;schriftlich;KA 2;1
+;;Französisch;Leistung;schriftlich;KA 3;1
+;;Französisch;Teilbereich;mündlich;;1
+;;Französisch;Leistung;mündlich;mündlich 1;1
+;;Französisch;Leistung;mündlich;mündlich 2;1
+;;Französisch;Leistung;mündlich;Vokabeltest;0.5
+;;Sport;Teilbereich;praktisch;;2
+;;Sport;Leistung;praktisch;Leichtathletik;1
+;;Sport;Leistung;praktisch;Ballspiele;1
+;;Sport;Leistung;praktisch;Turnen;1
+;;Sport;Teilbereich;Theorie;;1
+;;Sport;Leistung;Theorie;Test;1
+;;Musik;Teilbereich;praktisch;;1
+;;Musik;Leistung;praktisch;Projekt 1;1
+;;Musik;Leistung;praktisch;Projekt 2;1
+;;Musik;Teilbereich;mündlich;;1
+;;Musik;Leistung;mündlich;mündlich;1
+;;Bildende Kunst;Teilbereich;praktisch;;1
+;;Bildende Kunst;Leistung;praktisch;Projekt 1;1
+;;Bildende Kunst;Leistung;praktisch;Projekt 2;1
+;;Bildende Kunst;Teilbereich;mündlich;;1
+;;Bildende Kunst;Leistung;mündlich;mündlich;1
+;;Naturwissenschaften;Teilbereich;schriftlich;;1
+;;Naturwissenschaften;Leistung;schriftlich;Test 1;1
+;;Naturwissenschaften;Leistung;schriftlich;Test 2;1
+;;Naturwissenschaften;Teilbereich;mündlich;;1
+;;Naturwissenschaften;Leistung;mündlich;mündlich 1;1
+;;Naturwissenschaften;Leistung;mündlich;mündlich 2;1

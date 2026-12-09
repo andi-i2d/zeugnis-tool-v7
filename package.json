@@ -1,0 +1,13 @@
+{
+  "name": "zeugnis-tool-v7",
+  "private": true,
+  "description": "Zeugnis-Generator V7 und Zeugnis-Tool V7 (Browser) – kompetenzorientierte Zeugnisse und Notenzeugnisse, offline im Browser",
+  "scripts": {
+    "build": "node build.js && node browser/build_browser.js",
+    "build:demo": "node DEMO/build_demo.js && node DEMO/build_browser_demo.js"
+  },
+  "dependencies": {
+    "jszip": "3.10.1",
+    "xlsx": "0.18.5"
+  }
+}

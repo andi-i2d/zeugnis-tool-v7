@@ -1,0 +1,21 @@
+// Baut die Browser-Version (Dateneingabe + Zeugnisse in einer Datei): im Ordner V7 `node browser/build_browser.js`
+const fs = require('fs');
+const R = (f) => fs.readFileSync(f, 'utf8');
+const js = (s) => s.replace(/<\/script/gi, '<\\/script');
+const b64 = (f) => fs.readFileSync(f).toString('base64');
+let h = R('src2/ui.html');
+const must = (a, b) => { if (!h.includes(a)) throw new Error('nicht gefunden: ' + a); h = h.replace(a, () => b); };
+must('<title>Zeugnis-Generator V7 · Innovation2Didactics</title>', '<title>Zeugnis-Tool V7 (Browser) · Innovation2Didactics</title>');
+must('Zeugnis-Generator V7<small>', 'Zeugnis-Tool V7 <span style="font-weight:400;color:var(--teal)">Browser</span><small>');
+must('<!--__EXTRA_HTML__-->', R('browser/src/app.html'));
+must('<script>/*__EXTRA_JS__*/</script>', '<script>' + js(R('browser/src/app.js')) + '</script>');
+const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__V6__*/': 'src2/zeugnis.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js' };
+for (const [k, f] of Object.entries(rep)) h = h.replace(k, () => js(R(f)));
+h = h.replace('__WAPPEN__', () => 'data:image/png;base64,' + b64('src2/wappen.png'));
+h = h.replace('__LINA__', () => 'data:image/jpeg;base64,' + b64('src2/lina.jpg'));
+h = h.replace('__MUSTER__', () => 'data:application/octet-stream;base64,' + b64('src2/muster.docx'));
+h = h.replace('/*__VORLAGEN__*/[]', () => R('src2/vorlagen.json').replace(/<\//g, '<\\/'));
+h = h.split('__I2DLOGO__').join('data:image/png;base64,' + b64('src2/i2d_logo.png'));
+h = h.split('__I2DBANNER__').join('data:image/jpeg;base64,' + b64('src2/i2d_banner.jpg'));
+fs.writeFileSync('browser/Zeugnis-Tool_V7_Browser.html', h);
+console.log('size', h.length);

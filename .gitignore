@@ -1,0 +1,14 @@
+node_modules/
+# Keine echten Klassendaten ins Repository: nur die Demo- und Vorlagen-Dateien sind ausdrücklich erlaubt
+*.xlsx
+*.xlsm
+*.csv
+*.json
+!package.json
+!src2/vorlagen.json
+!DEMO/**
+!Kompetenzen_Vorlage_Klasse5.xlsx
+!Kompetenzen_Vorlage_Klasse6.xlsx
+# selbst gebaute Fassungen (enthalten die eingesetzte Schule, Wappen und Vorlage)
+/Zeugnis-Generator_V7.html
+/browser/Zeugnis-Tool_V7_Browser.html
