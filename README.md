@@ -1,6 +1,17 @@
+<p align="center">
+  <a href="https://www.i2d.info"><img src="docs/media/i2d_banner.jpg" alt="Innovation2Didactics" width="640"></a>
+</p>
+
 # Zeugnis-Tool V7
 
 Zeugnisse mit Kompetenzbewertung oder Noten für deutsche Schulen. Ein Micro-Tool für den Offline-Einsatz: **eine einzige HTML-Datei**, keine Installation, kein Internet, keine Plattform. Die Daten bleiben auf dem eigenen Rechner.
+
+**kostenlos für Schulen** · **datensparsam dank Offline-Modus** · **quelloffen** · **Kompetenzen anpassbar**
+
+<p align="center">
+  <a href="docs/media/Teaser_Zeugnis-Tool_V7.mp4"><img src="docs/media/teaser_vorschau.jpg" alt="Teaser-Video ansehen (1:26)" width="640"></a><br>
+  <sub>Teaser-Video (1:26): Vom Zeugnistag mit „einer Zahl“ zum Kompetenzzeugnis. Alle gezeigten Daten sind erfunden.</sub>
+</p>
 
 ## So benutzt du es
 
