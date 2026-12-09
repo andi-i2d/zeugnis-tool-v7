@@ -13,6 +13,12 @@ Zeugnisse mit Kompetenzbewertung oder Noten für deutsche Schulen. Ein Micro-Too
   <sub>Teaser-Video (1:26): Vom Zeugnistag mit „einer Zahl“ zum Kompetenzzeugnis. Alle gezeigten Daten sind erfunden.</sub>
 </p>
 
+
+https://github.com/user-attachments/assets/32d4663e-1b6b-440d-8a59-441dcfd5e6ea
+
+
+
+
 ## So benutzt du es
 
 **1. Eine Datei herunterladen.** Mehr braucht man nicht, die Unterordner sind nur für die Weiterentwicklung.
