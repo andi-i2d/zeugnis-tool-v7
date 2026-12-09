@@ -1,7 +1,5 @@
 
 
-https://github.com/user-attachments/assets/97023196-2f64-4b89-b675-2ac237e8bc38
-
 <p align="center">
   <a href="https://www.i2d.info"><img src="docs/media/i2d_banner.jpg" alt="Innovation2Didactics" width="640"></a>
 </p>
@@ -12,7 +10,7 @@ Zeugnisse mit Kompetenzbewertung oder Noten für deutsche Schulen. Ein Micro-Too
 
 **kostenlos für Schulen** · **datensparsam dank Offline-Modus** · **quelloffen** · **Kompetenzen anpassbar**
 
-https://github.com/user-attachments/assets/32d4663e-1b6b-440d-8a59-441dcfd5e6ea
+https://github.com/user-attachments/assets/97023196-2f64-4b89-b675-2ac237e8bc38
 
 <sub>Teaser-Video (1:26): Vom Zeugnistag mit „einer Zahl“ zum Kompetenzzeugnis. Alle gezeigten Daten sind erfunden. · [Video herunterladen](docs/media/Teaser_Zeugnis-Tool_V7.mp4)</sub>
 
