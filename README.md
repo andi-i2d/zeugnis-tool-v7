@@ -34,5 +34,11 @@ Die selbst gebauten Fassungen ohne „DEMO“ enthalten Schule, Wappen und Vorla
 ## Branches
 `main` enthält beide Werkzeuge, denn die Browser-Version baut auf dem Code des Generators auf (gemeinsame Dateien in `src/` und `src2/`). Weiterentwicklungen kommen in eigene Branches und werden nach `main` zusammengeführt.
 
+## Lizenz
+Copyright (C) 2026 Innovation2Didactics. Freie Software unter der **GNU Affero General Public License v3.0 oder später** (`AGPL-3.0-or-later`), siehe [`LICENSE`](LICENSE), mit **zusätzlicher Bedingung zur Namensnennung** nach §7(b), siehe [`NOTICE.md`](NOTICE.md):
+- Wer das Tool weitergibt, verändert oder online anbietet, muss den Quellcode unter derselben Lizenz offenlegen.
+- Der Hinweis „Ein Werkzeug von Innovation2Didactics · www.i2d.info“ muss in der Oberfläche sichtbar bleiben, veränderte Fassungen werden als verändert gekennzeichnet.
+- Name, Logo und Banner von Innovation2Didactics sind keine freigegebenen Marken (§7(e)).
+
 ---
 Ein Werkzeug von [Innovation2Didactics](https://www.i2d.info).
