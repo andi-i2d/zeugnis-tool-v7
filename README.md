@@ -20,10 +20,10 @@ https://github.com/user-attachments/assets/97023196-2f64-4b89-b675-2ac237e8bc38
 
 | Datei | Wofür |
 |---|---|
-| ⭐ [**Zeugnis-Tool V7 (Browser)**](DEMO/Zeugnis-Tool_V7_Browser_DEMO.html) | Alles in einem: Klasse anlegen, Bewertungen oder Noten im Assistenten eintragen, Zeugnisse als PDF und Word. **Für den Einstieg empfohlen.** |
-| [Zeugnis-Generator V7](DEMO/Zeugnis-Generator_V7_DEMO.html) | Für Schulen, die mit der Kompetenz-Excel arbeiten: Excel einlesen, Zeugnisse als PDF und Word. |
+| ⭐ [**Zeugnis-Tool V7 (Browser)**](https://github.com/andi-i2d/zeugnis-tool-v7/releases/latest/download/Zeugnis-Tool_V7_Browser_DEMO.html) | Alles in einem: Klasse anlegen, Bewertungen oder Noten im Assistenten eintragen, Zeugnisse als PDF und Word. **Für den Einstieg empfohlen.** |
+| [Zeugnis-Generator V7](https://github.com/andi-i2d/zeugnis-tool-v7/releases/latest/download/Zeugnis-Generator_V7_DEMO.html) | Für Schulen, die mit der Kompetenz-Excel arbeiten: Excel einlesen, Zeugnisse als PDF und Word. |
 
-Auf den Link klicken und auf der folgenden Seite oben rechts auf **„Download raw file“** (Pfeil nach unten ⤓) klicken. Oder direkt per Rechtsklick auf den Link → „Link speichern unter …“.
+Ein Klick auf den Namen lädt die Datei herunter. Alle Versionen stehen unter [Releases](https://github.com/andi-i2d/zeugnis-tool-v7/releases).
 
 **2. Doppelklick auf die heruntergeladene Datei.** Sie öffnet sich im Browser (Microsoft Edge oder Google Chrome). Ab jetzt geht alles offline.
 
