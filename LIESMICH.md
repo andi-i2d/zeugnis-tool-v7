@@ -7,6 +7,11 @@ V7 baut auf V6 (ohne Word-Vorlagen) auf. Neu sind die Kompetenz-Excel als Vorlag
 2. Links eine Schülerin oder einen Schüler wählen. Rechts lassen sich Fächer ein- und ausblenden und die Bemerkung eintragen.
 3. Ausgabe: **Drucken / PDF (Auswahl)** ist der Standardweg. Dazu gibt es „diese Person“ und **Word-Dateien (ZIP)**.
 
+## Neu (10.12.2026): Zeugnisdatum festhalten
+- Rechts unter **Einstellungen** steht unter „Datum“ das Kästchen **„Datum festhalten“**. Ist es angehakt, bleibt das eingetragene Datum (z. B. „03.07.2027“) erhalten: beim Laden weiterer Excel-Dateien, nach dem Schließen des Browsers und für Vorschau, PDF und Word.
+- Ohne Haken gilt wie bisher das heutige Datum. Haken entfernen = zurück zum heutigen Datum.
+- Browser-Version: Das festgehaltene Datum wird in der Datenbank-JSON und in „Einstellungen exportieren“ mitgespeichert.
+
 ## Neu (08.12.2026)
 - **Browser-Version** im Ordner `browser/`: Dateneingabe mit Assistent, Schülerliste per CSV und Zeugnisse in einer Datei (siehe `browser/LIESMICH.md`).
 - **Excel mit Änderungen** (Knopf oben): schreibt die im Generator geänderten Werte und Bemerkungen in eine **Kopie** der Ursprungs-Excel (`…_geändert_Datum_Uhrzeit.xlsx`). Nur diese Zellen werden ersetzt. Formate, Formeln, Auswahllisten und Farbregeln bleiben erhalten, und die Ursprungs-Excel bleibt unverändert.

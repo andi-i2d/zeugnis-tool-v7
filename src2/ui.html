@@ -239,6 +239,7 @@
         <label>Zeugnisart <select id="sArt"><option>Halbjahreszeugnis</option><option>Jahreszeugnis</option></select></label>
         <label>Schuljahr <input type="text" id="sJahr"></label>
         <label>Datum <input type="text" id="sDatum"></label>
+        <label class="muted" style="font-size:12.5px"><input type="checkbox" id="sDatumFest"> Datum festhalten (gilt auch für weitere Excel-Dateien und nach dem Neustart; sonst immer das heutige Datum)</label>
         <label>Ort <input type="text" id="sOrt"></label>
         <label>Fehlzeiten aus <select id="sFehl"><option value="hj1">1. Block (Halbjahr)</option><option value="hj2">2. Block (Jahr / JZ)</option><option value="sum">Summe beider Blöcke</option></select></label>
         <label>Schulname <textarea id="sSchule" style="min-height:44px"></textarea></label>
@@ -385,6 +386,7 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
     const base = V.defaultSettings(f.name);
     const saved = LS.get("zv6:settings", {});
     state.settings = Object.assign(base, { schule: saved.schule || base.schule, untertitel: saved.untertitel || base.untertitel, ort: saved.ort || base.ort, bereiche: saved.bereiche || {} });
+    if (saved.datumFest && saved.datum) Object.assign(state.settings, { datum: saved.datum, datumFest: true });
     state.ov = LS.get("zv6:ov:" + f.name, {});
     state.sel = new Set(state.excel.students.map(sid));
     state.cur = 0;
@@ -406,9 +408,10 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
 
   // ------------------------------------------------ Einstellungen
   const SMAP = { sArt: "zeugnisart", sJahr: "schuljahr", sDatum: "datum", sOrt: "ort", sFehl: "fehlzeiten", sSchule: "schule", sUnter: "untertitel" };
-  function fillSettings() { for (const [id, k] of Object.entries(SMAP)) $(id).value = state.settings[k]; }
+  function fillSettings() { for (const [id, k] of Object.entries(SMAP)) $(id).value = state.settings[k]; $("sDatumFest").checked = !!state.settings.datumFest; }
+  $("sDatumFest").addEventListener("change", () => { state.settings.datumFest = $("sDatumFest").checked; if (!state.settings.datumFest) { state.settings.datum = V.defaultSettings("").datum; fillSettings(); renderList(); render(); } saveSettings(); });
   for (const [id, k] of Object.entries(SMAP)) $(id).addEventListener("input", () => { state.settings[k] = $(id).value; saveSettings(); renderList(); render(); });
-  function saveSettings() { const s = state.settings; LS.set("zv6:settings", { schule: s.schule, untertitel: s.untertitel, ort: s.ort, bereiche: s.bereiche }); }
+  function saveSettings() { const s = state.settings; LS.set("zv6:settings", Object.assign({ schule: s.schule, untertitel: s.untertitel, ort: s.ort, bereiche: s.bereiche }, s.datumFest ? { datumFest: true, datum: s.datum } : {})); }
   const saveOv = () => { LS.set("zv6:ov:" + state.excelName, state.ov); if (window.ZG_onOv) window.ZG_onOv(state); };
 
   function renderBereiche() {
