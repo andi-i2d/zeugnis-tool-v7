@@ -55,7 +55,58 @@
     // fehlende Bereichszeilen aus der Standardtabelle leihen
     for (const k of ["soz", "medien"]) if (P[k] && !P[k].ber) { P[k].ber = P.std.ber; P[k].berSpacer = P.std.berSpacer; }
 
-    return { doc, body, items, kopf, schluss, legende, absP, vtP, emptyP, sectPr, P, absNext, kopfPos: kopfLage(items.slice(0, items.indexOf(kopf)), stylesXml && new Parser().parseFromString(stylesXml, "application/xml")) };
+    return { doc, body, items, kopf, schluss, legende, absP, vtP, emptyP, sectPr, P, absNext, kopfPos: (ungroupKopf(items.slice(0, items.indexOf(kopf))), kopfLage(items.slice(0, items.indexOf(kopf)), stylesXml && new Parser().parseFromString(stylesXml, "application/xml"))) };
+  }
+
+  const DSC = (el, n) => Array.from(el.getElementsByTagNameNS("*", n));
+  /** Alle Zeichnungsobjekte im Kopf (ohne die VML-Ersatzdarstellung), in Dokumentreihenfolge */
+  const kopfAnker = (vorKopf) => vorKopf.flatMap((it) => DSC(it, "anchor").filter((an) => !(an.parentNode && an.parentNode.parentNode && an.parentNode.parentNode.localName === "Fallback")));
+  const MC = "http://schemas.openxmlformats.org/markup-compatibility/2006";
+  const URI = { pic: "http://schemas.openxmlformats.org/drawingml/2006/picture", wsp: "http://schemas.microsoft.com/office/word/2010/wordprocessingShape" };
+
+  /** Gruppen im Kopf (z. B. Logo + Textfeld) in Einzelobjekte an derselben Stelle zerlegen, damit sie sich getrennt verschieben lassen. */
+  function ungroupKopf(vorKopf) {
+    for (const an of kopfAnker(vorKopf)) {
+      const grp = DSC(an, "wgp")[0]; if (!grp) continue;
+      const teile = Array.from(grp.children).filter((c) => !/^(cNvGrpSpPr|grpSpPr|cNvPr)$/.test(c.localName));
+      if (!teile.length || teile.some((c) => c.localName !== "pic" && c.localName !== "wsp")) continue;
+      let run = an; while (run && !(run.localName === "r" && run.namespaceURI === W)) run = run.parentNode;
+      if (!run) continue;
+      const doc = an.ownerDocument, num = (el, n) => +(el && el.getAttribute(n)) || 0;
+      const gx = DSC(Array.from(grp.children).find((c) => c.localName === "grpSpPr") || grp, "xfrm")[0];
+      const ge = gx && Array.from(gx.children).find((c) => c.localName === "ext"), co = gx && Array.from(gx.children).find((c) => c.localName === "chOff"), ce = gx && Array.from(gx.children).find((c) => c.localName === "chExt");
+      if (!ge || !co || !ce) continue;
+      const sx = num(ge, "cx") / (num(ce, "cx") || 1), sy = num(ge, "cy") / (num(ce, "cy") || 1);
+      const pos = (d) => { const p = DSC(an, "position" + d)[0], o = p && DSC(p, "posOffset")[0]; return o ? +o.textContent : 0; };
+      const x0 = pos("H"), y0 = pos("V");
+      const rPr = Array.from(run.children).find((c) => c.localName === "rPr");
+      let n = 0;
+      for (const teil of teile) {
+        const xf = DSC(teil, "xfrm")[0], o = xf && Array.from(xf.children).find((c) => c.localName === "off"), e = xf && Array.from(xf.children).find((c) => c.localName === "ext");
+        if (!o || !e) continue;
+        const X = Math.round(x0 + (num(o, "x") - num(co, "x")) * sx), Y = Math.round(y0 + (num(o, "y") - num(co, "y")) * sy), cx = Math.round(num(e, "cx") * sx), cy = Math.round(num(e, "cy") * sy);
+        const na = an.cloneNode(true);
+        for (const a of ["anchorId", "editId"]) for (const at of Array.from(na.attributes)) if (at.localName === a) na.removeAttributeNode(at);
+        DSC(DSC(na, "positionH")[0], "posOffset")[0].textContent = String(X);
+        DSC(DSC(na, "positionV")[0], "posOffset")[0].textContent = String(Y);
+        const ext = DSC(na, "extent")[0]; ext.setAttribute("cx", cx); ext.setAttribute("cy", cy);
+        const ef = DSC(na, "effectExtent")[0]; if (ef) for (const k of ["l", "t", "r", "b"]) ef.setAttribute(k, "0");
+        const dp = DSC(na, "docPr")[0]; if (dp) { dp.setAttribute("id", String(9100 + n)); dp.setAttribute("name", teil.localName === "pic" ? "Logo" : "Textfeld Schule"); }
+        const gd = DSC(na, "graphicData")[0]; while (gd.firstChild) gd.removeChild(gd.firstChild);
+        gd.setAttribute("uri", URI[teil.localName]);
+        const t2 = teil.cloneNode(true), xf2 = DSC(t2, "xfrm")[0];
+        for (const c of Array.from(xf2.children)) { if (c.localName === "off") { c.setAttribute("x", "0"); c.setAttribute("y", "0"); } if (c.localName === "ext") { c.setAttribute("cx", cx); c.setAttribute("cy", cy); } }
+        gd.appendChild(t2);
+        const nr = doc.createElementNS(W, "w:r"); if (rPr) nr.appendChild(rPr.cloneNode(true));
+        const dr = doc.createElementNS(W, "w:drawing"); dr.appendChild(na);
+        if (teil.localName === "wsp") {
+          const ac = doc.createElementNS(MC, "mc:AlternateContent"), chc = doc.createElementNS(MC, "mc:Choice");
+          chc.setAttribute("Requires", "wps"); chc.appendChild(dr); ac.appendChild(chc); nr.appendChild(ac);
+        } else nr.appendChild(dr);
+        run.parentNode.insertBefore(nr, run); n++;
+      }
+      if (n) run.parentNode.removeChild(run);
+    }
   }
 
   /** Lage von Wappen, Logo und Schul-Textfeld im Kopf (pt, relativ zu Spalte/Absatz wie in der Vorlage).
@@ -83,8 +134,9 @@
     };
     let yAbs = 0;
     for (const it of vorKopf) { it.__y = yAbs; yAbs += it.localName === "p" ? hoehe(it) : 0; }
+    const alle = kopfAnker(vorKopf);
     for (const it of vorKopf) for (const an of dsc(it, "anchor")) {
-      if (an.parentNode && an.parentNode.parentNode && an.parentNode.parentNode.localName === "Fallback") continue;
+      if (alle.indexOf(an) < 0) continue;
       const off = (dir) => { const p = dsc(an, "position" + dir)[0]; const o = p && dsc(p, "posOffset")[0]; return o ? +o.textContent : null; };
       const x0 = off("H"), yRel = off("V"), ext = dsc(an, "extent")[0];
       const y0 = yRel == null ? null : yRel + it.__y * 12700;
@@ -98,7 +150,7 @@
         if (e && co && ce) { sx = num(e, "cx") / (num(ce, "cx") || 1); sy = num(e, "cy") / (num(ce, "cy") || 1); cox = num(co, "x"); coy = num(co, "y"); }
       }
       const teil = (el) => {
-        if (!grp) return { x: pt(x0), y: pt(y0), w: pt(W0), h: pt(H0) };
+        if (!grp) return { x: pt(x0), y: pt(y0), w: pt(W0), h: pt(H0), ai: alle.indexOf(an), py: it.__y };
         const xf = dsc(el, "xfrm")[0], o = xf && kid(xf, "off")[0], e = xf && kid(xf, "ext")[0];
         if (!o || !e) return null;
         return { x: pt(x0 + (num(o, "x") - cox) * sx), y: pt(y0 + (num(o, "y") - coy) * sy), w: pt(num(e, "cx") * sx), h: pt(num(e, "cy") * sy) };
@@ -118,6 +170,89 @@
   }
 
   const clone = (n) => { const c = n.cloneNode(true); if (c.nodeType === 1) stripCloneIds(c); return c; };
+
+  /** Vom Layout-Editor festgelegte Schriftgrößen (pt): kt Kompetenztext, ber Bereich, fkt Fachüberschrift, abs Abschnitt, sfs Schlussteil; familie */
+  const LS_ = () => ((global.ZEUGNIS_LAYOUT || {}).schrift || {});
+  const RPR_NACH = ["highlight", "u", "effect", "bdr", "shd", "fitText", "vertAlign", "rtl", "cs", "em", "lang", "eastAsianLayout", "specVanish", "oMath", "rPrChange"];
+  /** Schriftgröße (pt) aller Läufe in el setzen; sz/szCs an der laut Schema richtigen Stelle einfügen */
+  function setSz(el, size) {
+    const v = String(Math.round(size * 2));
+    for (const run of desc(el, "r")) {
+      const d = run.ownerDocument;
+      let rPr = kids(run, "rPr")[0];
+      if (!rPr) { rPr = d.createElementNS(W, "w:rPr"); run.insertBefore(rPr, run.firstChild); }
+      for (const n of ["sz", "szCs"]) {
+        let e = kids(rPr, n)[0];
+        if (!e) { e = d.createElementNS(W, "w:" + n); const nach = n === "sz" ? kids(rPr).find((c) => c.localName === "szCs" || RPR_NACH.includes(c.localName)) : kids(rPr).find((c) => RPR_NACH.includes(c.localName)); rPr.insertBefore(e, nach || null); }
+        e.setAttributeNS(W, "w:val", v);
+      }
+    }
+  }
+  const PPR_NACH = ["ind", "contextualSpacing", "mirrorIndents", "suppressOverlap", "jc", "textDirection", "textAlignment", "textboxTightWrap", "outlineLvl", "divId", "cnfStyle", "rPr", "sectPr", "pPrChange"];
+  function setVorAbstand(p, twips) {
+    const d = p.ownerDocument;
+    let pPr = kids(p, "pPr")[0];
+    if (!pPr) { pPr = d.createElementNS(W, "w:pPr"); p.insertBefore(pPr, p.firstChild); }
+    let sp = kids(pPr, "spacing")[0];
+    if (!sp) { sp = d.createElementNS(W, "w:spacing"); pPr.insertBefore(sp, kids(pPr).find((c) => PPR_NACH.includes(c.localName)) || null); }
+    sp.setAttributeNS(W, "w:before", String(Math.max(0, Math.round(twips))));
+  }
+  const xe = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  /** Platzhalter in eigenen Textfeldern */
+  function feldText(t, m) {
+    const s = m.settings || {};
+    const map = { vorname: m.vorname, name: m.nachname, nachname: m.nachname, klasse: m.klasse, schuljahr: s.schuljahr, datum: s.datum, ort: s.ort, zeugnisart: s.zeugnisart, schule: String(s.schule || "").replace(/\n/g, " ") };
+    return String(t || "").replace(/\{(\w+)\}/g, (a, k) => (k.toLowerCase() in map ? map[k.toLowerCase()] ?? "" : a));
+  }
+  /** Eigenes Textfeld als frei schwebendes Word-Textfeld (ohne Rand und Innenabstand), y relativ zum Absatz */
+  let feldId = 9200;
+  function feldRun(doc, f, yRel, m, familie, ausserhalbZelle) {
+    const E = (pt) => Math.round(pt * 12700), size = +f.size || 11;
+    const zeilen = feldText(f.text, m).split("\n");
+    const h = Math.max(size * 1.2, zeilen.length * size * 1.2);
+    const jc = { center: "center", right: "right", left: "left" }[f.align] || "left";
+    const rpr = `<w:rPr><w:rFonts w:ascii="${xe(familie)}" w:hAnsi="${xe(familie)}" w:cs="${xe(familie)}"/>${f.bold ? "<w:b/><w:bCs/>" : ""}${f.italic ? "<w:i/><w:iCs/>" : ""}<w:sz w:val="${Math.round(size * 2)}"/><w:szCs w:val="${Math.round(size * 2)}"/></w:rPr>`;
+    const paras = zeilen.map((z) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/><w:jc w:val="${jc}"/></w:pPr><w:r>${rpr}<w:t xml:space="preserve">${xe(z)}</w:t></w:r></w:p>`).join("");
+    const id = feldId++;
+    const xml = `<w:r xmlns:w="${W}" xmlns:mc="${MC}" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:wps="${URI.wsp}"><mc:AlternateContent><mc:Choice Requires="wps"><w:drawing><wp:anchor distT="0" distB="0" distL="0" distR="0" simplePos="0" relativeHeight="${251670000 + id}" behindDoc="0" locked="0" layoutInCell="${ausserhalbZelle ? 0 : 1}" allowOverlap="1"><wp:simplePos x="0" y="0"/><wp:positionH relativeFrom="column"><wp:posOffset>${E(f.x)}</wp:posOffset></wp:positionH><wp:positionV relativeFrom="paragraph"><wp:posOffset>${E(yRel)}</wp:posOffset></wp:positionV><wp:extent cx="${E(f.w)}" cy="${E(h)}"/><wp:effectExtent l="0" t="0" r="0" b="0"/><wp:wrapNone/><wp:docPr id="${id}" name="Textfeld ${id}"/><wp:cNvGraphicFramePr/><a:graphic><a:graphicData uri="${URI.wsp}"><wps:wsp><wps:cNvSpPr txBox="1"/><wps:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${E(f.w)}" cy="${E(h)}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/><a:ln><a:noFill/></a:ln></wps:spPr><wps:txbx><w:txbxContent>${paras}</w:txbxContent></wps:txbx><wps:bodyPr rot="0" vert="horz" wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" anchor="t" anchorCtr="0" upright="1"><a:spAutoFit/></wps:bodyPr></wps:wsp></a:graphicData></a:graphic></wp:anchor></w:drawing></mc:Choice></mc:AlternateContent></w:r>`;
+    const frag = new global.DOMParser().parseFromString(xml, "application/xml").documentElement;
+    return doc.importNode ? doc.importNode(frag, true) : frag;
+  }
+  /** Lage und Größe eines Objekts im Kopf setzen (pt, Vorlagen-Koordinaten; py = Lage des Ankerabsatzes) */
+  function setAnker(an, b, py) {
+    const E = (pt) => String(Math.round(pt * 12700));
+    DSC(DSC(an, "positionH")[0], "posOffset")[0].textContent = E(b.x);
+    DSC(DSC(an, "positionV")[0], "posOffset")[0].textContent = E(b.y - py);
+    const ext = DSC(an, "extent")[0]; ext.setAttribute("cx", E(b.w)); ext.setAttribute("cy", E(b.h));
+    const gd = DSC(an, "graphicData")[0], xf = gd && DSC(gd, "xfrm")[0], e = xf && Array.from(xf.children).find((c) => c.localName === "ext");
+    if (e) { e.setAttribute("cx", E(b.w)); e.setAttribute("cy", E(b.h)); }
+  }
+  /** Einstellungen des Layout-Editors auf das Word-Dokument übertragen */
+  function layoutAnwenden(A, m, doc, kopfItems, vorSchluss, schluss) {
+    const L = global.ZEUGNIS_LAYOUT; if (!L) return;
+    const S = L.schrift || {}, K = L.kopf || {}, F = L.fuss || {}, KP = A.kopfPos || {};
+    const familie = S.familie || "Times New Roman";
+    const anker = kopfAnker(kopfItems);
+    for (const k of ["wappen", "logo", "schule"]) { const t = KP[k], b = K[k]; if (t && b && t.ai != null && anker[t.ai]) setAnker(anker[t.ai], b, t.py); }
+    // Schriftgrößen im Schul-Textfeld
+    if (KP.schule && KP.schule.ai != null && anker[KP.schule.ai]) {
+      const tb = DSC(anker[KP.schule.ai], "txbxContent")[0];
+      const ps = tb ? kids(tb, "p").filter((p) => norm(textOf(p))) : [];
+      if (S.sn && ps[0]) setSz(ps[0], S.sn);
+      if (S.su && ps[1]) setSz(ps[1], S.su);
+      const za = ps.find((p) => /zeugnis/i.test(textOf(p)));
+      if (S.za && za) setSz(za, S.za);
+    }
+    // eigene Textfelder im Kopf: im ersten Absatz verankert (y = 0)
+    const p0 = kopfItems.find((e) => e.localName === "p");
+    if (p0 && kopfItems.indexOf(p0) === 0) for (const f of K.felder || []) if (norm(f.text)) p0.appendChild(feldRun(doc, f, f.y, m, familie));
+    // Schlussteil
+    if (S.sfs) setSz(schluss, S.sfs);
+    if (F.abstand) setVorAbstand(vorSchluss, F.abstand * 56.6929);
+    // eigene Textfelder im Schlussteil: im ersten Absatz der Schlusstabelle verankert (Vorschau misst ab Oberkante des Schlussteils inkl. Abstand)
+    const p1 = desc(schluss, "p")[0], obenPt = 20.13 + (F.abstand || 0) / 0.35278;
+    for (const f of F.felder || []) if (norm(f.text) && p1) p1.appendChild(feldRun(doc, f, f.y - obenPt, m, familie, true));
+  }
 
   function setParaText(p, text) {
     const ts = desc(p, "t");
@@ -524,6 +659,7 @@
           const tt = ts.find((x) => norm(x.textContent) === pr.title);
           if (tt) tt.textContent = fa.titel;
         }
+        if (LS_().fkt) setSz(kids(r, "tc")[0], LS_().fkt);
         // Skalen-Beschriftung bleibt wie in der Vorlage
       }
       addKeepNext(r);
@@ -535,6 +671,7 @@
       if (row.type === "bereich") {
         const r = clone(pr.ber);
         setCellText(kids(r, "tc")[0], "• " + row.text);
+        if (LS_().ber) setSz(kids(r, "tc")[0], LS_().ber);
         addKeepNext(r); cantSplit(r);
         t.appendChild(r);
         if (pr.berSpacer) { const s = clone(pr.berSpacer); clearBorders(s); addKeepNext(s); t.appendChild(s); }
@@ -543,6 +680,7 @@
       const r = clone(pr.comp);
       setCellText(kids(r, "tc")[0], row.text);
       hangingIndent(kids(r, "tc")[0]);
+      if (LS_().kt) setSz(kids(r, "tc")[0], LS_().kt);
       applyRating(r, row.rating);
       nfCell(r, row.rating.kind === "nf" ? row.nfNr || 1 : null);
       imgBar(r, row.rating);
@@ -620,14 +758,14 @@
     const NT = (global.ZeugnisV6 && global.ZeugnisV6.NOTEN_TITEL) || "Leistungen in den Fächern";
     if (m.kopfnoten && m.kopfnoten.length) {
       const KT = (global.ZeugnisV6 && global.ZeugnisV6.SOZ_TITEL) || "Aussagen zum Sozial- und Arbeitsverhalten";
-      const p = imp(clone(A.absP)); setParaText(p, KT + "    "); wb.appendChild(p);
+      const p = imp(clone(A.absP)); setParaText(p, KT + "    "); if (LS_().abs) setSz(p, LS_().abs); wb.appendChild(p);
       wb.appendChild(notenTable(W2, m.kopfnoten));
       wb.appendChild(emptyP());
       abschnitt = KT;
     }
     const notenBlock = () => {
       notenDa = true; abschnitt = NT;
-      const p = imp(clone(A.absP)); setParaText(p, NT + "    "); wb.appendChild(p);
+      const p = imp(clone(A.absP)); setParaText(p, NT + "    "); if (LS_().abs) setSz(p, LS_().abs); wb.appendChild(p);
       wb.appendChild(notenTable(W2, m.noten));
       wb.appendChild(emptyP());
     };
@@ -635,12 +773,12 @@
       if (!notenDa && fa.layout !== "soz") notenBlock();
       if (fa.abschnitt !== abschnitt) {
         abschnitt = fa.abschnitt;
-        const p = imp(clone(A.absP)); setParaText(p, abschnitt + "    "); wb.appendChild(p);
+        const p = imp(clone(A.absP)); setParaText(p, abschnitt + "    "); if (LS_().abs) setSz(p, LS_().abs); wb.appendChild(p);
         const nx = Object.prototype.hasOwnProperty.call(A.absNext, abschnitt) ? A.absNext[abschnitt] : A.absNext[norm(textOf(A.absP))];
         if (nx) wb.appendChild(imp(clone(nx)));
       }
       if (fa.vorTitel) {
-        const p = imp(clone(A.vtP)); setParaText(p, fa.vorTitel + "    ");
+        const p = imp(clone(A.vtP)); setParaText(p, fa.vorTitel + "    "); if (LS_().abs) setSz(p, LS_().abs);
         // Beginnt die Überschrift in der Vorschau eine neue Seite, dann auch in Word (nie allein am Seitenende)
         if (m.vtBreak && m.vtBreak.has(fa.id)) {
           let pPr = kids(p, "pPr")[0];
@@ -655,7 +793,8 @@
       wb.appendChild(emptyP());
     }
     if (!notenDa) notenBlock();
-    wb.appendChild(emptyP());
+    const vorSchluss = emptyP();
+    wb.appendChild(vorSchluss);
     wb.appendChild(schluss);
     wb.appendChild(emptyP());
     if (legende && m.faecher.some((f) => f.on && f.layout !== "text")) wb.appendChild(legende);
@@ -706,6 +845,7 @@
         else if (v === "44") n.setAttributeNS(W, "w:val", "36");
       }
     }
+    layoutAnwenden(A, m, W2, wItems.slice(0, iK), vorSchluss, schluss);
     setSchuljahrDropdown(work, m.settings.schuljahr);
     setDateField(work, m.settings.datum);
     replaceZeugnisart(work, m.settings.zeugnisart);
@@ -736,15 +876,23 @@
     return new Serializer().serializeToString(d);
   }
 
+  /** Schriftart aus dem Layout-Editor: „Times New Roman“ in allen Schriftzuweisungen ersetzen */
+  function schriftArt(xml) {
+    const fam = ((global.ZEUGNIS_LAYOUT || {}).schrift || {}).familie;
+    if (!fam || fam === "Times New Roman") return xml;
+    return xml.replace(/(w:(?:ascii|hAnsi|cs|eastAsia)=")Times New Roman(")/g, (a, p1, p2) => p1 + xe(fam) + p2);
+  }
+
   /** Baut die komplette .docx-Datei aus der Mustervorlage. */
   async function docx(JSZip, masterZip, A, m, Parser, Serializer, pageCount, images) {
     const out = new JSZip();
     for (const f of Object.keys(masterZip.files)) {
       const e = masterZip.files[f];
       if (e.dir) continue;
-      if (f === "word/document.xml") out.file(f, buildDocumentXml(A, m, Serializer, pageCount));
+      if (f === "word/document.xml") out.file(f, schriftArt(buildDocumentXml(A, m, Serializer, pageCount)));
+      else if (f === "word/styles.xml") out.file(f, schriftArt(await e.async("string")));
       else if (f === "word/_rels/document.xml.rels" || f === "[Content_Types].xml") continue;
-      else if (/^word\/(header|footer)\d*\.xml$/.test(f)) out.file(f, fillHeaderXml(await e.async("string"), m, Parser, Serializer));
+      else if (/^word\/(header|footer)\d*\.xml$/.test(f)) out.file(f, schriftArt(fillHeaderXml(await e.async("string"), m, Parser, Serializer)));
       else out.file(f, await e.async("uint8array"));
     }
     // Leistenbilder + Beziehungen
@@ -777,5 +925,5 @@
     return out.generateAsync({ type: "uint8array", compression: "DEFLATE" });
   }
 
-  global.ZeugnisMaster = { analyse, docx, buildDocumentXml };
+  global.ZeugnisMaster = { analyse, docx, buildDocumentXml, feldText };
 })(typeof window !== "undefined" ? window : globalThis);

@@ -74,6 +74,17 @@ Im Reiter **Einstellungen** stehen alle Einstellungen des Tools. Mit **„Einste
 - die Notenberechnung (Kopfnoten, Wert von + und −, Rundung).
 Klassendaten (Namen, Bewertungen) stehen **nicht** in der JSON.
 
+## Zeugnis-Layout (Kopf, Schlussteil, Schriften)
+Unter **Einstellungen** (Generator: Seitenleiste „Einstellungen“ → „Kopf, Schlussteil und Schriften …“; Browser-Version: Reiter Einstellungen, Karte „Schule“) öffnet sich der Layout-Editor:
+- **Wappen, Logo und Schul-Textfeld** anklicken und ziehen, mit dem orangen Quadrat die Größe ändern (Bilder behalten ihr Seitenverhältnis). Pfeiltasten verschieben um 0,5 mm, mit Umschalt um 5 mm. Genaue Werte (mm) rechts.
+- **Eigene Textfelder** im Kopf und im Schlussteil (z. B. Schulstempel, Konferenzbeschluss), mit Größe, fett/kursiv und Ausrichtung. Platzhalter: `{Vorname} {Name} {Klasse} {Schuljahr} {Datum} {Ort} {Zeugnisart} {Schule}`.
+- **Schriften:** Schriftart für das ganze Zeugnis sowie Größen für Schulname, Untertitel, Zeugnisart, Abschnitts- und Fachüberschrift, Bereichszeile, Kompetenztext und Schlussteil; Abstand über dem Schlussteil. Leer = wie in der Mustervorlage.
+- Gilt für Vorschau, PDF und Word. Das Layout wird mit den Einstellungen gespeichert und mit „Einstellungen exportieren (JSON)“ weitergegeben. „Alles zurücksetzen“ stellt die Mustervorlage wieder her.
+- Eine eigene **Mustervorlage** (z. B. in LibreOffice angepasst) bestimmt die Ausgangslage; die Vorschau übernimmt Lage und Größe von Wappen, Logo, Textfeld und Kopftabelle daraus. Ist das Logo in der Vorlage mit dem Textfeld gruppiert, trennt das Tool beide automatisch.
+
+## Noten prüfen
+Einzelnoten müssen 1 bis 6 sein (auch 2+, 3-, 2,5), Zeugnis- und Kopfnoten dürfen zusätzlich ein Wort wie „befreit“ sein. Ungültige Eingaben werden rot markiert und mit einem Hinweis unter dem Feld gemeldet; im Assistenten wird der Schritt „Noten“ rot, das Kind bekommt „⚠ Note“, und die Prüfliste (Reiter Zeugnisse) führt per Klick zum Feld.
+
 ## Klassendaten-CSV
 Auf der **Startseite** („Sichern und weitergeben“ bzw. „Klasse öffnen“) lässt sich die ganze Klasse als eine CSV speichern und laden (Semikolon, UTF-8). Spalten: `Name;Vorname;Fach;Nr;Bereich;Kompetenz;Wert`. Zeilen ohne Namen beschreiben den Aufbau (Fächer, Kompetenzen), Zeilen mit Namen die Bewertungen. Besondere Einträge in der Spalte Fach: `Klasse` (Klasse, Zeugnisart, Schuljahr), `Stammdaten` (Rel/Ethik, Wahlfach, Fehltage …), `nf-Begründung` (Nummer in Nr), `Zeugnisbemerkung`. Nr = `Text` heißt „Text statt Tabelle“. Noten: Nr = `Note` (Bereich = Teilbereich, Kompetenz = Leistung, Wert = Note), `Zeugnisnote` (nur wenn überschrieben); Aufbau ohne Namen: `Teilbereich` bzw. `Leistung` mit dem Gewicht als Wert, `Benotet` (ja/nein). Klasse: `Bewertung` (Kompetenzen/Noten) und `Kopfnoten`; Fach `Kopfnote` (Kompetenz = Name der Kopfnote, Wert = Note). Aus einer solchen CSV entsteht auf der Startseite eine vollständige Klasse.
 
