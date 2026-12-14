@@ -24,6 +24,11 @@ const OUT = process.cwd() + '/b/'; const meta = {};
   await p.evaluate(() => window.scrollTo(0, document.querySelector('#adCard').getBoundingClientRect().top + scrollY - 115));
   await shot('03_admin', '#adLock');
   await p.click('#adLock').catch(()=>{});
+  // Layout-Editor
+  await p.evaluate(() => window.scrollTo(0, 0)); await p.click('#eLayout'); await W(700);
+  await p.click('#layCanvas .logo'); await W(300);
+  await shot('03b_layout', '#layCanvas .logo');
+  await p.click('#layZu'); await W(300);
   await tab('schueler'); await shot('05_schueler', '#sCsvIn >> xpath=..');
   await tab('start'); await p.evaluate(() => window.scrollTo(0, 0));
   await setOpen('Neue Klasse anlegen', false); await setOpen('Gemeinsam arbeiten', true);
@@ -60,6 +65,9 @@ const OUT = process.cwd() + '/b/'; const meta = {};
   await p.selectOption('#nbFach', { label: 'Mathematik' }).catch(e=>console.log('nbFach', e.message)); await W(700);
   console.log(await p.evaluate(()=>[...document.querySelectorAll('#nbFach option')].map(o=>o.text).join('|')));
   await shot('16_noten', '#nbFach');
+  // Plausibilitätsprüfung: unmögliche Note eintragen, Bild machen, wieder zurücksetzen
+  { const inp = p.locator('#nbTab input[data-n]').first(); const alt = await inp.inputValue(); await inp.click(); await inp.fill(''); await inp.type('7'); await W(400);
+    await shot('16b_notenwarn', inp); await inp.fill(alt); await inp.dispatchEvent('input'); await p.locator('#nbFach').focus(); await W(300); }
   await tab('assist'); await p.locator('#bTabs, #aMain, #app, button, span').getByText('Noten', { exact: true }).first().click().catch(e=>console.log('assist noten', e.message)); await W(700);
   await shot('17_assist_noten', '#aMain');
   await tab('zeug'); await W(1000); await shot('18_notenzeugnis', '#preview');
