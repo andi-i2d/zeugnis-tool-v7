@@ -71,8 +71,12 @@ Im Reiter **Einstellungen** stehen alle Einstellungen des Tools. Mit **„Einste
 - die **Vorlagen der Klassenstufen** (Fächer, Bereichsüberschriften, Kompetenzen). Neue Vorlagen entstehen über „Fächer der aktuellen Klasse als Vorlage speichern“ oder aus einer Kompetenzen-CSV. Jede Vorlage lässt sich umbenennen, als CSV exportieren oder löschen,
 - die Textbausteine für nf-Begründungen,
 - die Auswahllisten (Namen; welche Fächer dazugehören, steht bei den Fächern bzw. Vorlagen) sowie die Bereichsüberschriften,
-- die Notenberechnung (Kopfnoten, Wert von + und −, Rundung).
+- die Notenberechnung (Kopfnoten, Wert von + und −, Rundung),
+- die Einstellungen zum XML-Export.
 Klassendaten (Namen, Bewertungen) stehen **nicht** in der JSON.
+
+## XML-Export
+Im Reiter **Einstellungen** unter **XML-Export** Formate anhaken: **XSchule 1.2** (offener Standard der Länder für digitale Zeugnisse, eine Datei je Schüler:in) und/oder **Zeugnis-Tool-XML** (alle Daten der Klasse in einer Datei). Dazu Schulnummer, Bundesland und Schulart. Erst dann erscheint im Reiter „5 Zeugnisse“ der Knopf **XML-Export** für die ausgewählten Schüler:innen. Mehr in [docs/xml](../docs/xml/LIESMICH.md).
 
 ## Klassendaten-CSV
 Auf der **Startseite** („Sichern und weitergeben“ bzw. „Klasse öffnen“) lässt sich die ganze Klasse als eine CSV speichern und laden (Semikolon, UTF-8). Spalten: `Name;Vorname;Fach;Nr;Bereich;Kompetenz;Wert`. Zeilen ohne Namen beschreiben den Aufbau (Fächer, Kompetenzen), Zeilen mit Namen die Bewertungen. Besondere Einträge in der Spalte Fach: `Klasse` (Klasse, Zeugnisart, Schuljahr), `Stammdaten` (Rel/Ethik, Wahlfach, Fehltage …), `nf-Begründung` (Nummer in Nr), `Zeugnisbemerkung`. Nr = `Text` heißt „Text statt Tabelle“. Noten: Nr = `Note` (Bereich = Teilbereich, Kompetenz = Leistung, Wert = Note), `Zeugnisnote` (nur wenn überschrieben); Aufbau ohne Namen: `Teilbereich` bzw. `Leistung` mit dem Gewicht als Wert, `Benotet` (ja/nein). Klasse: `Bewertung` (Kompetenzen/Noten) und `Kopfnoten`; Fach `Kopfnote` (Kompetenz = Name der Kopfnote, Wert = Note). Aus einer solchen CSV entsteht auf der Startseite eine vollständige Klasse.

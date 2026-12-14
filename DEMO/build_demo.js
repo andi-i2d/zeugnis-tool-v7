@@ -32,7 +32,7 @@ ui = must(ui, '  $("inExcel").addEventListener("change",',
 ui = must(ui, 'window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];', 'window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];\nwindow.ZEUGNIS_DEMO_XLSX = "__DEMOXLSX__";');
 
 let h = ui;
-const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js' };
+const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js', '/*__XML__*/': 'src2/xmlexport.js' };
 for (const [k, f] of Object.entries(rep)) h = h.replace(k, () => js(R(f)));
 h = h.replace('/*__V6__*/', () => js(zeugnis));
 h = h.replace('__WAPPEN__', () => 'data:image/png;base64,' + b64('DEMO/assets/wappen_demo.png'));

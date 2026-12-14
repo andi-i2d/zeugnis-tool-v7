@@ -7,6 +7,10 @@ V7 baut auf V6 (ohne Word-Vorlagen) auf. Neu sind die Kompetenz-Excel als Vorlag
 2. Links eine Schülerin oder einen Schüler wählen. Rechts lassen sich Fächer ein- und ausblenden und die Bemerkung eintragen.
 3. Ausgabe: **Drucken / PDF (Auswahl)** ist der Standardweg. Dazu gibt es „diese Person“ und **Word-Dateien (ZIP)**.
 
+## Neu (14.12.2026): XML-Export
+- Rechts unter **XML-Export** Formate anhaken: **XSchule 1.2** (Standard der Länder für digitale Zeugnisse, eine Datei je Schüler:in) und/oder **Zeugnis-Tool-XML** (alle Daten der Klasse in einer Datei). Dazu Schulnummer, Bundesland und Schulart.
+- Erst dann erscheint oben der Knopf **XML-Export**. Er exportiert die links ausgewählten Schüler:innen. Mehr in [docs/xml](docs/xml/LIESMICH.md).
+
 ## Neu (10.12.2026): Zeugnisdatum festhalten
 - Rechts unter **Einstellungen** steht unter „Datum“ das Kästchen **„Datum festhalten“**. Ist es angehakt, bleibt das eingetragene Datum (z. B. „03.07.2027“) erhalten: beim Laden weiterer Excel-Dateien, nach dem Schließen des Browsers und für Vorschau, PDF und Word.
 - Ohne Haken gilt wie bisher das heutige Datum. Haken entfernen = zurück zum heutigen Datum.

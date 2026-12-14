@@ -54,7 +54,7 @@ window.DEMO_6C_JSON = "${b64('DEMO/browser/Demo_Klasse_6c_Noten.json')}";
 let h = ui;
 h = must(h, '<!--__EXTRA_HTML__-->', appHtml);
 h = must(h, '<script>/*__EXTRA_JS__*/</script>', '<script>' + js(appJs) + '</script><script>' + js(demoJs) + '</script>');
-const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js' };
+const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js', '/*__XML__*/': 'src2/xmlexport.js' };
 for (const [k, f] of Object.entries(rep)) h = h.replace(k, () => js(R(f)));
 h = h.replace('/*__V6__*/', () => js(zeugnis));
 h = h.replace('__WAPPEN__', () => 'data:image/png;base64,' + b64('DEMO/assets/wappen_demo.png'));
