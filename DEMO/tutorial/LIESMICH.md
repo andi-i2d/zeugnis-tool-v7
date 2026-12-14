@@ -4,8 +4,8 @@ Zwei Schritt-für-Schritt-Anleitungen, je etwa 4–5 Minuten, offline nutzbar (e
 
 | Datei | Zeigt | Schritte | Dauer (Abspielen) |
 |---|---|---|---|
-| `Tutorial_Zeugnis-Generator_V7.html` | Excel-Weg: Kompetenz-Excel anlegen → Fachlehrkräfte tragen ein → Kontrolle/Bemerkungen → Generator prüfen → PDF/Word → Durchsicht | 18 | 4:30 |
-| `Tutorial_Zeugnis-Tool_V7_Browser.html` | Browser-Weg: einrichten (Admin) → Klasse anlegen → Datenbank-Datei teilen → Assistent/Tabelle/Notenbuch → Bemerkungen/Prüfliste → PDF → Sichern | 17 | 4:11 |
+| `Tutorial_Zeugnis-Generator_V7.html` | Excel-Weg: Kompetenz-Excel anlegen → Fachlehrkräfte tragen ein → Kontrolle/Bemerkungen → Generator prüfen (Prüfliste mit Sprung zur Zeile) → Zeugnis-Layout → PDF/Word → Durchsicht | 19 | 4:44 |
+| `Tutorial_Zeugnis-Tool_V7_Browser.html` | Browser-Weg: einrichten (Admin, Zeugnis-Layout) → Klasse anlegen → Datenbank-Datei teilen → Assistent/Tabelle/Notenbuch mit Notenprüfung → Bemerkungen/Prüfliste → PDF → Sichern | 19 | 4:38 |
 
 **Rollen** (farbig, oben filterbar, z. B. nur „Fachlehrkräfte“):
 - Generator: Klassenleitung, Fachlehrkräfte, Schulleitung / Admin

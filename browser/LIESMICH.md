@@ -79,7 +79,7 @@ Klassendaten (Namen, Bewertungen) stehen **nicht** in der JSON.
 Im Reiter **Einstellungen** unter **XML-Export** Formate anhaken: **XSchule 1.2** (offener Standard der Länder für digitale Zeugnisse, eine Datei je Schüler:in) und/oder **Zeugnis-Tool-XML** (alle Daten der Klasse in einer Datei). Dazu Schulnummer, Bundesland und Schulart. Erst dann erscheint im Reiter „5 Zeugnisse“ der Knopf **XML-Export** für die ausgewählten Schüler:innen. Mehr in [docs/xml](../docs/xml/LIESMICH.md).
 
 ## Zeugnis-Layout (Kopf, Schlussteil, Schriften)
-Unter **Einstellungen** (Generator: Seitenleiste „Einstellungen“ → „Kopf, Schlussteil und Schriften …“; Browser-Version: Reiter Einstellungen, Karte „Schule“) öffnet sich der Layout-Editor:
+Unter **Einstellungen** (Generator: Seitenleiste „Einstellungen“ → „Kopf, Schlussteil und Schriften …“; Browser-Version: Reiter Einstellungen, Admin-Bereich) öffnet sich der Layout-Editor:
 - **Wappen, Logo und Schul-Textfeld** anklicken und ziehen, mit dem orangen Quadrat die Größe ändern (Bilder behalten ihr Seitenverhältnis). Pfeiltasten verschieben um 0,5 mm, mit Umschalt um 5 mm. Genaue Werte (mm) rechts.
 - **Eigene Textfelder** im Kopf und im Schlussteil (z. B. Schulstempel, Konferenzbeschluss), mit Größe, fett/kursiv und Ausrichtung. Platzhalter: `{Vorname} {Name} {Klasse} {Schuljahr} {Datum} {Ort} {Zeugnisart} {Schule}`.
 - **Schriften:** Schriftart für das ganze Zeugnis sowie Größen für Schulname, Untertitel, Zeugnisart, Abschnitts- und Fachüberschrift, Bereichszeile, Kompetenztext und Schlussteil; Abstand über dem Schlussteil. Leer = wie in der Mustervorlage.
