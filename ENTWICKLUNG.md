@@ -27,7 +27,7 @@ Die DEMO-Fassungen nutzen die erfundene Schule aus `DEMO/assets/`. Die Fassungen
 | `src2/master.js` | Word-Export (baut die .docx aus der Mustervorlage) |
 | `src2/ui.html` | Oberfläche des Generators (Grundgerüst, auch für die Browser-Version) |
 | `src2/vorlagen.json` | Fächer, Bereiche und Kompetenztexte für Klasse 5 und 6 |
-| `src2/wappen.png`, `lina.jpg`, `muster.docx` | Wappen, Logo, Word-Mustervorlage (hier: Demo-Schule) |
+| `src2/wappen.png`, `logo.jpg`, `muster.docx` | Wappen, Logo, Word-Mustervorlage (hier: Demo-Schule) |
 | `browser/src/app.html`, `app.js` | Zusatz der Browser-Version: Eingabe, Assistent, Notenbuch, Admin-Bereich, Datenbank-Datei |
 | `eingabe/src/xlsxpatch.js` | Änderungen in eine vorhandene Excel schreiben, ohne Formate zu verlieren |
 | `build.js`, `browser/build_browser.js` | bauen die normalen Fassungen |
@@ -36,7 +36,7 @@ Die DEMO-Fassungen nutzen die erfundene Schule aus `DEMO/assets/`. Die Fassungen
 | `werkzeug/` | Beschreibung der Excel-Struktur, Hilfsskripte für nf-Begründungen |
 
 ## Eigene Schule einsetzen
-In einer **eigenen, lokalen** Kopie `src2/wappen.png`, `src2/lina.jpg` (Logo) und `src2/muster.docx` (Word-Vorlage mit Schulname) ersetzen, in `src2/zeugnis.js` Schulname und Ort bei den Standardeinstellungen anpassen und `npm run build` ausführen. Diese Änderungen **nicht** zurück ins öffentliche Repository hochladen.
+In einer **eigenen, lokalen** Kopie `src2/wappen.png`, `src2/logo.jpg` (Logo) und `src2/muster.docx` (Word-Vorlage mit Schulname) ersetzen, in `src2/zeugnis.js` Schulname und Ort bei den Standardeinstellungen anpassen und `npm run build` ausführen. Diese Änderungen **nicht** zurück ins öffentliche Repository hochladen.
 
 ## Wichtig: keine echten Daten
 - Ins Repository kommen nur erfundene Demo-Daten. Keine echten Klassenlisten, Bewertungen, Excel-Dateien von Klassen, Bildschirmfotos mit echten Namen oder Vorlagen einer echten Schule.

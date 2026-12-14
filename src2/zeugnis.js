@@ -295,7 +295,7 @@
     out.push({ kind: "kopf", html: `<div class="kopf">
       <img class="wap" src="${global.ZEUGNIS_ASSETS.wappen}" alt="">
       <div class="schule"><div class="sn">${esc(s.schule).replace(/\n/g, "<br>")}</div><div class="su">${esc(s.untertitel)}</div><div class="za">${esc(s.zeugnisart)}</div></div>
-      <img class="lina" src="${global.ZEUGNIS_ASSETS.lina}" alt="">
+      <img class="logo" src="${global.ZEUGNIS_ASSETS.logo}" alt="">
       <div class="t l1">Vor- und Familienname:</div><div class="t v1">${esc(m.vorname)} ${esc(m.nachname)}</div>
       <div class="t l2">Klasse:</div><div class="t v2">${esc(m.klasse)}</div>
       <div class="t l3">Schuljahr:</div><div class="t v3">${esc(sjLang)}</div></div>` });
@@ -553,7 +553,7 @@
     z.file("word/header1.xml", headerXml(m));
     z.file("word/footer1.xml", footerXml());
     z.file("word/media/wappen.png", b64ToBytes(global.ZEUGNIS_ASSETS.wappen));
-    z.file("word/media/logo.jpg", b64ToBytes(global.ZEUGNIS_ASSETS.lina));
+    z.file("word/media/logo.jpg", b64ToBytes(global.ZEUGNIS_ASSETS.logo));
     return z.generateAsync({ type: "uint8array", compression: "DEFLATE" });
   }
 

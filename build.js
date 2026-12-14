@@ -4,7 +4,7 @@ const js = (f) => fs.readFileSync(f, 'utf8').replace(/<\/script/gi, '<\\/script'
 const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__V6__*/': 'src2/zeugnis.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js' };
 for (const [k, f] of Object.entries(rep)) h = h.replace(k, () => js(f));
 h = h.replace('__WAPPEN__', () => 'data:image/png;base64,' + fs.readFileSync('src2/wappen.png').toString('base64'));
-h = h.replace('__LINA__', () => 'data:image/jpeg;base64,' + fs.readFileSync('src2/lina.jpg').toString('base64'));
+h = h.replace('__LOGO__', () => 'data:image/jpeg;base64,' + fs.readFileSync('src2/logo.jpg').toString('base64'));
 h = h.replace('__MUSTER__', () => 'data:application/octet-stream;base64,' + fs.readFileSync('src2/muster.docx').toString('base64'));
 h = h.replace('/*__VORLAGEN__*/[]', () => fs.readFileSync('src2/vorlagen.json', 'utf8').replace(/<\//g, '<\\/'));
 const I2DLOGO = 'data:image/png;base64,' + fs.readFileSync('src2/i2d_logo.png').toString('base64');

@@ -12,7 +12,7 @@ must('<script>/*__EXTRA_JS__*/</script>', '<script>' + js(R('browser/src/app.js'
 const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__V6__*/': 'src2/zeugnis.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js' };
 for (const [k, f] of Object.entries(rep)) h = h.replace(k, () => js(R(f)));
 h = h.replace('__WAPPEN__', () => 'data:image/png;base64,' + b64('src2/wappen.png'));
-h = h.replace('__LINA__', () => 'data:image/jpeg;base64,' + b64('src2/lina.jpg'));
+h = h.replace('__LOGO__', () => 'data:image/jpeg;base64,' + b64('src2/logo.jpg'));
 h = h.replace('__MUSTER__', () => 'data:application/octet-stream;base64,' + b64('src2/muster.docx'));
 h = h.replace('/*__VORLAGEN__*/[]', () => R('src2/vorlagen.json').replace(/<\//g, '<\\/'));
 h = h.split('__I2DLOGO__').join('data:image/png;base64,' + b64('src2/i2d_logo.png'));

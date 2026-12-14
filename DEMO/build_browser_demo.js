@@ -52,7 +52,7 @@ const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JS
 for (const [k, f] of Object.entries(rep)) h = h.replace(k, () => js(R(f)));
 h = h.replace('/*__V6__*/', () => js(zeugnis));
 h = h.replace('__WAPPEN__', () => 'data:image/png;base64,' + b64('DEMO/assets/wappen_demo.png'));
-h = h.replace('__LINA__', () => 'data:image/jpeg;base64,' + b64('DEMO/assets/logo_demo.jpg'));
+h = h.replace('__LOGO__', () => 'data:image/jpeg;base64,' + b64('DEMO/assets/logo_demo.jpg'));
 h = h.replace('__MUSTER__', () => 'data:application/octet-stream;base64,' + b64('DEMO/assets/muster_demo.docx'));
 h = h.replace('/*__VORLAGEN__*/[]', () => R('src2/vorlagen.json').replace(/<\//g, '<\\/'));
 h = h.split('__I2DLOGO__').join('data:image/png;base64,' + b64('src2/i2d_logo.png'));

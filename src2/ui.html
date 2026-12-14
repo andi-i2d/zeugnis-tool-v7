@@ -72,7 +72,7 @@
   .kopf { position:relative; height:142.3pt; font-size:10.5pt; line-height:1.15; }
   .kopf > * { position:absolute; }
   .kopf .wap { left:16.05pt; top:-17.6pt; width:68pt; height:82.2pt; }
-  .kopf .lina { left:378.5pt; top:-21.25pt; width:102pt; height:102pt; }
+  .kopf .logo { left:378.5pt; top:-21.25pt; width:102pt; height:102pt; }
   .kopf .schule { left:91.15pt; top:-20.2pt; width:285.6pt; text-align:center; }
   .kopf .sn { font:700 16pt/18.4pt "Times New Roman", Times, serif; }
   .kopf .su { font-size:12pt; line-height:13.8pt; letter-spacing:.4pt; margin-bottom:9.2pt; }
@@ -230,7 +230,7 @@
         <p class="muted" style="margin:6px 0">Bild hierher ziehen (oder anklicken), auch direkt auf das Bild in der Vorschau. Gilt für Vorschau, PDF und Word.</p>
         <div class="imgs">
           <div class="imgdrop" data-img="wappen"><img alt=""><div>Wappen (links)</div><span class="rst" hidden>Standard</span><input type="file" accept="image/*" hidden></div>
-          <div class="imgdrop" data-img="lina"><img alt=""><div>Logo (rechts)</div><span class="rst" hidden>Standard</span><input type="file" accept="image/*" hidden></div>
+          <div class="imgdrop" data-img="logo"><img alt=""><div>Logo (rechts)</div><span class="rst" hidden>Standard</span><input type="file" accept="image/*" hidden></div>
         </div>
       </details>
     </div>
@@ -257,8 +257,8 @@
 <div id="measure"></div>
 <div id="printArea"></div>
 
-<script>window.ZEUGNIS_ASSETS = { wappen: "__WAPPEN__", lina: "__LINA__", muster: "__MUSTER__" };
-window.ZEUGNIS_ASSETS.std = { wappen: window.ZEUGNIS_ASSETS.wappen, lina: window.ZEUGNIS_ASSETS.lina };
+<script>window.ZEUGNIS_ASSETS = { wappen: "__WAPPEN__", logo: "__LOGO__", muster: "__MUSTER__" };
+window.ZEUGNIS_ASSETS.std = { wappen: window.ZEUGNIS_ASSETS.wappen, logo: window.ZEUGNIS_ASSETS.logo };
 window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
 <script>/*__XLSX__*/</script>
 <script>/*__JSZIP__*/</script>
@@ -297,9 +297,11 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
   // ------------------------------------------------ Logo & Wappen (Drag & Drop)
   // Bild wird auf das Seitenverhältnis des Platzes im Zeugnis gebracht (zentriert, transparenter Rand),
   // damit Vorschau, PDF und Word exakt gleich aussehen.
-  const IMG_BOX = { wappen: [425, 514], lina: [640, 640] };
+  const IMG_BOX = { wappen: [425, 514], logo: [640, 640] };
   const IMG_LS = (k) => "zv7:img:" + k;
   const A = window.ZEUGNIS_ASSETS;
+  // früherer Name des Logos: "lina" (bis 12/2026) – gespeichertes Bild übernehmen
+  try { const alt = localStorage.getItem(IMG_LS("lina")); if (alt && !localStorage.getItem(IMG_LS("logo"))) localStorage.setItem(IMG_LS("logo"), alt); localStorage.removeItem(IMG_LS("lina")); } catch (e) {}
   for (const k of Object.keys(IMG_BOX)) { try { const v = localStorage.getItem(IMG_LS(k)); if (v) A[k] = v; } catch (e) {} }
   function normImage(file, k) {
     return new Promise((res, rej) => {
@@ -341,7 +343,7 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
   });
   showImages();
   const kopfImg = (t) => t && t.closest && t.closest(".preview .kopf img");
-  const imgKey = (el) => (el.classList.contains("wap") ? "wappen" : "lina");
+  const imgKey = (el) => (el.classList.contains("wap") ? "wappen" : "logo");
   $("preview").addEventListener("dragover", (e) => { const im = kopfImg(e.target); if (!im) return; e.preventDefault(); e.stopPropagation(); im.classList.add("dropok"); });
   $("preview").addEventListener("dragleave", (e) => { const im = kopfImg(e.target); if (im) im.classList.remove("dropok"); });
   $("preview").addEventListener("drop", (e) => { const im = kopfImg(e.target); if (!im) return; e.preventDefault(); e.stopPropagation(); setImage(imgKey(im), e.dataTransfer.files[0]); });
@@ -550,7 +552,7 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
     m.vtBreak = new Set(pg.slice(1).filter((p) => p[0] && p[0].kind === "vortitel").map((p) => (p.find((b) => b.kind === "fachkopf") || {}).fach).filter(Boolean).map((f) => f.id));
     $("measure").innerHTML = "";
     const name = `${st.klasse ? st.klasse + "_" : ""}${st.nachname}_${st.vorname}`.replace(/[\\/:*?"<>|]+/g, "").replace(/\s+/g, "_") + ".docx";
-    const bytes = await window.ZeugnisMaster.docx(JSZip, state.master.zip, state.master.A, m, DOMParser, XMLSerializer, n, { wappen: isCustom("wappen") ? dataBytes(A.wappen) : null, logo: isCustom("lina") ? dataBytes(A.lina) : null });
+    const bytes = await window.ZeugnisMaster.docx(JSZip, state.master.zip, state.master.A, m, DOMParser, XMLSerializer, n, { wappen: isCustom("wappen") ? dataBytes(A.wappen) : null, logo: isCustom("logo") ? dataBytes(A.logo) : null });
     return { name, bytes };
   }
   function download(blob, name) {
@@ -580,7 +582,7 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
       const pg = V.paginate(m, $("measure"), heights()), n = pg.length;
       m.vtBreak = new Set(pg.slice(1).filter((p) => p[0] && p[0].kind === "vortitel").map((p) => (p.find((b) => b.kind === "fachkopf") || {}).fach).filter(Boolean).map((f) => f.id));
       $("measure").innerHTML = "";
-      z.file(name, await window.ZeugnisMaster.docx(JSZip, state.master.zip, state.master.A, m, DOMParser, XMLSerializer, n, { wappen: isCustom("wappen") ? dataBytes(A.wappen) : null, logo: isCustom("lina") ? dataBytes(A.lina) : null }));
+      z.file(name, await window.ZeugnisMaster.docx(JSZip, state.master.zip, state.master.A, m, DOMParser, XMLSerializer, n, { wappen: isCustom("wappen") ? dataBytes(A.wappen) : null, logo: isCustom("logo") ? dataBytes(A.logo) : null }));
     }
     const blob = await z.generateAsync({ type: "blob" });
     const a = document.createElement("a");
@@ -635,7 +637,7 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
     // Einstellungen (Browser-Version: JSON-Export/-Import)
     getSettings: () => LS.get("zv6:settings", {}),
     setSettings: (o) => { LS.set("zv6:settings", o); if (state.settings) { Object.assign(state.settings, o); fillSettings(); renderBereiche(); render(); } },
-    getImages: () => ({ wappen: isCustom("wappen") ? A.wappen : null, lina: isCustom("lina") ? A.lina : null }),
+    getImages: () => ({ wappen: isCustom("wappen") ? A.wappen : null, logo: isCustom("logo") ? A.logo : null }),
     setImage: async (k, dataUrl) => { if (!dataUrl) { resetImage(k); return; } const blob = await (await fetch(dataUrl)).blob(); await setImage(k, blob); } };
 })();
 </script>
