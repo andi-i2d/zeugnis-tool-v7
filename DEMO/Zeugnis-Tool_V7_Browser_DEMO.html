@@ -80,12 +80,12 @@ if (!ZV.demo) document.addEventListener("DOMContentLoaded", function () { docume
   .drop.over { border-color:var(--i2d); background:#fff3ee; }
 
   /* ---------------- Zeugnisseiten (Vorschau + Druck), Maße aus der Word-Vorlage ---------------- */
-  .page { width:210mm; height:297mm; padding:16.8mm 15mm 12.5mm 20mm; background:#fff; color:#000; display:flex; flex-direction:column; font:10pt/1.15 "Times New Roman", Times, serif; overflow:hidden; position:relative; }
+  .page { width:210mm; height:297mm; padding:16.8mm 15mm 12.5mm 20mm; background:#fff; color:#000; display:flex; flex-direction:column; font:10pt/1.15 var(--ff, "Times New Roman"), Times, serif; overflow:hidden; position:relative; }
   .page .ph { position:absolute; top:8.9mm; left:20mm; right:10mm; display:flex; justify-content:space-between; font-size:10pt; padding:0 1.9mm .95mm; border-bottom:.5pt solid #000; }
   .page .ph + .pc { margin-top:calc(-1.9mm + .7pt); }
   .page .pc { flex:1; overflow:visible; }
   .page .pf { position:absolute; bottom:6.5mm; left:0; right:0; text-align:center; font-size:10pt; }
-  .zw, .mb { width:180.4mm; font:10pt/1.15 "Times New Roman", Times, serif; }
+  .zw, .mb { width:180.4mm; font:10pt/1.15 var(--ff, "Times New Roman"), Times, serif; }
   .mb { display:flow-root; }
   .sent { height:1px; }
   /* Kopf: absolut nach Koordinaten der Vorlage (pt relativ zum Satzspiegel) */
@@ -94,9 +94,9 @@ if (!ZV.demo) document.addEventListener("DOMContentLoaded", function () { docume
   .kopf .wap { left:16.05pt; top:-17.6pt; width:68pt; height:82.2pt; }
   .kopf .logo { left:378.5pt; top:-21.25pt; width:102pt; height:102pt; }
   .kopf .schule { left:91.15pt; top:-20.2pt; width:285.6pt; text-align:center; }
-  .kopf .sn { font:700 16pt/18.4pt "Times New Roman", Times, serif; }
+  .kopf .sn { font:700 16pt/18.4pt var(--ff, "Times New Roman"), Times, serif; }
   .kopf .su { font-size:12pt; line-height:13.8pt; letter-spacing:.4pt; margin-bottom:9.2pt; }
-  .kopf .za { font:700 18pt/20.7pt "Times New Roman", Times, serif; letter-spacing:.4pt; }
+  .kopf .za { font:700 18pt/20.7pt var(--ff, "Times New Roman"), Times, serif; letter-spacing:.4pt; }
   .kopf .t { white-space:nowrap; transform:translateY(var(--dy, 0pt)); }
   .kopf .l1 { left:5.5pt; top:97.2pt; }
   .kopf .v1 { left:128.3pt; width:365pt; top:97.2pt; padding-left:5.6pt; box-sizing:border-box; border-bottom:.5pt solid #000; padding-bottom:var(--ulpad, 2pt); }
@@ -104,21 +104,21 @@ if (!ZV.demo) document.addEventListener("DOMContentLoaded", function () { docume
   .kopf .v2 { left:128.3pt; width:141pt; top:131pt; padding-left:5.6pt; box-sizing:border-box; border-bottom:.5pt solid #000; padding-bottom:var(--ulpad, 2pt); }
   .kopf .l3 { right:calc(100% - 366.6pt); top:131pt; }
   .kopf .v3 { left:383.9pt; width:109.4pt; top:131pt; padding-left:5.3pt; box-sizing:border-box; border-bottom:.5pt solid #000; padding-bottom:var(--ulpad, 2pt); }
-  .abs { font-weight:700; font-size:11pt; margin:7mm 0 1.6mm; }
-  .vt { font-weight:700; font-size:11pt; margin:4mm 0 2mm; }
+  .abs { font-weight:700; font-size:var(--abs, 11pt); margin:7mm 0 1.6mm; }
+  .vt { font-weight:700; font-size:var(--abs, 11pt); margin:4mm 0 2mm; }
   .gap + .vt { margin-top:calc(4mm - 6.5pt); }
   .abs + .fk-medien { margin-top:calc(1mm - 7.7pt); }
   .gap.gap-medien { height:calc(4.7mm - 3.1pt); }
   .g { display:grid; grid-template-columns: 101.6mm 11mm 2.3mm 3.23mm 3.22mm 6.46mm 6.46mm 6.47mm 6.46mm 6.46mm 6.46mm 6.47mm 3.16mm 10.58mm; align-items:center; }
   .fk { margin-top:1mm; align-items:end; padding-bottom:1.2mm; grid-template-columns: 101.6mm 11mm 2.3mm 8.27mm 14.46mm 14.46mm 14.48mm 3.16mm 10.58mm; }
   .fk .c13 { grid-column:9; } .fk .s1 { grid-column:4; } .fk .s2 { grid-column:5; } .fk .s3 { grid-column:6; } .fk .s4 { grid-column:7; text-align:right; }
-  .fkt { font-size:10.5pt; grid-column:1; } .fkt b { font-size:11pt; } .fkt .fs { font-size:8pt; color:#555; }
+  .fkt { font-size:10.5pt; grid-column:1; } .fkt b { font-size:var(--fkt, 11pt); } .fkt .fs { font-size:8pt; color:#555; }
   .lab { font-size:7pt; text-align:center; line-height:1.1; hyphens:manual; overflow-wrap:break-word; }
   .c2 { grid-column:2; } .c13 { grid-column:14; }
   .s1 { grid-column:4 / span 2; } .s2 { grid-column:6 / span 2; } .s3 { grid-column:8 / span 2; } .s4 { grid-column:10 / span 3; }
-  .ber { font-weight:700; font-size:10pt; margin:1.2mm 0 .4mm; }
+  .ber { font-weight:700; font-size:var(--ber, 10pt); margin:1.2mm 0 .4mm; }
   .kr { margin:.85mm 0; align-items:stretch; min-height:12.92pt; }
-  .kt { font-size:10pt; line-height:11.55pt; padding-top:0; padding-bottom:0; padding-left:4mm; text-indent:-4mm; padding-right:0; align-self:start; }
+  .kt { font-size:var(--kt, 10pt); line-height:calc(var(--kt, 10pt) * 1.155); padding-top:0; padding-bottom:0; padding-left:4mm; text-indent:-4mm; padding-right:0; align-self:start; }
   .sc { align-self:center; height:11pt; box-sizing:border-box; border-top:.75pt solid #595959; border-bottom:.75pt solid #595959; background:#fff; }
   .sc.first { grid-column:4; border-left:.75pt solid #595959; }
   .sc.last { border-right:.75pt solid #595959; }
@@ -131,15 +131,35 @@ if (!ZV.demo) document.addEventListener("DOMContentLoaded", function () { docume
   .cbw .nfn { position:absolute; left:calc(50% + 2.6mm); top:-1.5pt; font:7pt/1 "Times New Roman", Times, serif; }
   .gap { height:4.7mm; }
   .gap + .abs { margin-top:2mm; }
-  .schluss { padding-top:7.1mm; font-size:10.5pt; line-height:1.15; }
+  .schluss { position:relative; padding-top:calc(7.1mm + var(--sgap, 0mm)); font-size:var(--sfs, 10.5pt); line-height:1.15; }
   .schluss > div { margin-left:39.1mm; }
   .schluss .ul { display:inline-block; border-bottom:.5pt solid #595959; text-align:center; }
   .schluss .s1 { height:12.24mm; } .s1 .n { width:8.47mm; margin:0 .95mm 0 2.3mm; }
   .schluss .s2 { position:relative; min-height:27.94mm; } .s2 .bl { position:absolute; left:-3.1mm; top:0; transform:translateX(-100%); white-space:nowrap; }
-  .gap + .schluss, .schluss.nogap { padding-top:2.9mm; }
+  .gap + .schluss, .schluss.nogap { padding-top:calc(2.9mm + var(--sgap, 0mm)); }
+  .kfeld, .sfeld { position:absolute; white-space:normal; margin:0 !important; }
+  /* Layout-Editor */
+  dialog.laydlg { width:min(1380px, calc(100% - 24px)); height:calc(100% - 24px); max-height:none; padding:0; border:0; border-radius:12px; box-shadow:0 10px 40px rgba(0,0,0,.3); }
+  dialog.laydlg::backdrop { background:rgba(20,30,45,.45); }
+  .layhead { display:flex; align-items:center; gap:12px; padding:10px 16px; border-bottom:1px solid var(--line); }
+  .layhead b { font-size:16px; } .layhead .muted { flex:1; font-size:12.5px; }
+  .laybody { display:flex; height:calc(100% - 58px); }
+  .laycanvas { flex:1; overflow:auto; background:#e9edf2; padding:18px; position:relative; }
+  .laycanvas .page { margin:0 auto; box-shadow:0 2px 10px rgba(0,0,0,.15); height:auto; min-height:0; overflow:visible; }
+  .laycanvas .laymid { margin:6mm 0; padding:10mm 0; border:1.5px dashed #b8c2cc; color:#8a96a3; text-align:center; font:13px system-ui, sans-serif; }
+  .laycanvas [data-lk] { cursor:move; }
+  .laycanvas [data-lk]:hover { outline:1px dashed #4D888E; }
+  .laycanvas .lsel { outline:2px solid #E85A24 !important; }
+  .layhdl { position:absolute; width:12px; height:12px; background:#E85A24; border:2px solid #fff; border-radius:3px; cursor:nwse-resize; z-index:5; box-shadow:0 0 0 1px #E85A24; }
+  .layside { width:330px; overflow:auto; border-left:1px solid var(--line); padding:12px 14px; font-size:13px; }
+  .layside h3 { font-size:13.5px; margin:14px 0 6px; } .layside h3:first-child { margin-top:0; }
+  .layside label { display:block; margin:4px 0; } .layside .lrow { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  .layside .lrow label { flex:1 1 70px; margin:2px 0; font-size:12px; } .layside input[type=number] { width:100%; box-sizing:border-box; }
+  .layside textarea { width:100%; box-sizing:border-box; min-height:54px; } .layside select { width:100%; }
+  .layside .btn { margin:3px 4px 3px 0; } .layside .hint { color:#667; font-size:12px; margin:4px 0; }
   .schluss .s3 { height:8.75mm; }
   .schluss .s4 { height:19.26mm; } .s4 .d { width:29.45mm; margin-left:2.2mm; text-align:left; padding-left:1mm; box-sizing:border-box; }
-  .schluss .sig { display:flex; height:16.05mm; } .sig div { border-top:.5pt solid #595959; font:italic 7.5pt/1.15 "Times New Roman", Times, serif; padding-top:.6mm; box-sizing:border-box; }
+  .schluss .sig { display:flex; height:16.05mm; } .sig div { border-top:.5pt solid #595959; font:italic 7.5pt/1.15 var(--ff, "Times New Roman"), Times, serif; padding-top:.6mm; box-sizing:border-box; }
   .sig .a { width:60.3mm; flex-shrink:0; } .sig .b { width:70.6mm; flex-shrink:0; margin-left:11mm; padding-left:1mm; }
   .schluss .sig + .sig { height:10.3mm; }
   .leg { font-size:8pt; line-height:1.15; padding-left:1.9mm; }
@@ -546,6 +566,9 @@ if (!ZV.demo) document.addEventListener("DOMContentLoaded", function () { docume
       <h3>Word-Mustervorlage</h3>
       <div class="brow" id="eMusterMount"></div>
       <div class="bnote">Formatierung für den Word-Export (.docx). Ohne eigene Datei gilt die eingebaute Vorlage. Eine gewählte Datei gilt, bis die Seite geschlossen wird.</div>
+      <h3>Zeugnis-Layout</h3>
+      <div class="brow"><button class="btn" id="eLayout">Kopf, Schlussteil und Schriften bearbeiten …</button></div>
+      <div class="bnote">Wappen, Logo und Schul-Textfeld verschieben und skalieren, eigene Textfelder im Kopf und im Schlussteil, Schriftart und Schriftgrößen. Gilt für Vorschau, PDF und Word.</div>
     </div>
     <div class="bcard">
       <h2>Textbausteine für nf-Begründungen</h2>
@@ -673,6 +696,7 @@ if (!ZV.demo) document.addEventListener("DOMContentLoaded", function () { docume
         <label>Fehlzeiten aus <select id="sFehl"><option value="hj1">1. Block (Halbjahr)</option><option value="hj2">2. Block (Jahr / JZ)</option><option value="sum">Summe beider Blöcke</option></select></label>
         <label>Schulname <textarea id="sSchule" style="min-height:44px"></textarea></label>
         <label>Untertitel <input type="text" id="sUnter"></label>
+        <button class="btn" id="btnLayout" style="margin-top:8px">Kopf, Schlussteil und Schriften …</button>
       </details>
     </div>
     <div class="panel">
@@ -695,6 +719,10 @@ if (!ZV.demo) document.addEventListener("DOMContentLoaded", function () { docume
     </div>
   </aside>
 </div>
+<dialog class="laydlg" id="layDlg">
+  <div class="layhead"><b>Zeugnis-Layout</b><span class="muted">Objekte anklicken und ziehen, das orange Quadrat ändert die Größe. Gilt für Vorschau, PDF und Word.</span><button class="btn primary" id="layZu">Fertig</button></div>
+  <div class="laybody"><div class="laycanvas" id="layCanvas"></div><div class="layside" id="laySide"></div></div>
+</dialog>
 <div id="measure"></div>
 <div id="printArea"></div>
 
@@ -1722,6 +1750,11 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   }
 
   /** Lage im Kopf aus der geladenen Mustervorlage (ui.html setzt ZEUGNIS_KOPF), sonst CSS-Standard */
+  /** Eigene Textfelder aus dem Layout-Editor (Kopf bzw. Schlussteil); dx/dy = Ausgleich zur Vorschau */
+  function felderHtml(liste, m, dx, dy, cls) {
+    const ft = global.ZeugnisMaster && global.ZeugnisMaster.feldText ? global.ZeugnisMaster.feldText : (t) => t;
+    return (liste || []).map((f, i) => `<div class="${cls}" data-i="${i}" style="left:${f.x + dx}pt;top:${f.y + dy}pt;width:${f.w}pt;font-size:${+f.size || 11}pt;line-height:${(+f.size || 11) * 1.15}pt;text-align:${f.align || "left"};${f.bold ? "font-weight:700;" : ""}${f.italic ? "font-style:italic;" : ""}">${esc(ft(f.text, m)).replace(/\n/g, "<br>") || "&nbsp;"}</div>`).join("");
+  }
   const kopfStil = (n) => (global.ZEUGNIS_KOPF && global.ZEUGNIS_KOPF[n] ? ` style="${global.ZEUGNIS_KOPF[n]}"` : "");
 
   /** Erzeugt die Blockliste (Bausteine für den Seitenumbruch). */
@@ -1730,11 +1763,11 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     const sjLang = String(s.schuljahr || "").replace(/^(\d{2})(\d{2})\/(\d{2})$/, "$1$2/$1$3");
     out.push({ kind: "kopf", html: `<div class="kopf"${global.ZEUGNIS_KOPF && global.ZEUGNIS_KOPF.dy ? ` style="--dy:${global.ZEUGNIS_KOPF.dy}"` : ""}>
       <img class="wap"${kopfStil("wap")} src="${global.ZEUGNIS_ASSETS.wappen}" alt="">
-      <div class="schule"${kopfStil("schule")}><div class="sn">${esc(s.schule).replace(/\n/g, "<br>")}</div><div class="su">${esc(s.untertitel)}</div><div class="za">${esc(s.zeugnisart)}</div></div>
+      <div class="schule"${kopfStil("schule")}><div class="sn"${kopfStil("sn")}>${esc(s.schule).replace(/\n/g, "<br>")}</div><div class="su"${kopfStil("su")}>${esc(s.untertitel)}</div><div class="za"${kopfStil("za")}>${esc(s.zeugnisart)}</div></div>
       <img class="logo"${kopfStil("logo")} src="${global.ZEUGNIS_ASSETS.logo}" alt="">
       <div class="t l1">Vor- und Familienname:</div><div class="t v1">${esc(m.vorname)} ${esc(m.nachname)}</div>
       <div class="t l2">Klasse:</div><div class="t v2">${esc(m.klasse)}</div>
-      <div class="t l3">Schuljahr:</div><div class="t v3">${esc(sjLang)}</div></div>` });
+      <div class="t l3">Schuljahr:</div><div class="t v3">${esc(sjLang)}</div>${global.ZEUGNIS_KOPF ? felderHtml(global.ZEUGNIS_KOPF.felder, m, global.ZEUGNIS_KOPF.fdx || 0, global.ZEUGNIS_KOPF.fdy || 0, "kfeld") : ""}</div>` });
     let abschnitt = null, notenDa = !(m.noten && m.noten.length);
     // Kopfnoten (Notenzeugnis): statt der Tabelle zum Sozial- und Arbeitsverhalten
     if (m.kopfnoten && m.kopfnoten.length) {
@@ -1785,7 +1818,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       <div class="s3">Das Zeugnis besteht aus <span class="npages">?</span> Seiten.</div>
       <div class="s4"><span>${esc(s.ort)}, den</span><span class="ul d">${esc(s.datum)}</span></div>
       <div class="sig"><div class="a">Schulleiter(in)</div><div class="b">Klassenleiter(in)</div></div>
-      <div class="sig"><div class="a">Ein(e) Erziehungsberechtigte(r)</div></div></div>` });
+      <div class="sig"><div class="a">Ein(e) Erziehungsberechtigte(r)</div></div>${global.ZEUGNIS_FUSS ? felderHtml(global.ZEUGNIS_FUSS.felder, m, 0, 0, "sfeld") : ""}</div>` });
     if (m.faecher.some((f) => f.on && f.layout !== "text")) out.push({ kind: "legende", html: `<div class="leg"><b class="lt">Erläuterung der Kompetenzeinschätzung:</b>${LEGENDE.map(([a, b]) => `<div class="lr"><span>${esc(a)}:</span><span>${esc(b)}</span></div>`).join("")}</div>` });
     return out;
   }
@@ -2472,7 +2505,58 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     // fehlende Bereichszeilen aus der Standardtabelle leihen
     for (const k of ["soz", "medien"]) if (P[k] && !P[k].ber) { P[k].ber = P.std.ber; P[k].berSpacer = P.std.berSpacer; }
 
-    return { doc, body, items, kopf, schluss, legende, absP, vtP, emptyP, sectPr, P, absNext, kopfPos: kopfLage(items.slice(0, items.indexOf(kopf)), stylesXml && new Parser().parseFromString(stylesXml, "application/xml")) };
+    return { doc, body, items, kopf, schluss, legende, absP, vtP, emptyP, sectPr, P, absNext, kopfPos: (ungroupKopf(items.slice(0, items.indexOf(kopf))), kopfLage(items.slice(0, items.indexOf(kopf)), stylesXml && new Parser().parseFromString(stylesXml, "application/xml"))) };
+  }
+
+  const DSC = (el, n) => Array.from(el.getElementsByTagNameNS("*", n));
+  /** Alle Zeichnungsobjekte im Kopf (ohne die VML-Ersatzdarstellung), in Dokumentreihenfolge */
+  const kopfAnker = (vorKopf) => vorKopf.flatMap((it) => DSC(it, "anchor").filter((an) => !(an.parentNode && an.parentNode.parentNode && an.parentNode.parentNode.localName === "Fallback")));
+  const MC = "http://schemas.openxmlformats.org/markup-compatibility/2006";
+  const URI = { pic: "http://schemas.openxmlformats.org/drawingml/2006/picture", wsp: "http://schemas.microsoft.com/office/word/2010/wordprocessingShape" };
+
+  /** Gruppen im Kopf (z. B. Logo + Textfeld) in Einzelobjekte an derselben Stelle zerlegen, damit sie sich getrennt verschieben lassen. */
+  function ungroupKopf(vorKopf) {
+    for (const an of kopfAnker(vorKopf)) {
+      const grp = DSC(an, "wgp")[0]; if (!grp) continue;
+      const teile = Array.from(grp.children).filter((c) => !/^(cNvGrpSpPr|grpSpPr|cNvPr)$/.test(c.localName));
+      if (!teile.length || teile.some((c) => c.localName !== "pic" && c.localName !== "wsp")) continue;
+      let run = an; while (run && !(run.localName === "r" && run.namespaceURI === W)) run = run.parentNode;
+      if (!run) continue;
+      const doc = an.ownerDocument, num = (el, n) => +(el && el.getAttribute(n)) || 0;
+      const gx = DSC(Array.from(grp.children).find((c) => c.localName === "grpSpPr") || grp, "xfrm")[0];
+      const ge = gx && Array.from(gx.children).find((c) => c.localName === "ext"), co = gx && Array.from(gx.children).find((c) => c.localName === "chOff"), ce = gx && Array.from(gx.children).find((c) => c.localName === "chExt");
+      if (!ge || !co || !ce) continue;
+      const sx = num(ge, "cx") / (num(ce, "cx") || 1), sy = num(ge, "cy") / (num(ce, "cy") || 1);
+      const pos = (d) => { const p = DSC(an, "position" + d)[0], o = p && DSC(p, "posOffset")[0]; return o ? +o.textContent : 0; };
+      const x0 = pos("H"), y0 = pos("V");
+      const rPr = Array.from(run.children).find((c) => c.localName === "rPr");
+      let n = 0;
+      for (const teil of teile) {
+        const xf = DSC(teil, "xfrm")[0], o = xf && Array.from(xf.children).find((c) => c.localName === "off"), e = xf && Array.from(xf.children).find((c) => c.localName === "ext");
+        if (!o || !e) continue;
+        const X = Math.round(x0 + (num(o, "x") - num(co, "x")) * sx), Y = Math.round(y0 + (num(o, "y") - num(co, "y")) * sy), cx = Math.round(num(e, "cx") * sx), cy = Math.round(num(e, "cy") * sy);
+        const na = an.cloneNode(true);
+        for (const a of ["anchorId", "editId"]) for (const at of Array.from(na.attributes)) if (at.localName === a) na.removeAttributeNode(at);
+        DSC(DSC(na, "positionH")[0], "posOffset")[0].textContent = String(X);
+        DSC(DSC(na, "positionV")[0], "posOffset")[0].textContent = String(Y);
+        const ext = DSC(na, "extent")[0]; ext.setAttribute("cx", cx); ext.setAttribute("cy", cy);
+        const ef = DSC(na, "effectExtent")[0]; if (ef) for (const k of ["l", "t", "r", "b"]) ef.setAttribute(k, "0");
+        const dp = DSC(na, "docPr")[0]; if (dp) { dp.setAttribute("id", String(9100 + n)); dp.setAttribute("name", teil.localName === "pic" ? "Logo" : "Textfeld Schule"); }
+        const gd = DSC(na, "graphicData")[0]; while (gd.firstChild) gd.removeChild(gd.firstChild);
+        gd.setAttribute("uri", URI[teil.localName]);
+        const t2 = teil.cloneNode(true), xf2 = DSC(t2, "xfrm")[0];
+        for (const c of Array.from(xf2.children)) { if (c.localName === "off") { c.setAttribute("x", "0"); c.setAttribute("y", "0"); } if (c.localName === "ext") { c.setAttribute("cx", cx); c.setAttribute("cy", cy); } }
+        gd.appendChild(t2);
+        const nr = doc.createElementNS(W, "w:r"); if (rPr) nr.appendChild(rPr.cloneNode(true));
+        const dr = doc.createElementNS(W, "w:drawing"); dr.appendChild(na);
+        if (teil.localName === "wsp") {
+          const ac = doc.createElementNS(MC, "mc:AlternateContent"), chc = doc.createElementNS(MC, "mc:Choice");
+          chc.setAttribute("Requires", "wps"); chc.appendChild(dr); ac.appendChild(chc); nr.appendChild(ac);
+        } else nr.appendChild(dr);
+        run.parentNode.insertBefore(nr, run); n++;
+      }
+      if (n) run.parentNode.removeChild(run);
+    }
   }
 
   /** Lage von Wappen, Logo und Schul-Textfeld im Kopf (pt, relativ zu Spalte/Absatz wie in der Vorlage).
@@ -2500,8 +2584,9 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     };
     let yAbs = 0;
     for (const it of vorKopf) { it.__y = yAbs; yAbs += it.localName === "p" ? hoehe(it) : 0; }
+    const alle = kopfAnker(vorKopf);
     for (const it of vorKopf) for (const an of dsc(it, "anchor")) {
-      if (an.parentNode && an.parentNode.parentNode && an.parentNode.parentNode.localName === "Fallback") continue;
+      if (alle.indexOf(an) < 0) continue;
       const off = (dir) => { const p = dsc(an, "position" + dir)[0]; const o = p && dsc(p, "posOffset")[0]; return o ? +o.textContent : null; };
       const x0 = off("H"), yRel = off("V"), ext = dsc(an, "extent")[0];
       const y0 = yRel == null ? null : yRel + it.__y * 12700;
@@ -2515,7 +2600,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         if (e && co && ce) { sx = num(e, "cx") / (num(ce, "cx") || 1); sy = num(e, "cy") / (num(ce, "cy") || 1); cox = num(co, "x"); coy = num(co, "y"); }
       }
       const teil = (el) => {
-        if (!grp) return { x: pt(x0), y: pt(y0), w: pt(W0), h: pt(H0) };
+        if (!grp) return { x: pt(x0), y: pt(y0), w: pt(W0), h: pt(H0), ai: alle.indexOf(an), py: it.__y };
         const xf = dsc(el, "xfrm")[0], o = xf && kid(xf, "off")[0], e = xf && kid(xf, "ext")[0];
         if (!o || !e) return null;
         return { x: pt(x0 + (num(o, "x") - cox) * sx), y: pt(y0 + (num(o, "y") - coy) * sy), w: pt(num(e, "cx") * sx), h: pt(num(e, "cy") * sy) };
@@ -2535,6 +2620,89 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   }
 
   const clone = (n) => { const c = n.cloneNode(true); if (c.nodeType === 1) stripCloneIds(c); return c; };
+
+  /** Vom Layout-Editor festgelegte Schriftgrößen (pt): kt Kompetenztext, ber Bereich, fkt Fachüberschrift, abs Abschnitt, sfs Schlussteil; familie */
+  const LS_ = () => ((global.ZEUGNIS_LAYOUT || {}).schrift || {});
+  const RPR_NACH = ["highlight", "u", "effect", "bdr", "shd", "fitText", "vertAlign", "rtl", "cs", "em", "lang", "eastAsianLayout", "specVanish", "oMath", "rPrChange"];
+  /** Schriftgröße (pt) aller Läufe in el setzen; sz/szCs an der laut Schema richtigen Stelle einfügen */
+  function setSz(el, size) {
+    const v = String(Math.round(size * 2));
+    for (const run of desc(el, "r")) {
+      const d = run.ownerDocument;
+      let rPr = kids(run, "rPr")[0];
+      if (!rPr) { rPr = d.createElementNS(W, "w:rPr"); run.insertBefore(rPr, run.firstChild); }
+      for (const n of ["sz", "szCs"]) {
+        let e = kids(rPr, n)[0];
+        if (!e) { e = d.createElementNS(W, "w:" + n); const nach = n === "sz" ? kids(rPr).find((c) => c.localName === "szCs" || RPR_NACH.includes(c.localName)) : kids(rPr).find((c) => RPR_NACH.includes(c.localName)); rPr.insertBefore(e, nach || null); }
+        e.setAttributeNS(W, "w:val", v);
+      }
+    }
+  }
+  const PPR_NACH = ["ind", "contextualSpacing", "mirrorIndents", "suppressOverlap", "jc", "textDirection", "textAlignment", "textboxTightWrap", "outlineLvl", "divId", "cnfStyle", "rPr", "sectPr", "pPrChange"];
+  function setVorAbstand(p, twips) {
+    const d = p.ownerDocument;
+    let pPr = kids(p, "pPr")[0];
+    if (!pPr) { pPr = d.createElementNS(W, "w:pPr"); p.insertBefore(pPr, p.firstChild); }
+    let sp = kids(pPr, "spacing")[0];
+    if (!sp) { sp = d.createElementNS(W, "w:spacing"); pPr.insertBefore(sp, kids(pPr).find((c) => PPR_NACH.includes(c.localName)) || null); }
+    sp.setAttributeNS(W, "w:before", String(Math.max(0, Math.round(twips))));
+  }
+  const xe = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  /** Platzhalter in eigenen Textfeldern */
+  function feldText(t, m) {
+    const s = m.settings || {};
+    const map = { vorname: m.vorname, name: m.nachname, nachname: m.nachname, klasse: m.klasse, schuljahr: s.schuljahr, datum: s.datum, ort: s.ort, zeugnisart: s.zeugnisart, schule: String(s.schule || "").replace(/\n/g, " ") };
+    return String(t || "").replace(/\{(\w+)\}/g, (a, k) => (k.toLowerCase() in map ? map[k.toLowerCase()] ?? "" : a));
+  }
+  /** Eigenes Textfeld als frei schwebendes Word-Textfeld (ohne Rand und Innenabstand), y relativ zum Absatz */
+  let feldId = 9200;
+  function feldRun(doc, f, yRel, m, familie, ausserhalbZelle) {
+    const E = (pt) => Math.round(pt * 12700), size = +f.size || 11;
+    const zeilen = feldText(f.text, m).split("\n");
+    const h = Math.max(size * 1.2, zeilen.length * size * 1.2);
+    const jc = { center: "center", right: "right", left: "left" }[f.align] || "left";
+    const rpr = `<w:rPr><w:rFonts w:ascii="${xe(familie)}" w:hAnsi="${xe(familie)}" w:cs="${xe(familie)}"/>${f.bold ? "<w:b/><w:bCs/>" : ""}${f.italic ? "<w:i/><w:iCs/>" : ""}<w:sz w:val="${Math.round(size * 2)}"/><w:szCs w:val="${Math.round(size * 2)}"/></w:rPr>`;
+    const paras = zeilen.map((z) => `<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/><w:jc w:val="${jc}"/></w:pPr><w:r>${rpr}<w:t xml:space="preserve">${xe(z)}</w:t></w:r></w:p>`).join("");
+    const id = feldId++;
+    const xml = `<w:r xmlns:w="${W}" xmlns:mc="${MC}" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:wps="${URI.wsp}"><mc:AlternateContent><mc:Choice Requires="wps"><w:drawing><wp:anchor distT="0" distB="0" distL="0" distR="0" simplePos="0" relativeHeight="${251670000 + id}" behindDoc="0" locked="0" layoutInCell="${ausserhalbZelle ? 0 : 1}" allowOverlap="1"><wp:simplePos x="0" y="0"/><wp:positionH relativeFrom="column"><wp:posOffset>${E(f.x)}</wp:posOffset></wp:positionH><wp:positionV relativeFrom="paragraph"><wp:posOffset>${E(yRel)}</wp:posOffset></wp:positionV><wp:extent cx="${E(f.w)}" cy="${E(h)}"/><wp:effectExtent l="0" t="0" r="0" b="0"/><wp:wrapNone/><wp:docPr id="${id}" name="Textfeld ${id}"/><wp:cNvGraphicFramePr/><a:graphic><a:graphicData uri="${URI.wsp}"><wps:wsp><wps:cNvSpPr txBox="1"/><wps:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${E(f.w)}" cy="${E(h)}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/><a:ln><a:noFill/></a:ln></wps:spPr><wps:txbx><w:txbxContent>${paras}</w:txbxContent></wps:txbx><wps:bodyPr rot="0" vert="horz" wrap="square" lIns="0" tIns="0" rIns="0" bIns="0" anchor="t" anchorCtr="0" upright="1"><a:spAutoFit/></wps:bodyPr></wps:wsp></a:graphicData></a:graphic></wp:anchor></w:drawing></mc:Choice></mc:AlternateContent></w:r>`;
+    const frag = new global.DOMParser().parseFromString(xml, "application/xml").documentElement;
+    return doc.importNode ? doc.importNode(frag, true) : frag;
+  }
+  /** Lage und Größe eines Objekts im Kopf setzen (pt, Vorlagen-Koordinaten; py = Lage des Ankerabsatzes) */
+  function setAnker(an, b, py) {
+    const E = (pt) => String(Math.round(pt * 12700));
+    DSC(DSC(an, "positionH")[0], "posOffset")[0].textContent = E(b.x);
+    DSC(DSC(an, "positionV")[0], "posOffset")[0].textContent = E(b.y - py);
+    const ext = DSC(an, "extent")[0]; ext.setAttribute("cx", E(b.w)); ext.setAttribute("cy", E(b.h));
+    const gd = DSC(an, "graphicData")[0], xf = gd && DSC(gd, "xfrm")[0], e = xf && Array.from(xf.children).find((c) => c.localName === "ext");
+    if (e) { e.setAttribute("cx", E(b.w)); e.setAttribute("cy", E(b.h)); }
+  }
+  /** Einstellungen des Layout-Editors auf das Word-Dokument übertragen */
+  function layoutAnwenden(A, m, doc, kopfItems, vorSchluss, schluss) {
+    const L = global.ZEUGNIS_LAYOUT; if (!L) return;
+    const S = L.schrift || {}, K = L.kopf || {}, F = L.fuss || {}, KP = A.kopfPos || {};
+    const familie = S.familie || "Times New Roman";
+    const anker = kopfAnker(kopfItems);
+    for (const k of ["wappen", "logo", "schule"]) { const t = KP[k], b = K[k]; if (t && b && t.ai != null && anker[t.ai]) setAnker(anker[t.ai], b, t.py); }
+    // Schriftgrößen im Schul-Textfeld
+    if (KP.schule && KP.schule.ai != null && anker[KP.schule.ai]) {
+      const tb = DSC(anker[KP.schule.ai], "txbxContent")[0];
+      const ps = tb ? kids(tb, "p").filter((p) => norm(textOf(p))) : [];
+      if (S.sn && ps[0]) setSz(ps[0], S.sn);
+      if (S.su && ps[1]) setSz(ps[1], S.su);
+      const za = ps.find((p) => /zeugnis/i.test(textOf(p)));
+      if (S.za && za) setSz(za, S.za);
+    }
+    // eigene Textfelder im Kopf: im ersten Absatz verankert (y = 0)
+    const p0 = kopfItems.find((e) => e.localName === "p");
+    if (p0 && kopfItems.indexOf(p0) === 0) for (const f of K.felder || []) if (norm(f.text)) p0.appendChild(feldRun(doc, f, f.y, m, familie));
+    // Schlussteil
+    if (S.sfs) setSz(schluss, S.sfs);
+    if (F.abstand) setVorAbstand(vorSchluss, F.abstand * 56.6929);
+    // eigene Textfelder im Schlussteil: im ersten Absatz der Schlusstabelle verankert (Vorschau misst ab Oberkante des Schlussteils inkl. Abstand)
+    const p1 = desc(schluss, "p")[0], obenPt = 20.13 + (F.abstand || 0) / 0.35278;
+    for (const f of F.felder || []) if (norm(f.text) && p1) p1.appendChild(feldRun(doc, f, f.y - obenPt, m, familie, true));
+  }
 
   function setParaText(p, text) {
     const ts = desc(p, "t");
@@ -2941,6 +3109,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
           const tt = ts.find((x) => norm(x.textContent) === pr.title);
           if (tt) tt.textContent = fa.titel;
         }
+        if (LS_().fkt) setSz(kids(r, "tc")[0], LS_().fkt);
         // Skalen-Beschriftung bleibt wie in der Vorlage
       }
       addKeepNext(r);
@@ -2952,6 +3121,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       if (row.type === "bereich") {
         const r = clone(pr.ber);
         setCellText(kids(r, "tc")[0], "• " + row.text);
+        if (LS_().ber) setSz(kids(r, "tc")[0], LS_().ber);
         addKeepNext(r); cantSplit(r);
         t.appendChild(r);
         if (pr.berSpacer) { const s = clone(pr.berSpacer); clearBorders(s); addKeepNext(s); t.appendChild(s); }
@@ -2960,6 +3130,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       const r = clone(pr.comp);
       setCellText(kids(r, "tc")[0], row.text);
       hangingIndent(kids(r, "tc")[0]);
+      if (LS_().kt) setSz(kids(r, "tc")[0], LS_().kt);
       applyRating(r, row.rating);
       nfCell(r, row.rating.kind === "nf" ? row.nfNr || 1 : null);
       imgBar(r, row.rating);
@@ -3037,14 +3208,14 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     const NT = (global.ZeugnisV6 && global.ZeugnisV6.NOTEN_TITEL) || "Leistungen in den Fächern";
     if (m.kopfnoten && m.kopfnoten.length) {
       const KT = (global.ZeugnisV6 && global.ZeugnisV6.SOZ_TITEL) || "Aussagen zum Sozial- und Arbeitsverhalten";
-      const p = imp(clone(A.absP)); setParaText(p, KT + "    "); wb.appendChild(p);
+      const p = imp(clone(A.absP)); setParaText(p, KT + "    "); if (LS_().abs) setSz(p, LS_().abs); wb.appendChild(p);
       wb.appendChild(notenTable(W2, m.kopfnoten));
       wb.appendChild(emptyP());
       abschnitt = KT;
     }
     const notenBlock = () => {
       notenDa = true; abschnitt = NT;
-      const p = imp(clone(A.absP)); setParaText(p, NT + "    "); wb.appendChild(p);
+      const p = imp(clone(A.absP)); setParaText(p, NT + "    "); if (LS_().abs) setSz(p, LS_().abs); wb.appendChild(p);
       wb.appendChild(notenTable(W2, m.noten));
       wb.appendChild(emptyP());
     };
@@ -3052,12 +3223,12 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       if (!notenDa && fa.layout !== "soz") notenBlock();
       if (fa.abschnitt !== abschnitt) {
         abschnitt = fa.abschnitt;
-        const p = imp(clone(A.absP)); setParaText(p, abschnitt + "    "); wb.appendChild(p);
+        const p = imp(clone(A.absP)); setParaText(p, abschnitt + "    "); if (LS_().abs) setSz(p, LS_().abs); wb.appendChild(p);
         const nx = Object.prototype.hasOwnProperty.call(A.absNext, abschnitt) ? A.absNext[abschnitt] : A.absNext[norm(textOf(A.absP))];
         if (nx) wb.appendChild(imp(clone(nx)));
       }
       if (fa.vorTitel) {
-        const p = imp(clone(A.vtP)); setParaText(p, fa.vorTitel + "    ");
+        const p = imp(clone(A.vtP)); setParaText(p, fa.vorTitel + "    "); if (LS_().abs) setSz(p, LS_().abs);
         // Beginnt die Überschrift in der Vorschau eine neue Seite, dann auch in Word (nie allein am Seitenende)
         if (m.vtBreak && m.vtBreak.has(fa.id)) {
           let pPr = kids(p, "pPr")[0];
@@ -3072,7 +3243,8 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       wb.appendChild(emptyP());
     }
     if (!notenDa) notenBlock();
-    wb.appendChild(emptyP());
+    const vorSchluss = emptyP();
+    wb.appendChild(vorSchluss);
     wb.appendChild(schluss);
     wb.appendChild(emptyP());
     if (legende && m.faecher.some((f) => f.on && f.layout !== "text")) wb.appendChild(legende);
@@ -3123,6 +3295,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         else if (v === "44") n.setAttributeNS(W, "w:val", "36");
       }
     }
+    layoutAnwenden(A, m, W2, wItems.slice(0, iK), vorSchluss, schluss);
     setSchuljahrDropdown(work, m.settings.schuljahr);
     setDateField(work, m.settings.datum);
     replaceZeugnisart(work, m.settings.zeugnisart);
@@ -3153,15 +3326,23 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     return new Serializer().serializeToString(d);
   }
 
+  /** Schriftart aus dem Layout-Editor: „Times New Roman“ in allen Schriftzuweisungen ersetzen */
+  function schriftArt(xml) {
+    const fam = ((global.ZEUGNIS_LAYOUT || {}).schrift || {}).familie;
+    if (!fam || fam === "Times New Roman") return xml;
+    return xml.replace(/(w:(?:ascii|hAnsi|cs|eastAsia)=")Times New Roman(")/g, (a, p1, p2) => p1 + xe(fam) + p2);
+  }
+
   /** Baut die komplette .docx-Datei aus der Mustervorlage. */
   async function docx(JSZip, masterZip, A, m, Parser, Serializer, pageCount, images) {
     const out = new JSZip();
     for (const f of Object.keys(masterZip.files)) {
       const e = masterZip.files[f];
       if (e.dir) continue;
-      if (f === "word/document.xml") out.file(f, buildDocumentXml(A, m, Serializer, pageCount));
+      if (f === "word/document.xml") out.file(f, schriftArt(buildDocumentXml(A, m, Serializer, pageCount)));
+      else if (f === "word/styles.xml") out.file(f, schriftArt(await e.async("string")));
       else if (f === "word/_rels/document.xml.rels" || f === "[Content_Types].xml") continue;
-      else if (/^word\/(header|footer)\d*\.xml$/.test(f)) out.file(f, fillHeaderXml(await e.async("string"), m, Parser, Serializer));
+      else if (/^word\/(header|footer)\d*\.xml$/.test(f)) out.file(f, schriftArt(fillHeaderXml(await e.async("string"), m, Parser, Serializer)));
       else out.file(f, await e.async("uint8array"));
     }
     // Leistenbilder + Beziehungen
@@ -3194,7 +3375,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     return out.generateAsync({ type: "uint8array", compression: "DEFLATE" });
   }
 
-  global.ZeugnisMaster = { analyse, docx, buildDocumentXml };
+  global.ZeugnisMaster = { analyse, docx, buildDocumentXml, feldText };
 })(typeof window !== "undefined" ? window : globalThis);
 </script>
 <script>/* Zellwerte in einer .xlsx ändern, ohne Formate, Auswahllisten, Farbregeln oder Formeln anzufassen.
@@ -3590,23 +3771,49 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       kopfAusVorlage(state.master.A.kopfPos);
     } catch (e) { alert("Mustervorlage konnte nicht gelesen werden: " + e.message); }
   }
-  /** Vorschau-Kopf folgt der Mustervorlage: Abweichung zur eingebauten Vorlage auf die (kalibrierten) CSS-Werte rechnen. */
+  /** Vorschau folgt Mustervorlage und Layout-Editor: Abweichung zur eingebauten Vorlage auf die (kalibrierten) CSS-Werte rechnen. */
   let kopfBasis = null;
-  function kopfAusVorlage(k) {
-    if (!k) return;
-    if (!kopfBasis) { kopfBasis = k; window.ZEUGNIS_KOPF = null; return; }
-    const css = { wap: [16.05, -17.6, 68, 82.2], logo: [378.5, -21.25, 102, 102], schule: [91.15, -20.2, 285.6] };
-    const f = (n) => Math.round(n * 100) / 100 + "pt", st = {};
-    const lage = (key, b, n) => {
-      const a = kopfBasis[key], c = css[n];
-      if (!a || !b) return;
-      if (n === "schule") st[n] = `left:${f(c[0] + (b.x + b.li) - (a.x + a.li))};top:${f(c[1] + (b.y + b.ti) - (a.y + a.ti))};width:${f(b.w - b.li - b.ri)}`;
-      else st[n] = `left:${f(c[0] + b.x - a.x)};top:${f(c[1] + b.y - a.y)};width:${f(b.w)};height:${f(b.h)}`;
-    };
-    lage("wappen", k.wappen, "wap"); lage("logo", k.logo, "logo"); lage("schule", k.schule, "schule");
-    st.dy = f(k.tabelle - kopfBasis.tabelle);
+  const KCSS = { wap: [16.05, -17.6, 68, 82.2], logo: [378.5, -21.25, 102, 102], schule: [91.15, -20.2, 285.6] };
+  window.ZEUGNIS_LAYOUT = LS.get(ZV.g + "settings", {}).layout || null;
+  function kopfAusVorlage(k) { if (k && !kopfBasis) kopfBasis = k; layoutAnwenden(); }
+  /** Wirksame Lage im Kopf: Layout-Editor vor Mustervorlage */
+  function effKopf() {
+    const t = (state.master && state.master.A.kopfPos) || {}, K = (window.ZEUGNIS_LAYOUT || {}).kopf || {};
+    const o = { tabelle: t.tabelle };
+    for (const k of ["wappen", "logo", "schule"]) o[k] = t[k] || K[k] ? Object.assign({}, t[k] || { li: 7.2, ri: 7.2, ti: 3.6 }, K[k] || {}) : null;
+    return o;
+  }
+  function layoutAnwenden() {
+    const L = window.ZEUGNIS_LAYOUT || {}, S = L.schrift || {}, k = effKopf(), st = {};
+    const f = (n) => Math.round(n * 100) / 100 + "pt";
+    if (kopfBasis) {
+      const lage = (key, n) => {
+        const a = kopfBasis[key], b = k[key], c = KCSS[n];
+        if (!a || !b) return;
+        if (n === "schule") st[n] = `left:${f(c[0] + (b.x + b.li) - (a.x + a.li))};top:${f(c[1] + (b.y + b.ti) - (a.y + a.ti))};width:${f(b.w - b.li - b.ri)}`;
+        else st[n] = `left:${f(c[0] + b.x - a.x)};top:${f(c[1] + b.y - a.y)};width:${f(b.w)};height:${f(b.h)}`;
+      };
+      lage("wappen", "wap"); lage("logo", "logo"); lage("schule", "schule");
+      if (k.tabelle != null && kopfBasis.tabelle != null) st.dy = f(k.tabelle - kopfBasis.tabelle);
+      if (kopfBasis.schule) { st.fdx = KCSS.schule[0] - (kopfBasis.schule.x + kopfBasis.schule.li); st.fdy = KCSS.schule[1] - (kopfBasis.schule.y + kopfBasis.schule.ti); }
+    }
+    const fs = (v) => `font-size:${f(+v)};line-height:${f(+v * 1.15)}`;
+    if (S.sn) st.sn = fs(S.sn); if (S.su) st.su = fs(S.su); if (S.za) st.za = fs(S.za);
+    st.felder = (L.kopf || {}).felder || [];
     window.ZEUGNIS_KOPF = st;
+    window.ZEUGNIS_FUSS = { felder: (L.fuss || {}).felder || [] };
+    const root = document.documentElement.style, pt = (v) => (v ? v + "pt" : "");
+    root.setProperty("--ff", S.familie ? `"${S.familie}"` : ""); if (!S.familie) root.removeProperty("--ff");
+    for (const [v, key] of [["--kt", "kt"], ["--ber", "ber"], ["--fkt", "fkt"], ["--abs", "abs"], ["--sfs", "sfs"]]) { if (S[key]) root.setProperty(v, pt(S[key])); else root.removeProperty(v); }
+    if ((L.fuss || {}).abstand) root.setProperty("--sgap", L.fuss.abstand + "mm"); else root.removeProperty("--sgap");
+    state.heights = null;
     if (state.excel) render();
+  }
+  function layoutSpeichern() {
+    const s = LS.get(ZV.g + "settings", {});
+    if (window.ZEUGNIS_LAYOUT) s.layout = window.ZEUGNIS_LAYOUT; else delete s.layout;
+    LS.set(ZV.g + "settings", s);
+    layoutAnwenden();
   }
   (async () => {
     const b = atob(window.ZEUGNIS_ASSETS.muster.split(",")[1]); const u = new Uint8Array(b.length);
@@ -3735,7 +3942,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   function fillSettings() { for (const [id, k] of Object.entries(SMAP)) $(id).value = state.settings[k]; $("sDatumFest").checked = !!state.settings.datumFest; }
   $("sDatumFest").addEventListener("change", () => { state.settings.datumFest = $("sDatumFest").checked; if (!state.settings.datumFest) { state.settings.datum = V.defaultSettings("").datum; fillSettings(); renderList(); render(); } saveSettings(); });
   for (const [id, k] of Object.entries(SMAP)) $(id).addEventListener("input", () => { state.settings[k] = $(id).value; saveSettings(); renderList(); render(); });
-  function saveSettings() { const s = state.settings, alt = LS.get(ZV.g + "settings", {}); LS.set(ZV.g + "settings", Object.assign({ schule: s.schule, untertitel: s.untertitel, ort: s.ort, bereiche: s.bereiche }, s.datumFest ? { datumFest: true, datum: s.datum } : {}, alt.xml ? { xml: alt.xml } : {})); }
+  function saveSettings() { const s = state.settings, alt = LS.get(ZV.g + "settings", {}); LS.set(ZV.g + "settings", Object.assign({ schule: s.schule, untertitel: s.untertitel, ort: s.ort, bereiche: s.bereiche }, s.datumFest ? { datumFest: true, datum: s.datum } : {}, alt.xml ? { xml: alt.xml } : {}, window.ZEUGNIS_LAYOUT ? { layout: window.ZEUGNIS_LAYOUT } : {})); }
 
   // ------------------------------------------------ XML-Export (Formate in den Einstellungen wählen)
   const X = window.ZeugnisXML;
@@ -4003,10 +4210,160 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   });
 
   // Schnittstelle für die Browser-Version (Dateneingabe im selben Fenster)
-  window.ZG = { state, loadExcel, renderAll: () => { renderMessages(); renderList(); render(); }, sid,
+
+  // ------------------------------------------------ Layout-Editor (Kopf, Schlussteil, Schriften)
+  const LAY = { sel: null };
+  const SCHRIFTEN = ["Times New Roman", "Arial", "Calibri", "Cambria", "Georgia", "Garamond", "Verdana", "Liberation Serif", "Liberation Sans"];
+  const GROESSEN = [["sn", "Schulname", 16], ["su", "Untertitel", 12], ["za", "Zeugnisart", 18], ["abs", "Abschnittsüberschrift", 11], ["fkt", "Fachüberschrift", 11], ["ber", "Bereichszeile", 10], ["kt", "Kompetenztext", 10], ["sfs", "Schlussteil", 10.5]];
+  const NAMEN = { wappen: "Wappen", logo: "Logo", schule: "Textfeld Schule" };
+  const mmPt = (v) => (Math.round(v * 0.35278 * 10) / 10).toString().replace(".", ",");
+  const ptMm = (v) => parseFloat(String(v).replace(",", ".")) / 0.35278;
+  const layL = () => (window.ZEUGNIS_LAYOUT = window.ZEUGNIS_LAYOUT || {});
+  function layModell() {
+    const sv = LS.get(ZV.g + "settings", {}), base = state.settings || Object.assign(V.defaultSettings(""), { schule: sv.schule || V.defaultSettings("").schule, untertitel: sv.untertitel || V.defaultSettings("").untertitel, ort: sv.ort || V.defaultSettings("").ort });
+    const st = state.excel && state.excel.students[state.cur];
+    return { settings: base, vorname: st ? st.vorname : "Vorname", nachname: st ? st.nachname : "Name", klasse: st ? st.klasse || "" : "5a", faecher: [], noten: [], kopfnoten: [], e: 0, ue: 0, bemerkung: "", nfNrs: [] };
+  }
+  function layZeichnen() { layZeichnenNoSide(); laySeite(); }
+  /** Daten des gewählten Objekts: {box, art} – box in pt (Vorlagen-Koordinaten), wird bei Änderung in ZEUGNIS_LAYOUT angelegt */
+  function layObj(key, anlegen) {
+    if (!key) return null;
+    const L = layL();
+    if (key.includes(":")) { const [t, i] = key.split(":"); const liste = ((t === "k" ? L.kopf : L.fuss) || {}).felder || []; return liste[+i] ? { box: liste[+i], art: "feld" } : null; }
+    const eff = effKopf()[key]; if (!eff) return null;
+    if (anlegen) { L.kopf = L.kopf || {}; if (!L.kopf[key]) L.kopf[key] = { x: eff.x, y: eff.y, w: eff.w, h: eff.h }; return { box: L.kopf[key], art: key }; }
+    return { box: eff, art: key };
+  }
+  function laySel(key) {
+    LAY.sel = key;
+    const c = $("layCanvas");
+    c.querySelectorAll(".lsel").forEach((e) => e.classList.remove("lsel"));
+    c.querySelectorAll(".layhdl").forEach((e) => e.remove());
+    const el = key && c.querySelector(`[data-lk="${key}"]`);
+    if (el) {
+      el.classList.add("lsel");
+      const h = document.createElement("div"); h.className = "layhdl"; c.appendChild(h);
+      const r = el.getBoundingClientRect(), cr = c.getBoundingClientRect();
+      h.style.left = (r.right - cr.left + c.scrollLeft - 6) + "px"; h.style.top = (r.bottom - cr.top + c.scrollTop - 6) + "px";
+    }
+    laySeite();
+  }
+  function laySeite() {
+    const L = window.ZEUGNIS_LAYOUT || {}, S = L.schrift || {}, key = LAY.sel, o = layObj(key);
+    let h = "";
+    if (o) {
+      const b = o.box, feld = o.art === "feld";
+      h += `<h3>${feld ? (key[0] === "k" ? "Textfeld im Kopf" : "Textfeld im Schlussteil") : NAMEN[o.art]}</h3>
+        <div class="lrow"><label>links (mm)<input type="number" step="0.5" data-b="x" value="${mmPt(b.x).replace(",", ".")}"></label><label>oben (mm)<input type="number" step="0.5" data-b="y" value="${mmPt(b.y).replace(",", ".")}"></label></div>
+        <div class="lrow"><label>Breite (mm)<input type="number" step="0.5" data-b="w" value="${mmPt(b.w).replace(",", ".")}"></label>${o.art === "wappen" || o.art === "logo" ? `<label>Höhe (mm)<input type="number" step="0.5" data-b="h" value="${mmPt(b.h).replace(",", ".")}"></label>` : ""}</div>`;
+      if (feld) h += `<label>Text<textarea data-f="text" placeholder="z. B. Schulstempel, Konferenzbeschluss …">${esc(b.text || "")}</textarea></label>
+        <div class="hint">Platzhalter: {Vorname} {Name} {Klasse} {Schuljahr} {Datum} {Ort} {Zeugnisart} {Schule}</div>
+        <div class="lrow"><label>Größe (pt)<input type="number" step="0.5" min="5" data-f="size" value="${esc(b.size || 11)}"></label><label>Ausrichtung<select data-f="align">${[["left", "links"], ["center", "Mitte"], ["right", "rechts"]].map(([v, t]) => `<option value="${v}"${(b.align || "left") === v ? " selected" : ""}>${t}</option>`).join("")}</select></label></div>
+        <div class="lrow"><label><input type="checkbox" data-f="bold"${b.bold ? " checked" : ""}> fett</label><label><input type="checkbox" data-f="italic"${b.italic ? " checked" : ""}> kursiv</label></div>
+        <button class="btn" id="layDel">Textfeld löschen</button>`;
+      else h += `<button class="btn" id="layObjReset">Wie in der Mustervorlage</button>`;
+    } else h += `<h3>Objekt wählen</h3><div class="hint">Wappen, Logo, Schul-Textfeld oder ein eigenes Textfeld anklicken.</div>`;
+    h += `<h3>Eigene Textfelder</h3><button class="btn" id="layAddK">+ Textfeld im Kopf</button><button class="btn" id="layAddS">+ Textfeld im Schlussteil</button>
+      <h3>Schriften</h3><label>Schriftart<select data-s="familie">${SCHRIFTEN.map((f) => `<option${(S.familie || "Times New Roman") === f ? " selected" : ""}>${f}</option>`).join("")}</select></label>
+      <div class="lrow">${GROESSEN.map(([k, t, d]) => `<label>${t} (pt)<input type="number" step="0.5" min="5" max="40" data-s="${k}" value="${S[k] || ""}" placeholder="${String(d).replace(".", ",")}"></label>`).join("")}</div>
+      <label>Abstand über dem Schlussteil (mm)<input type="number" step="1" data-s="abstand" value="${(L.fuss || {}).abstand || ""}" placeholder="0"></label>
+      <div class="hint">Leer = wie in der Mustervorlage. Die Schriftart muss auf dem Rechner installiert sein, auf dem das Word-Dokument geöffnet wird.</div>
+      <h3>Zurücksetzen</h3><button class="btn" id="layResetKopf">Kopf wie Mustervorlage</button><button class="btn" id="layResetAll">Alles zurücksetzen</button>
+      <div class="hint">Das Layout wird mit den Einstellungen gespeichert und über „Einstellungen exportieren (JSON)“ weitergegeben.</div>`;
+    $("laySide").innerHTML = h;
+  }
+  const layAendern = () => { layoutSpeichern(); layZeichnen(); };
+  $("laySide").addEventListener("input", (e) => {
+    const t = e.target, o = layObj(LAY.sel, true);
+    if (t.dataset.b && o) { const v = ptMm(t.value); if (isNaN(v)) return; const b = o.box, r = b.h && b.w ? b.h / b.w : 0; b[t.dataset.b] = v; if (t.dataset.b === "w" && (o.art === "wappen" || o.art === "logo") && r) b.h = v * r; layoutSpeichern(); layZeichnenOhneSeite(); return; }
+    if (t.dataset.f && o) { o.box[t.dataset.f] = t.type === "checkbox" ? t.checked : t.dataset.f === "size" ? parseFloat(t.value) || 11 : t.value; layoutSpeichern(); layZeichnenOhneSeite(); return; }
+    if (t.dataset.s) {
+      const L = layL();
+      if (t.dataset.s === "abstand") { L.fuss = L.fuss || {}; const v = parseFloat(t.value); if (v) L.fuss.abstand = v; else delete L.fuss.abstand; }
+      else { L.schrift = L.schrift || {}; const v = t.dataset.s === "familie" ? t.value : parseFloat(t.value); if (v && v !== "Times New Roman") L.schrift[t.dataset.s] = v; else delete L.schrift[t.dataset.s]; }
+      layoutSpeichern(); layZeichnenOhneSeite();
+    }
+  });
+  function layZeichnenOhneSeite() { layZeichnenNoSide(); }
+  function layZeichnenNoSide() {
+    const m = layModell(), bl = V.blocks(m);
+    const kopf = bl.find((b) => b.kind === "kopf"), schluss = bl.find((b) => b.kind === "schluss");
+    const y = $("layCanvas").scrollTop;
+    $("layCanvas").innerHTML = `<section class="page"><div class="pc">${kopf ? kopf.html : ""}<div class="laymid">… Fächer, Kompetenzen und Noten …</div>${schluss ? schluss.html.replace('<span class="npages">?</span> Seiten', "2 Seiten") : ""}</div></section>`;
+    $("layCanvas").scrollTop = y;
+    const c = $("layCanvas"), k = c.querySelector(".kopf");
+    const mark = (el, key) => { if (el) el.dataset.lk = key; };
+    mark(k.querySelector(".wap"), "wappen"); mark(k.querySelector(".logo"), "logo"); mark(k.querySelector(".schule"), "schule");
+    c.querySelectorAll(".kfeld").forEach((el) => mark(el, "k:" + el.dataset.i));
+    c.querySelectorAll(".sfeld").forEach((el) => mark(el, "s:" + el.dataset.i));
+    const el = LAY.sel && c.querySelector(`[data-lk="${LAY.sel}"]`);
+    c.querySelectorAll(".layhdl").forEach((e) => e.remove());
+    if (el) {
+      el.classList.add("lsel");
+      const h = document.createElement("div"); h.className = "layhdl"; c.appendChild(h);
+      const r = el.getBoundingClientRect(), cr = c.getBoundingClientRect();
+      h.style.left = (r.right - cr.left + c.scrollLeft - 6) + "px"; h.style.top = (r.bottom - cr.top + c.scrollTop - 6) + "px";
+    }
+  }
+  $("laySide").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    const L = layL();
+    if (b.id === "layAddK" || b.id === "layAddS") {
+      const t = b.id === "layAddK" ? "kopf" : "fuss"; L[t] = L[t] || {}; L[t].felder = L[t].felder || [];
+      L[t].felder.push(t === "kopf" ? { x: 290, y: 84, w: 190, text: "Neues Textfeld", size: 11, align: "left" } : { x: 300, y: 40, w: 180, text: "Neues Textfeld", size: 10.5, align: "left" });
+      LAY.sel = (t === "kopf" ? "k:" : "s:") + (L[t].felder.length - 1); layAendern(); return;
+    }
+    if (b.id === "layDel" && LAY.sel) { const [t, i] = LAY.sel.split(":"); const liste = (t === "k" ? L.kopf : L.fuss).felder; liste.splice(+i, 1); LAY.sel = null; layAendern(); return; }
+    if (b.id === "layObjReset" && LAY.sel && L.kopf) { delete L.kopf[LAY.sel]; layAendern(); return; }
+    if (b.id === "layResetKopf" && L.kopf) { for (const k of ["wappen", "logo", "schule"]) delete L.kopf[k]; layAendern(); return; }
+    if (b.id === "layResetAll") { window.ZEUGNIS_LAYOUT = null; LAY.sel = null; layAendern(); return; }
+  });
+  // Ziehen und Größe ändern
+  $("layCanvas").addEventListener("pointerdown", (e) => {
+    const c = $("layCanvas"), hdl = e.target.closest(".layhdl"), el = hdl ? c.querySelector(".lsel") : e.target.closest("[data-lk]");
+    if (!el) { if (!e.target.closest(".layhdl")) laySel(null); return; }
+    e.preventDefault();
+    const key = el.dataset.lk;
+    if (key !== LAY.sel) laySel(key);
+    const o = layObj(key, true); if (!o) return;
+    const t = document.createElement("div"); t.style.height = "100pt"; c.appendChild(t); const px = t.getBoundingClientRect().height / 100; t.remove();
+    const st = { x: e.clientX, y: e.clientY, b: Object.assign({}, o.box), l: el.offsetLeft, t: el.offsetTop, w: el.offsetWidth, h: el.offsetHeight, resize: !!hdl };
+    const h = c.querySelector(".layhdl"), hl = h ? h.offsetLeft : 0, ht = h ? h.offsetTop : 0;
+    c.setPointerCapture(e.pointerId);
+    const move = (ev) => {
+      const dx = ev.clientX - st.x, dy = ev.clientY - st.y;
+      if (st.resize) {
+        const nw = Math.max(10, st.w + dx); el.style.width = nw + "px";
+        if (o.art === "wappen" || o.art === "logo") el.style.height = (nw * st.h / st.w) + "px";
+        if (h) { h.style.left = (hl + (nw - st.w)) + "px"; h.style.top = (ht + ((o.art === "wappen" || o.art === "logo") ? nw * st.h / st.w - st.h : 0)) + "px"; }
+      } else { el.style.left = (st.l + dx) + "px"; el.style.top = (st.t + dy) + "px"; if (h) { h.style.left = (hl + dx) + "px"; h.style.top = (ht + dy) + "px"; } }
+    };
+    const up = (ev) => {
+      c.removeEventListener("pointermove", move); c.removeEventListener("pointerup", up);
+      const dx = (ev.clientX - st.x) / px, dy = (ev.clientY - st.y) / px;
+      if (Math.abs(dx) + Math.abs(dy) < 0.3) { layAendern(); return; }
+      const b = o.box;
+      if (st.resize) { const nw = Math.max(10 / px, st.b.w + dx); if (b.h && st.b.w) b.h = st.b.h * nw / st.b.w; b.w = nw; }
+      else { b.x = st.b.x + dx; b.y = st.b.y + dy; }
+      layAendern();
+    };
+    c.addEventListener("pointermove", move); c.addEventListener("pointerup", up);
+  });
+  // Pfeiltasten verschieben das gewählte Objekt (Umschalt = 5 mm)
+  $("layDlg").addEventListener("keydown", (e) => {
+    if (!LAY.sel || /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (!d) return;
+    e.preventDefault(); const o = layObj(LAY.sel, true); if (!o) return;
+    const s = (e.shiftKey ? 5 : 0.5) / 0.35278; o.box.x += d[0] * s; o.box.y += d[1] * s; layAendern();
+  });
+  function openLayout() { LAY.sel = null; $("layDlg").showModal(); layZeichnen(); }
+  $("btnLayout").addEventListener("click", openLayout);
+  $("layZu").addEventListener("click", () => $("layDlg").close());
+
+  window.ZG = { openLayout, state, loadExcel, renderAll: () => { renderMessages(); renderList(); render(); }, sid,
     // Einstellungen (Browser-Version: JSON-Export/-Import)
     getSettings: () => LS.get(ZV.g + "settings", {}),
-    setSettings: (o) => { LS.set(ZV.g + "settings", o); fillXml(); if (state.settings) { Object.assign(state.settings, o); fillSettings(); renderBereiche(); render(); } },
+    setSettings: (o) => { LS.set(ZV.g + "settings", o); fillXml(); window.ZEUGNIS_LAYOUT = o.layout || null; layoutAnwenden(); if (state.settings) { Object.assign(state.settings, o); fillSettings(); renderBereiche(); render(); } },
     getImages: () => ({ wappen: isCustom("wappen") ? A.wappen : null, logo: isCustom("logo") ? A.logo : null }),
     setImage: async (k, dataUrl) => { if (!dataUrl) { resetImage(k); return; } const blob = await (await fetch(dataUrl)).blob(); await setImage(k, blob); } };
 })();
@@ -5503,6 +5860,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
   /** Gibt es für dieses Kind eine unplausible Note? */
   const notenFalsch = (st) => kopfNamen().some((n) => !noteOk(kopfOf(st, n), true)) ||
     D.faecher.some((f) => f.nb && notenGilt(f, st) && (!noteOk(zOverride(f, st), true) || f.nb.gruppen.some((g) => g.spalten.some((sp) => !noteOk((f.nb.werte[st.id] || {})[sp.id])))));
+  $("eLayout").addEventListener("click", () => window.ZG.openLayout());
   /** Zusätzliche Einträge für die Prüfliste: unplausible Noten (Einzel-, Zeugnis- und Kopfnoten) */
   window.ZG_extraMsgs = () => {
     if (!D) return [];

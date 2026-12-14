@@ -11,6 +11,14 @@ V7 baut auf V6 (ohne Word-Vorlagen) auf. Neu sind die Kompetenz-Excel als Vorlag
 - Rechts unter **XML-Export** Formate anhaken: **XSchule 1.2** (Standard der Länder für digitale Zeugnisse, eine Datei je Schüler:in) und/oder **Zeugnis-Tool-XML** (alle Daten der Klasse in einer Datei). Dazu Schulnummer, Bundesland und Schulart.
 - Erst dann erscheint oben der Knopf **XML-Export**. Er exportiert die links ausgewählten Schüler:innen. Mehr in [docs/xml](docs/xml/LIESMICH.md).
 
+## Neu (14.12.2026): Zeugnis-Layout (Kopf, Schlussteil, Schriften)
+Unter **Einstellungen** (Generator: Seitenleiste „Einstellungen“ → „Kopf, Schlussteil und Schriften …“; Browser-Version: Reiter Einstellungen, Karte „Schule“) öffnet sich der Layout-Editor:
+- **Wappen, Logo und Schul-Textfeld** anklicken und ziehen, mit dem orangen Quadrat die Größe ändern (Bilder behalten ihr Seitenverhältnis). Pfeiltasten verschieben um 0,5 mm, mit Umschalt um 5 mm. Genaue Werte (mm) rechts.
+- **Eigene Textfelder** im Kopf und im Schlussteil (z. B. Schulstempel, Konferenzbeschluss), mit Größe, fett/kursiv und Ausrichtung. Platzhalter: `{Vorname} {Name} {Klasse} {Schuljahr} {Datum} {Ort} {Zeugnisart} {Schule}`.
+- **Schriften:** Schriftart für das ganze Zeugnis sowie Größen für Schulname, Untertitel, Zeugnisart, Abschnitts- und Fachüberschrift, Bereichszeile, Kompetenztext und Schlussteil; Abstand über dem Schlussteil. Leer = wie in der Mustervorlage.
+- Gilt für Vorschau, PDF und Word. Das Layout wird mit den Einstellungen gespeichert und mit „Einstellungen exportieren (JSON)“ weitergegeben. „Alles zurücksetzen“ stellt die Mustervorlage wieder her.
+- Eine eigene **Mustervorlage** (z. B. in LibreOffice angepasst) bestimmt die Ausgangslage; die Vorschau übernimmt Lage und Größe von Wappen, Logo, Textfeld und Kopftabelle daraus. Ist das Logo in der Vorlage mit dem Textfeld gruppiert, trennt das Tool beide automatisch.
+
 ## Neu (10.12.2026): Zeugnisdatum festhalten
 - Rechts unter **Einstellungen** steht unter „Datum“ das Kästchen **„Datum festhalten“**. Ist es angehakt, bleibt das eingetragene Datum (z. B. „03.07.2027“) erhalten: beim Laden weiterer Excel-Dateien, nach dem Schließen des Browsers und für Vorschau, PDF und Word.
 - Ohne Haken gilt wie bisher das heutige Datum. Haken entfernen = zurück zum heutigen Datum.

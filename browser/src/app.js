@@ -1490,6 +1490,7 @@
   /** Gibt es für dieses Kind eine unplausible Note? */
   const notenFalsch = (st) => kopfNamen().some((n) => !noteOk(kopfOf(st, n), true)) ||
     D.faecher.some((f) => f.nb && notenGilt(f, st) && (!noteOk(zOverride(f, st), true) || f.nb.gruppen.some((g) => g.spalten.some((sp) => !noteOk((f.nb.werte[st.id] || {})[sp.id])))));
+  $("eLayout").addEventListener("click", () => window.ZG.openLayout());
   /** Zusätzliche Einträge für die Prüfliste: unplausible Noten (Einzel-, Zeugnis- und Kopfnoten) */
   window.ZG_extraMsgs = () => {
     if (!D) return [];

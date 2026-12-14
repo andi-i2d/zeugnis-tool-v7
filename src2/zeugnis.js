@@ -289,6 +289,11 @@
   }
 
   /** Lage im Kopf aus der geladenen Mustervorlage (ui.html setzt ZEUGNIS_KOPF), sonst CSS-Standard */
+  /** Eigene Textfelder aus dem Layout-Editor (Kopf bzw. Schlussteil); dx/dy = Ausgleich zur Vorschau */
+  function felderHtml(liste, m, dx, dy, cls) {
+    const ft = global.ZeugnisMaster && global.ZeugnisMaster.feldText ? global.ZeugnisMaster.feldText : (t) => t;
+    return (liste || []).map((f, i) => `<div class="${cls}" data-i="${i}" style="left:${f.x + dx}pt;top:${f.y + dy}pt;width:${f.w}pt;font-size:${+f.size || 11}pt;line-height:${(+f.size || 11) * 1.15}pt;text-align:${f.align || "left"};${f.bold ? "font-weight:700;" : ""}${f.italic ? "font-style:italic;" : ""}">${esc(ft(f.text, m)).replace(/\n/g, "<br>") || "&nbsp;"}</div>`).join("");
+  }
   const kopfStil = (n) => (global.ZEUGNIS_KOPF && global.ZEUGNIS_KOPF[n] ? ` style="${global.ZEUGNIS_KOPF[n]}"` : "");
 
   /** Erzeugt die Blockliste (Bausteine für den Seitenumbruch). */
@@ -297,11 +302,11 @@
     const sjLang = String(s.schuljahr || "").replace(/^(\d{2})(\d{2})\/(\d{2})$/, "$1$2/$1$3");
     out.push({ kind: "kopf", html: `<div class="kopf"${global.ZEUGNIS_KOPF && global.ZEUGNIS_KOPF.dy ? ` style="--dy:${global.ZEUGNIS_KOPF.dy}"` : ""}>
       <img class="wap"${kopfStil("wap")} src="${global.ZEUGNIS_ASSETS.wappen}" alt="">
-      <div class="schule"${kopfStil("schule")}><div class="sn">${esc(s.schule).replace(/\n/g, "<br>")}</div><div class="su">${esc(s.untertitel)}</div><div class="za">${esc(s.zeugnisart)}</div></div>
+      <div class="schule"${kopfStil("schule")}><div class="sn"${kopfStil("sn")}>${esc(s.schule).replace(/\n/g, "<br>")}</div><div class="su"${kopfStil("su")}>${esc(s.untertitel)}</div><div class="za"${kopfStil("za")}>${esc(s.zeugnisart)}</div></div>
       <img class="logo"${kopfStil("logo")} src="${global.ZEUGNIS_ASSETS.logo}" alt="">
       <div class="t l1">Vor- und Familienname:</div><div class="t v1">${esc(m.vorname)} ${esc(m.nachname)}</div>
       <div class="t l2">Klasse:</div><div class="t v2">${esc(m.klasse)}</div>
-      <div class="t l3">Schuljahr:</div><div class="t v3">${esc(sjLang)}</div></div>` });
+      <div class="t l3">Schuljahr:</div><div class="t v3">${esc(sjLang)}</div>${global.ZEUGNIS_KOPF ? felderHtml(global.ZEUGNIS_KOPF.felder, m, global.ZEUGNIS_KOPF.fdx || 0, global.ZEUGNIS_KOPF.fdy || 0, "kfeld") : ""}</div>` });
     let abschnitt = null, notenDa = !(m.noten && m.noten.length);
     // Kopfnoten (Notenzeugnis): statt der Tabelle zum Sozial- und Arbeitsverhalten
     if (m.kopfnoten && m.kopfnoten.length) {
@@ -352,7 +357,7 @@
       <div class="s3">Das Zeugnis besteht aus <span class="npages">?</span> Seiten.</div>
       <div class="s4"><span>${esc(s.ort)}, den</span><span class="ul d">${esc(s.datum)}</span></div>
       <div class="sig"><div class="a">Schulleiter(in)</div><div class="b">Klassenleiter(in)</div></div>
-      <div class="sig"><div class="a">Ein(e) Erziehungsberechtigte(r)</div></div></div>` });
+      <div class="sig"><div class="a">Ein(e) Erziehungsberechtigte(r)</div></div>${global.ZEUGNIS_FUSS ? felderHtml(global.ZEUGNIS_FUSS.felder, m, 0, 0, "sfeld") : ""}</div>` });
     if (m.faecher.some((f) => f.on && f.layout !== "text")) out.push({ kind: "legende", html: `<div class="leg"><b class="lt">Erläuterung der Kompetenzeinschätzung:</b>${LEGENDE.map(([a, b]) => `<div class="lr"><span>${esc(a)}:</span><span>${esc(b)}</span></div>`).join("")}</div>` });
     return out;
   }
