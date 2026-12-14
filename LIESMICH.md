@@ -86,7 +86,7 @@ Rechts unter **„Logo & Wappen“** ein Bild auf „Wappen (links)“ oder „L
 
 ## Weiterhin wie in V6
 - Werte lassen sich neben der Vorschau bearbeiten (gelb = geändert). Das gilt für PDF und Word, das Excel bleibt unverändert.
-- Fächer erscheinen automatisch, sobald eine Bewertung vorhanden ist. Fehlende Bewertungen sind rot markiert und stehen in der Prüfliste.
+- Fächer erscheinen automatisch, sobald eine Bewertung vorhanden ist. Fehlende Bewertungen sind rot markiert und stehen in der Prüfliste. Ein Klick auf einen Eintrag der Prüfliste wählt das Kind und springt zur betroffenen Zeile.
 - Für ein PDF, das exakt Word entspricht, die .docx in Word öffnen und als PDF speichern.
 
 ## Kleine Verbesserungen gegenüber V6

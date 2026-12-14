@@ -1468,6 +1468,30 @@
     const keep = dirtyZeug; save(); dirtyZeug = keep; // Generator zeigt die Änderung schon an
   };
 
+  /** Prüfliste (Reiter Zeugnisse): Klick auf einen Eintrag springt in den Assistenten an die Stelle, an der man es ändert. */
+  window.ZG_onMsg = (z) => {
+    const st = z.st && D.students.find((s) => s.nachname === z.st.nachname && s.vorname === z.st.vorname);
+    if (!st) return false;
+    const steps = stepsFor(st);
+    let j = zeugMap && z.sheet ? zeugMap.get(z.sheet) : null;
+    if (j == null && z.fach) j = D.faecher.findIndex((f) => f.fach === z.fach);
+    const fachStep = j != null && j >= 0 ? steps.findIndex((x) => x.typ === "fach" && x.j === j) : -1;
+    let step = 0, row = 0, fokus = null;
+    if (z.typ === "bem") { step = steps.findIndex((x) => x.typ === "bem"); fokus = "#aBem"; }
+    else if (z.typ === "begr") {
+      if (fachStep >= 0) { step = fachStep; fokus = "textarea[data-begr]"; }
+      else { step = steps.findIndex((x) => x.typ === "begr"); }
+    } else if (z.typ === "wert" && fachStep >= 0) { step = fachStep; row = z.row != null ? Math.max(0, z.row - 6) : 0; fokus = "row"; }
+    A.sid = st.id; A.step = Math.max(0, step); A.row = row; A.txMode = null;
+    showTab("assist");
+    setTimeout(() => {
+      const el = fokus === "row" ? $("aMain").querySelector(`.krow[data-k="${row}"]`) : fokus ? $("aMain").querySelector(fokus) : null;
+      if (el) { el.scrollIntoView({ block: "center" }); if (el.focus && fokus !== "row") el.focus(); }
+      else window.scrollTo(0, 0);
+    }, 60);
+    return true;
+  };
+
   // ------------------------------------------------------------------ JSON: Stand speichern / Datenbank-Datei verknüpfen
   const DBTYP = "Zeugnis-Tool V7 – Datenbank";
   function stand() {

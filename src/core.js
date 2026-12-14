@@ -255,11 +255,11 @@
         const t = norm(row[ci] || "");
         if (!t) continue;
         if (!(k in text)) { text[k] = t; where[k] = sh.title; }
-        else if (key(t) !== key(text[k])) warn.push({ level: "warn", text: `Begründung ${k} in Fächern unterschiedlich (${where[k]} / ${sh.title}) – im Zeugnis gilt der Text aus ${where[k]}` });
+        else if (key(t) !== key(text[k])) warn.push({ level: "warn", fach: sh.title, nf: +k, text: `Begründung ${k} in Fächern unterschiedlich (${where[k]} / ${sh.title}) – im Zeugnis gilt der Text aus ${where[k]}` });
       }
     }
-    for (const k of Object.keys(used)) if (!(k in text)) warn.push({ level: "error", text: `„${+k === 1 ? "nf" : "nf " + k}“ (${[...new Set(used[k])].join(", ")}) ohne nf-Begründung ${k}` });
-    for (const k of Object.keys(text)) if (!(k in used)) warn.push({ level: "info", text: `nf-Begründung ${k} (${where[k]}) ohne „${+k === 1 ? "nf" : "nf " + k}“` });
+    for (const k of Object.keys(used)) if (!(k in text)) warn.push({ level: "error", fach: used[k][0], nf: +k, text: `„${+k === 1 ? "nf" : "nf " + k}“ (${[...new Set(used[k])].join(", ")}) ohne nf-Begründung ${k}` });
+    for (const k of Object.keys(text)) if (!(k in used)) warn.push({ level: "info", fach: where[k], nf: +k, text: `nf-Begründung ${k} (${where[k]}) ohne „${+k === 1 ? "nf" : "nf " + k}“` });
     const ks = Object.keys(text).filter((k) => k in used).map(Number).sort((a, b) => a - b);
     return { nr, nums: ks, lines: ks.map((k) => `${k}) ${text[k].replace(/\s*-\/-\s*$/, "")}`), warn };
   }
@@ -606,29 +606,31 @@
     const msgs = [];
     for (const st of data.students) {
       const who = `${st.vorname} ${st.nachname}`;
+      // ziel = Stelle zum Ändern (Klick in der Prüfliste): typ daten | wert | begr | bem
+      const ziel = (typ, sh, comp, extra) => Object.assign({ typ, st, sheet: sh ? sh.name : "", fach: sh ? sh.title : "", comp: comp == null ? -1 : comp, row: sh && comp != null && sh.comps[comp] ? sh.comps[comp].excelRow : null }, extra);
       for (const sh of data.sheets) {
         if (!sh.comps.length) continue;
         const ci = findStudentCol(sh, st);
         st.cols = st.cols || {};
         st.cols[sh.name] = ci;
-        if (ci < 0) { msgs.push({ level: "warn", text: `${who}: keine Spalte im Blatt „${sh.name}“.` }); continue; }
-        const notes = [], leer = [];
+        if (ci < 0) { msgs.push({ level: "warn", ziel: ziel("daten", sh), text: `${who}: keine Spalte im Blatt „${sh.name}“.` }); continue; }
+        const notes = [], leer = [], leerI = [];
         const any = sh.comps.some((c) => parseRating(c.values[ci]).kind !== "empty");
-        sh.comps.forEach((c) => {
+        sh.comps.forEach((c, k) => {
           const r = parseRating(c.values[ci]);
-          if (any && r.kind === "empty") leer.push(c.excelRow);
-          if (r.kind === "invalid") msgs.push({ level: "error", text: `${who} · ${sh.title}: unbekannter Wert „${r.raw}“ (Zeile ${c.excelRow}).` });
+          if (any && r.kind === "empty") { leer.push(c.excelRow); leerI.push(k); }
+          if (r.kind === "invalid") msgs.push({ level: "error", ziel: ziel("wert", sh, k), text: `${who} · ${sh.title}: unbekannter Wert „${r.raw}“ (Zeile ${c.excelRow}).` });
           if (r.footnote) notes.push(`${r.raw} (Z. ${c.excelRow})`);
         });
-        if (leer.length) msgs.push({ level: "warn", text: `${who} · ${sh.title}: Bewertung fehlt (Zeile ${leer.join(", ")}) – im Zeugnis weder Balken noch Kreuz.` });
-        if (notes.length && !sh.begr) msgs.push({ level: "info", text: `${who} · ${sh.title}: Fußnoten ${notes.join(", ")}${sh.remarks[ci] ? ` – Bemerkung: „${sh.remarks[ci]}“` : ""}` });
+        if (leer.length) msgs.push({ level: "warn", ziel: ziel("wert", sh, leerI[0]), text: `${who} · ${sh.title}: Bewertung fehlt (Zeile ${leer.join(", ")}) – im Zeugnis weder Balken noch Kreuz.` });
+        if (notes.length && !sh.begr) msgs.push({ level: "info", ziel: ziel("wert", sh), text: `${who} · ${sh.title}: Fußnoten ${notes.join(", ")}${sh.remarks[ci] ? ` – Bemerkung: „${sh.remarks[ci]}“` : ""}` });
       }
       const nf = nfNummern(data, st);
       if (nf) {
-        for (const w of nf.warn) msgs.push({ level: w.level, text: `${who} · ${w.text}.` });
+        for (const w of nf.warn) msgs.push({ level: w.level, ziel: ziel("begr", data.sheets.find((sh) => sh.title === w.fach), null, { nf: w.nf }), text: `${who} · ${w.text}.` });
         const zb = st.zeugnisBem || "";
         const fehlt = nf.nums.filter((n) => !new RegExp(`(^|\\D)${n}\\)`).test(zb));
-        if (fehlt.length) msgs.push({ level: "warn", text: `${who}: Zeugnisbemerkung enthält Begründung ${fehlt.map((n) => n + ")").join(", ")} nicht (Blatt „Bemerkungen“).` });
+        if (fehlt.length) msgs.push({ level: "warn", ziel: ziel("bem"), text: `${who}: Zeugnisbemerkung enthält Begründung ${fehlt.map((n) => n + ")").join(", ")} nicht (Blatt „Bemerkungen“).` });
       }
     }
     return msgs;

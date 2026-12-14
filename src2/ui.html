@@ -50,6 +50,7 @@
   .msgs { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; font-size:12.5px; }
   .msgs li { padding:3px 0 3px 16px; position:relative; border-bottom:1px solid #f0f2f5; }
   .msgs li::before { position:absolute; left:0; font-weight:700; }
+  .msgs li.go { cursor:pointer; } .msgs li.go:hover { background:#eef5f5; text-decoration:underline; }
   .msgs li.error::before { content:"✕"; color:var(--err); } .msgs li.warn::before { content:"!"; color:var(--warn); } .msgs li.info::before { content:"i"; color:var(--accent); }
   details summary { cursor:pointer; font-weight:600; }
   .btable { width:100%; border-collapse:collapse; font-size:12.5px; }
@@ -427,10 +428,24 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
     const ms = [...state.excel.messages, ...C.checkStudents(state.excel)].filter((m) => m.level !== "info" || !/übersprungen/.test(m.text));
     const order = { error: 0, warn: 1, info: 2 };
     ms.sort((a, b) => order[a.level] - order[b.level]);
-    $("msgs").innerHTML = ms.map((m) => `<li class="${m.level}">${esc(m.text)}</li>`).join("") || '<li class="info">Keine Auffälligkeiten.</li>';
+    state.msgs = ms;
+    $("msgs").innerHTML = ms.map((m, i) => `<li class="${m.level}${m.ziel ? " go" : ""}" data-i="${i}"${m.ziel ? ' title="Klicken: zur Stelle springen, an der sich das ändern lässt"' : ""}>${esc(m.text)}</li>`).join("") || '<li class="info">Keine Auffälligkeiten.</li>';
     const e = ms.filter((m) => m.level === "error").length, w = ms.filter((m) => m.level === "warn").length;
     $("msgCount").textContent = `(${e} Fehler, ${w} Warnungen, ${ms.length - e - w} Hinweise)`;
   }
+
+  // Klick auf einen Eintrag: zur Stelle springen (Browser-Fassung: Hook ZG_onMsg → Assistent; sonst Person + Zeile in der Vorschau)
+  $("msgs").addEventListener("click", (e) => {
+    const li = e.target.closest("li.go"); if (!li) return;
+    const z = (state.msgs[+li.dataset.i] || {}).ziel; if (!z) return;
+    if (window.ZG_onMsg && window.ZG_onMsg(z) !== false) return;
+    const i = state.excel.students.indexOf(z.st);
+    if (i >= 0 && i !== state.cur) { state.cur = i; renderList(); renderNow(); }
+    if (z.typ === "bem" || z.typ === "begr") { $("bem").scrollIntoView({ block: "center" }); $("bem").focus(); return; }
+    const inp = z.row != null ? $("preview").querySelector(`input.wert[data-key="${CSS.escape(z.sheet + "|" + z.row)}"]`) : null;
+    if (inp) { inp.scrollIntoView({ block: "center" }); inp.focus(); inp.select(); }
+    else $("preview").scrollIntoView({ block: "start" });
+  });
 
   // ------------------------------------------------ Liste
   function renderList() {

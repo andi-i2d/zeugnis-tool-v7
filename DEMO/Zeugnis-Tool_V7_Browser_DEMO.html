@@ -69,6 +69,7 @@ if (!ZV.demo) document.addEventListener("DOMContentLoaded", function () { docume
   .msgs { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; font-size:12.5px; }
   .msgs li { padding:3px 0 3px 16px; position:relative; border-bottom:1px solid #f0f2f5; }
   .msgs li::before { position:absolute; left:0; font-weight:700; }
+  .msgs li.go { cursor:pointer; } .msgs li.go:hover { background:#eef5f5; text-decoration:underline; }
   .msgs li.error::before { content:"✕"; color:var(--err); } .msgs li.warn::before { content:"!"; color:var(--warn); } .msgs li.info::before { content:"i"; color:var(--accent); }
   details summary { cursor:pointer; font-weight:600; }
   .btable { width:100%; border-collapse:collapse; font-size:12.5px; }
@@ -957,11 +958,11 @@ https://github.com/nodeca/pako/blob/main/LICENSE
         const t = norm(row[ci] || "");
         if (!t) continue;
         if (!(k in text)) { text[k] = t; where[k] = sh.title; }
-        else if (key(t) !== key(text[k])) warn.push({ level: "warn", text: `Begründung ${k} in Fächern unterschiedlich (${where[k]} / ${sh.title}) – im Zeugnis gilt der Text aus ${where[k]}` });
+        else if (key(t) !== key(text[k])) warn.push({ level: "warn", fach: sh.title, nf: +k, text: `Begründung ${k} in Fächern unterschiedlich (${where[k]} / ${sh.title}) – im Zeugnis gilt der Text aus ${where[k]}` });
       }
     }
-    for (const k of Object.keys(used)) if (!(k in text)) warn.push({ level: "error", text: `„${+k === 1 ? "nf" : "nf " + k}“ (${[...new Set(used[k])].join(", ")}) ohne nf-Begründung ${k}` });
-    for (const k of Object.keys(text)) if (!(k in used)) warn.push({ level: "info", text: `nf-Begründung ${k} (${where[k]}) ohne „${+k === 1 ? "nf" : "nf " + k}“` });
+    for (const k of Object.keys(used)) if (!(k in text)) warn.push({ level: "error", fach: used[k][0], nf: +k, text: `„${+k === 1 ? "nf" : "nf " + k}“ (${[...new Set(used[k])].join(", ")}) ohne nf-Begründung ${k}` });
+    for (const k of Object.keys(text)) if (!(k in used)) warn.push({ level: "info", fach: where[k], nf: +k, text: `nf-Begründung ${k} (${where[k]}) ohne „${+k === 1 ? "nf" : "nf " + k}“` });
     const ks = Object.keys(text).filter((k) => k in used).map(Number).sort((a, b) => a - b);
     return { nr, nums: ks, lines: ks.map((k) => `${k}) ${text[k].replace(/\s*-\/-\s*$/, "")}`), warn };
   }
@@ -1308,29 +1309,31 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     const msgs = [];
     for (const st of data.students) {
       const who = `${st.vorname} ${st.nachname}`;
+      // ziel = Stelle zum Ändern (Klick in der Prüfliste): typ daten | wert | begr | bem
+      const ziel = (typ, sh, comp, extra) => Object.assign({ typ, st, sheet: sh ? sh.name : "", fach: sh ? sh.title : "", comp: comp == null ? -1 : comp, row: sh && comp != null && sh.comps[comp] ? sh.comps[comp].excelRow : null }, extra);
       for (const sh of data.sheets) {
         if (!sh.comps.length) continue;
         const ci = findStudentCol(sh, st);
         st.cols = st.cols || {};
         st.cols[sh.name] = ci;
-        if (ci < 0) { msgs.push({ level: "warn", text: `${who}: keine Spalte im Blatt „${sh.name}“.` }); continue; }
-        const notes = [], leer = [];
+        if (ci < 0) { msgs.push({ level: "warn", ziel: ziel("daten", sh), text: `${who}: keine Spalte im Blatt „${sh.name}“.` }); continue; }
+        const notes = [], leer = [], leerI = [];
         const any = sh.comps.some((c) => parseRating(c.values[ci]).kind !== "empty");
-        sh.comps.forEach((c) => {
+        sh.comps.forEach((c, k) => {
           const r = parseRating(c.values[ci]);
-          if (any && r.kind === "empty") leer.push(c.excelRow);
-          if (r.kind === "invalid") msgs.push({ level: "error", text: `${who} · ${sh.title}: unbekannter Wert „${r.raw}“ (Zeile ${c.excelRow}).` });
+          if (any && r.kind === "empty") { leer.push(c.excelRow); leerI.push(k); }
+          if (r.kind === "invalid") msgs.push({ level: "error", ziel: ziel("wert", sh, k), text: `${who} · ${sh.title}: unbekannter Wert „${r.raw}“ (Zeile ${c.excelRow}).` });
           if (r.footnote) notes.push(`${r.raw} (Z. ${c.excelRow})`);
         });
-        if (leer.length) msgs.push({ level: "warn", text: `${who} · ${sh.title}: Bewertung fehlt (Zeile ${leer.join(", ")}) – im Zeugnis weder Balken noch Kreuz.` });
-        if (notes.length && !sh.begr) msgs.push({ level: "info", text: `${who} · ${sh.title}: Fußnoten ${notes.join(", ")}${sh.remarks[ci] ? ` – Bemerkung: „${sh.remarks[ci]}“` : ""}` });
+        if (leer.length) msgs.push({ level: "warn", ziel: ziel("wert", sh, leerI[0]), text: `${who} · ${sh.title}: Bewertung fehlt (Zeile ${leer.join(", ")}) – im Zeugnis weder Balken noch Kreuz.` });
+        if (notes.length && !sh.begr) msgs.push({ level: "info", ziel: ziel("wert", sh), text: `${who} · ${sh.title}: Fußnoten ${notes.join(", ")}${sh.remarks[ci] ? ` – Bemerkung: „${sh.remarks[ci]}“` : ""}` });
       }
       const nf = nfNummern(data, st);
       if (nf) {
-        for (const w of nf.warn) msgs.push({ level: w.level, text: `${who} · ${w.text}.` });
+        for (const w of nf.warn) msgs.push({ level: w.level, ziel: ziel("begr", data.sheets.find((sh) => sh.title === w.fach), null, { nf: w.nf }), text: `${who} · ${w.text}.` });
         const zb = st.zeugnisBem || "";
         const fehlt = nf.nums.filter((n) => !new RegExp(`(^|\\D)${n}\\)`).test(zb));
-        if (fehlt.length) msgs.push({ level: "warn", text: `${who}: Zeugnisbemerkung enthält Begründung ${fehlt.map((n) => n + ")").join(", ")} nicht (Blatt „Bemerkungen“).` });
+        if (fehlt.length) msgs.push({ level: "warn", ziel: ziel("bem"), text: `${who}: Zeugnisbemerkung enthält Begründung ${fehlt.map((n) => n + ")").join(", ")} nicht (Blatt „Bemerkungen“).` });
       }
     }
     return msgs;
@@ -3366,10 +3369,24 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     const ms = [...state.excel.messages, ...C.checkStudents(state.excel)].filter((m) => m.level !== "info" || !/übersprungen/.test(m.text));
     const order = { error: 0, warn: 1, info: 2 };
     ms.sort((a, b) => order[a.level] - order[b.level]);
-    $("msgs").innerHTML = ms.map((m) => `<li class="${m.level}">${esc(m.text)}</li>`).join("") || '<li class="info">Keine Auffälligkeiten.</li>';
+    state.msgs = ms;
+    $("msgs").innerHTML = ms.map((m, i) => `<li class="${m.level}${m.ziel ? " go" : ""}" data-i="${i}"${m.ziel ? ' title="Klicken: zur Stelle springen, an der sich das ändern lässt"' : ""}>${esc(m.text)}</li>`).join("") || '<li class="info">Keine Auffälligkeiten.</li>';
     const e = ms.filter((m) => m.level === "error").length, w = ms.filter((m) => m.level === "warn").length;
     $("msgCount").textContent = `(${e} Fehler, ${w} Warnungen, ${ms.length - e - w} Hinweise)`;
   }
+
+  // Klick auf einen Eintrag: zur Stelle springen (Browser-Fassung: Hook ZG_onMsg → Assistent; sonst Person + Zeile in der Vorschau)
+  $("msgs").addEventListener("click", (e) => {
+    const li = e.target.closest("li.go"); if (!li) return;
+    const z = (state.msgs[+li.dataset.i] || {}).ziel; if (!z) return;
+    if (window.ZG_onMsg && window.ZG_onMsg(z) !== false) return;
+    const i = state.excel.students.indexOf(z.st);
+    if (i >= 0 && i !== state.cur) { state.cur = i; renderList(); renderNow(); }
+    if (z.typ === "bem" || z.typ === "begr") { $("bem").scrollIntoView({ block: "center" }); $("bem").focus(); return; }
+    const inp = z.row != null ? $("preview").querySelector(`input.wert[data-key="${CSS.escape(z.sheet + "|" + z.row)}"]`) : null;
+    if (inp) { inp.scrollIntoView({ block: "center" }); inp.focus(); inp.select(); }
+    else $("preview").scrollIntoView({ block: "start" });
+  });
 
   // ------------------------------------------------ Liste
   function renderList() {
@@ -5048,6 +5065,30 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       if (o.bemerkung != null) me.zeugnisBem = o.bemerkung.trim();
     }
     const keep = dirtyZeug; save(); dirtyZeug = keep; // Generator zeigt die Änderung schon an
+  };
+
+  /** Prüfliste (Reiter Zeugnisse): Klick auf einen Eintrag springt in den Assistenten an die Stelle, an der man es ändert. */
+  window.ZG_onMsg = (z) => {
+    const st = z.st && D.students.find((s) => s.nachname === z.st.nachname && s.vorname === z.st.vorname);
+    if (!st) return false;
+    const steps = stepsFor(st);
+    let j = zeugMap && z.sheet ? zeugMap.get(z.sheet) : null;
+    if (j == null && z.fach) j = D.faecher.findIndex((f) => f.fach === z.fach);
+    const fachStep = j != null && j >= 0 ? steps.findIndex((x) => x.typ === "fach" && x.j === j) : -1;
+    let step = 0, row = 0, fokus = null;
+    if (z.typ === "bem") { step = steps.findIndex((x) => x.typ === "bem"); fokus = "#aBem"; }
+    else if (z.typ === "begr") {
+      if (fachStep >= 0) { step = fachStep; fokus = "textarea[data-begr]"; }
+      else { step = steps.findIndex((x) => x.typ === "begr"); }
+    } else if (z.typ === "wert" && fachStep >= 0) { step = fachStep; row = z.row != null ? Math.max(0, z.row - 6) : 0; fokus = "row"; }
+    A.sid = st.id; A.step = Math.max(0, step); A.row = row; A.txMode = null;
+    showTab("assist");
+    setTimeout(() => {
+      const el = fokus === "row" ? $("aMain").querySelector(`.krow[data-k="${row}"]`) : fokus ? $("aMain").querySelector(fokus) : null;
+      if (el) { el.scrollIntoView({ block: "center" }); if (el.focus && fokus !== "row") el.focus(); }
+      else window.scrollTo(0, 0);
+    }, 60);
+    return true;
   };
 
   // ------------------------------------------------------------------ JSON: Stand speichern / Datenbank-Datei verknüpfen
