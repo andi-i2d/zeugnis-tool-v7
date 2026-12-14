@@ -50,3 +50,5 @@ Copyright (C) 2026 Innovation2Didactics. Freie Software unter der **GNU Affero G
 
 ---
 Ein Werkzeug von [Innovation2Didactics](https://www.i2d.info).
+
+Wer uns finanziell für unsere Arbeit Danke sagen möchte, findet hier unsere Spendeninfos: https://www.i2d.info/Spenden
