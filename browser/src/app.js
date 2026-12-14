@@ -173,6 +173,23 @@
     if (m) { const n = parseFloat(m[1] + "." + m[2]); return n >= 1 && n <= 6 ? n : NaN; }
     return NaN;
   }
+  /** Plausibel: Note 1–6 (mit Tendenz oder Dezimalzahl); mit text = true auch ein Wort wie „befreit“ (Zeugnis- und Kopfnote). Leer ist erlaubt. */
+  const noteOk = (v, text) => { const s = String(v ?? "").trim(); return !s || !isNaN(noteZahl(s)) || (!!text && /^[a-zäöü]/i.test(s)); };
+  const NOTE_WARN = "Keine gültige Note. Erlaubt sind 1 bis 6, auch mit Tendenz (2+, 3-) oder als Dezimalzahl (2,5)";
+  /** Feld rot markieren und kurz warnen, solange die Eingabe nicht plausibel ist */
+  function noteFeld(t, text) {
+    const ok = noteOk(t.value, text);
+    t.classList.toggle("bad", !ok);
+    t.title = ok ? (t.dataset.tip || t.title.replace(/^Keine gültige Note.*$/, "")) : NOTE_WARN + (text ? " oder ein Wort wie „befreit“." : ".");
+    let w = $("nWarn");
+    if (!w) { w = document.createElement("div"); w.id = "nWarn"; document.body.appendChild(w); }
+    if (ok || document.activeElement !== t) { w.hidden = true; return ok; }
+    const r = t.getBoundingClientRect();
+    w.textContent = "⚠ " + t.title; w.hidden = false;
+    w.style.left = Math.max(8, Math.min(r.left + window.scrollX, window.scrollX + innerWidth - 340)) + "px"; w.style.top = (r.bottom + window.scrollY + 4) + "px";
+    return ok;
+  }
+  document.addEventListener("focusout", () => { const w = $("nWarn"); if (w) w.hidden = true; });
   const gewZahl = (v) => { const n = parseFloat(String(v ?? "").replace(",", ".").replace("%", "")); return isNaN(n) || n < 0 ? 1 : n; };
   /** Durchschnitte: je Teilbereich (gewichtete Einzelnoten) und gesamt (gewichtete Teilbereiche; leere Teilbereiche zählen nicht) */
   function schnitt(f, st) {
@@ -1116,7 +1133,7 @@
     if (!D.students.some((s) => s.id === A.sid)) { A.sid = D.students[0].id; A.step = 0; A.row = 0; }
     $("aList").innerHTML = D.students.map((s) => {
       const p = personStatus(s);
-      const b = p.nfm ? `<span class="badge b-rot">⚠ ${p.nfm}</span>` : p.offen ? `<span class="badge b-of">${p.fertig}/${p.faecher}</span>` : `<span class="badge b-ok">✓</span>`;
+      const b = notenFalsch(s) ? `<span class="badge b-rot" title="unplausible Note">⚠ Note</span>` : p.nfm ? `<span class="badge b-rot">⚠ ${p.nfm}</span>` : p.offen ? `<span class="badge b-of">${p.fertig}/${p.faecher}</span>` : `<span class="badge b-ok">✓</span>`;
       return `<div class="it${s.id === A.sid ? " sel" : ""}" data-id="${s.id}"><span>${esc(s.nachname)}, ${esc(s.vorname)}</span>${b}</div>`;
     }).join("");
     renderStep();
@@ -1150,7 +1167,7 @@
       if (x.typ === "daten") lab = "Daten";
       else if (x.typ === "begr") { lab = "Begründungen"; cls = Object.keys(used).some((n) => !begrOf(st, n)) ? "err" : Object.keys(used).length ? "ok" : ""; }
       else if (x.typ === "bem") { lab = "Bemerkung"; cls = bemPruefung(st).level === "ok" ? "ok" : "err"; }
-      else if (x.typ === "noten") { lab = "Noten"; cls = notenOffen(st) ? "" : "ok"; }
+      else if (x.typ === "noten") { lab = "Noten"; cls = notenFalsch(st) ? "err" : notenOffen(st) ? "" : "ok"; }
       else { const f = D.faecher[x.j], s = fachStatus(f, st); lab = f.fach; cls = s.nfm ? "err" : s.fertig ? (s.tx ? "ok tx" : "ok") : ""; }
       return `<button data-step="${i}" class="${cls}${i === A.step ? " on" : ""}">${esc(lab)}</button>`;
     };
@@ -1182,13 +1199,13 @@
       const fs = D.faecher.map((f, j) => ({ f, j })).filter((x) => notenGilt(x.f, st));
       body = `<div class="ahead"><h2>${esc(st.vorname)} ${esc(st.nachname)}</h2><span class="fach">Noten</span></div>
         <p class="bnote">Einzelnoten: 1–6, mit Tendenz (2+, 3-) oder als Dezimalzahl (2,5). Ø wird sofort berechnet, Gewichte und Teilbereiche stellst du im Reiter „Noten“ ein. Die Zeugnisnote ist der gerundete Durchschnitt und lässt sich überschreiben (z. B. pädagogische Note oder „befreit“).</p>
-        <h3>Kopfnoten</h3><div class="brow">${kopfNamen().map((n) => `<label>${esc(n)}<input class="nz${kopfOf(st, n) && isNaN(noteZahl(kopfOf(st, n))) && !/^[a-zäöü]/i.test(kopfOf(st, n)) ? " bad" : ""}" data-akn="${esc(n)}" value="${esc(kopfOf(st, n))}" size="6"></label>`).join("")}</div>
+        <h3>Kopfnoten</h3><div class="brow">${kopfNamen().map((n) => `<label>${esc(n)}<input class="nz${noteOk(kopfOf(st, n), true) ? "" : " bad"}" data-akn="${esc(n)}" value="${esc(kopfOf(st, n))}" size="6"></label>`).join("")}</div>
         <h3>Fachnoten</h3>
         <table class="bm ntab"><thead><tr><th>Fach</th><th>Einzelnoten</th><th>Ø</th><th>Zeugnisnote</th></tr></thead><tbody>` +
         fs.map(({ f, j }) => {
           const nb = nbOf(f), w = nb.werte[st.id] || {};
           return `<tr data-j="${j}"><td><b>${esc(f.fach)}</b></td><td>${nb.gruppen.map((g, gi) => `<div class="ngr"><span class="ngl">${esc(g.name)}${nb.gruppen.length > 1 ? ` <small>×${esc(g.gewicht)}</small>` : ""}</span>${g.spalten.map((sp) => `<input class="ni${isNaN(noteZahl(w[sp.id])) ? " bad" : ""}" data-an="${sp.id}" value="${esc(w[sp.id] || "")}" placeholder="${esc(sp.name)}" title="${esc(sp.name)} (Gewicht ${esc(sp.gewicht)})">`).join("")}<span class="nga" data-gavg="${gi}"></span></div>`).join("")}</td>
-            <td class="nges"></td><td><input class="nz" data-az value="${esc(zOverride(f, st))}" size="9"><div class="nvs bnote"></div></td></tr>`;
+            <td class="nges"></td><td><input class="nz${noteOk(zOverride(f, st), true) ? "" : " bad"}" data-az value="${esc(zOverride(f, st))}" size="9"><div class="nvs bnote"></div></td></tr>`;
         }).join("") + `</tbody></table>`;
     } else if (sp.typ === "begr") {
       const ns = Object.keys(used).map(Number).sort((a, b) => a - b);
@@ -1285,7 +1302,7 @@
   });
   $("aMain").addEventListener("input", (e) => {
     const st = curSt(), sp = stepsFor(st)[A.step], t = e.target;
-    if (t.dataset.akn != null) { setKopf(st, t.dataset.akn, t.value.trim()); save(); updateStepBtn(); return; }
+    if (t.dataset.akn != null) { noteFeld(t, true); setKopf(st, t.dataset.akn, t.value.trim()); save(); updateStepBtn(); return; }
     if (t.dataset.an != null || t.dataset.az != null) {
       const tr = t.closest("tr"), f = D.faecher[+tr.dataset.j];
       notenEingabe(f, st, t); nbRowUpdate(tr, f, st); save(); updateStepBtn(); return;
@@ -1319,7 +1336,7 @@
   });
   function updateStepBtn() {
     const st = curSt(), b = $("aMain").querySelector(".steps button.on");
-    if (b && stepsFor(st)[A.step].typ === "noten") b.className = "on" + (notenOffen(st) ? "" : " ok");
+    if (b && stepsFor(st)[A.step].typ === "noten") b.className = "on" + (notenFalsch(st) ? " err" : notenOffen(st) ? "" : " ok");
   }
   function mergeBem(st) {
     const rest = (st.zeugnisBem || "").split("\n").filter((l) => !/^\s*\d+\)/.test(l)).join("\n").replace(/\s*-\/-\s*$/, "").trim();
@@ -1335,8 +1352,8 @@
     if (spid) {
       const w = (nb.werte[st.id] = nb.werte[st.id] || {});
       if (v) w[spid] = v; else delete w[spid];
-      t.classList.toggle("bad", isNaN(noteZahl(v)));
-    } else { if (v) nb.zeugnis[st.id] = v; else delete nb.zeugnis[st.id]; }
+      noteFeld(t);
+    } else { noteFeld(t, true); if (v) nb.zeugnis[st.id] = v; else delete nb.zeugnis[st.id]; }
   }
   /** Durchschnitte einer Zeile neu anzeigen (ohne neu zu zeichnen, Fokus bleibt) */
   function nbRowUpdate(tr, f, st) {
@@ -1354,7 +1371,7 @@
     const K = kopfNamen();
     let h = `<thead><tr><th class="nmn">Name</th>${K.map((n) => `<th class="sum">${esc(n)}</th>`).join("")}<th class="sum">im Zeugnis</th></tr></thead><tbody>`;
     D.students.forEach((st, r) => {
-      h += `<tr data-id="${st.id}"><td class="nmn"><b>${esc(st.nachname)}</b>, ${esc(st.vorname)}</td>${K.map((n, c) => `<td class="c"><input data-kn="${esc(n)}" data-r="${r}" data-c="${c}" value="${esc(kopfOf(st, n))}"></td>`).join("")}<td class="nwort">${K.map((n) => esc(V.notenWort(kopfOf(st, n)) || "–")).join(" · ")}</td></tr>`;
+      h += `<tr data-id="${st.id}"><td class="nmn"><b>${esc(st.nachname)}</b>, ${esc(st.vorname)}</td>${K.map((n, c) => `<td class="c"><input data-kn="${esc(n)}" data-r="${r}" data-c="${c}" value="${esc(kopfOf(st, n))}" class="${noteOk(kopfOf(st, n), true) ? "" : "bad"}"></td>`).join("")}<td class="nwort">${K.map((n) => esc(V.notenWort(kopfOf(st, n)) || "–")).join(" · ")}</td></tr>`;
     });
     $("nbTab").innerHTML = h + "</tbody>";
   }
@@ -1378,7 +1395,7 @@
       let c = 0;
       h += `<tr data-id="${st.id}" class="${ok ? "" : "na"}"><td class="nmn"><b>${esc(st.nachname)}</b>, ${esc(st.vorname)}</td>` +
         nb.gruppen.map((g, gi) => g.spalten.map((sp) => `<td class="c"><input data-n="${sp.id}" data-r="${r}" data-c="${c++}" value="${esc(w[sp.id] || "")}" class="${isNaN(noteZahl(w[sp.id])) ? "bad" : ""}"${ok ? "" : " disabled"}></td>`).join("") + `<td class="ga" data-gavg="${gi}"></td>`).join("") +
-        `<td class="nges"></td><td class="c"><input data-z data-r="${r}" data-c="${c++}" value="${esc(zOverride(f, st))}"${ok ? "" : " disabled"} title="leer = gerundeter Durchschnitt; eigene Note oder Text (z. B. befreit) überschreibt ihn"></td><td class="nwort"></td></tr>`;
+        `<td class="nges"></td><td class="c"><input data-z data-r="${r}" data-c="${c++}" value="${esc(zOverride(f, st))}" class="${noteOk(zOverride(f, st), true) ? "" : "bad"}"${ok ? "" : " disabled"} title="leer = gerundeter Durchschnitt; eigene Note oder Text (z. B. befreit) überschreibt ihn"></td><td class="nwort"></td></tr>`;
     });
     $("nbTab").innerHTML = h + "</tbody>";
     for (const tr of $("nbTab").querySelectorAll("tbody tr")) {
@@ -1392,7 +1409,7 @@
     const t = e.target;
     if (t.dataset.kn != null) {
       const tr = t.closest("tr"), st = D.students.find((s) => s.id === tr.dataset.id);
-      setKopf(st, t.dataset.kn, t.value.trim()); save();
+      noteFeld(t, true); setKopf(st, t.dataset.kn, t.value.trim()); save();
       tr.querySelector(".nwort").textContent = kopfNamen().map((n) => V.notenWort(kopfOf(st, n)) || "–").join(" · ");
       return;
     }
@@ -1468,6 +1485,27 @@
     const keep = dirtyZeug; save(); dirtyZeug = keep; // Generator zeigt die Änderung schon an
   };
 
+  /** Gibt es für dieses Kind eine unplausible Note? */
+  const notenFalsch = (st) => kopfNamen().some((n) => !noteOk(kopfOf(st, n), true)) ||
+    D.faecher.some((f) => f.nb && notenGilt(f, st) && (!noteOk(zOverride(f, st), true) || f.nb.gruppen.some((g) => g.spalten.some((sp) => !noteOk((f.nb.werte[st.id] || {})[sp.id])))));
+  /** Zusätzliche Einträge für die Prüfliste: unplausible Noten (Einzel-, Zeugnis- und Kopfnoten) */
+  window.ZG_extraMsgs = () => {
+    if (!D) return [];
+    const out = [];
+    for (const st of D.students) {
+      const who = `${st.vorname} ${st.nachname}`, zst = { nachname: st.nachname, vorname: st.vorname };
+      for (const n of kopfNamen()) { const v = kopfOf(st, n); if (!noteOk(v, true)) out.push({ level: "error", ziel: { typ: "note", st: zst }, text: `${who} · Kopfnote ${n}: „${v}“ ist keine gültige Note (1–6).` }); }
+      D.faecher.forEach((f, j) => {
+        if (!f.nb || !notenGilt(f, st)) return;
+        const w = f.nb.werte[st.id] || {}, schlecht = [];
+        for (const g of f.nb.gruppen) for (const sp of g.spalten) if (!noteOk(w[sp.id])) schlecht.push(`${sp.name} „${w[sp.id]}“`);
+        if (schlecht.length) out.push({ level: "error", ziel: { typ: "note", st: zst, fach: f.fach }, text: `${who} · ${f.fach}: keine gültige Note (1–6): ${schlecht.join(", ")}.` });
+        const z = zOverride(f, st);
+        if (!noteOk(z, true)) out.push({ level: "error", ziel: { typ: "note", st: zst, fach: f.fach }, text: `${who} · ${f.fach}: Zeugnisnote „${z}“ ist keine gültige Note (1–6).` });
+      });
+    }
+    return out;
+  };
   /** Prüfliste (Reiter Zeugnisse): Klick auf einen Eintrag springt in den Assistenten an die Stelle, an der man es ändert. */
   window.ZG_onMsg = (z) => {
     const st = z.st && D.students.find((s) => s.nachname === z.st.nachname && s.vorname === z.st.vorname);
@@ -1477,7 +1515,8 @@
     if (j == null && z.fach) j = D.faecher.findIndex((f) => f.fach === z.fach);
     const fachStep = j != null && j >= 0 ? steps.findIndex((x) => x.typ === "fach" && x.j === j) : -1;
     let step = 0, row = 0, fokus = null;
-    if (z.typ === "bem") { step = steps.findIndex((x) => x.typ === "bem"); fokus = "#aBem"; }
+    if (z.typ === "note") { step = steps.findIndex((x) => x.typ === "noten"); fokus = "input.bad"; }
+    else if (z.typ === "bem") { step = steps.findIndex((x) => x.typ === "bem"); fokus = "#aBem"; }
     else if (z.typ === "begr") {
       if (fachStep >= 0) { step = fachStep; fokus = "textarea[data-begr]"; }
       else { step = steps.findIndex((x) => x.typ === "begr"); }

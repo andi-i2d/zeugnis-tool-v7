@@ -3061,7 +3061,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
 
   // ------------------------------------------------ Prüfliste
   function renderMessages() {
-    const ms = [...state.excel.messages, ...C.checkStudents(state.excel)].filter((m) => m.level !== "info" || !/übersprungen/.test(m.text));
+    const ms = [...state.excel.messages, ...C.checkStudents(state.excel), ...(window.ZG_extraMsgs ? window.ZG_extraMsgs() : [])].filter((m) => m.level !== "info" || !/übersprungen/.test(m.text));
     const order = { error: 0, warn: 1, info: 2 };
     ms.sort((a, b) => order[a.level] - order[b.level]);
     state.msgs = ms;
