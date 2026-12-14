@@ -6,15 +6,15 @@ Die ganze Arbeit passiert im Browser: Schülerliste, Bewertungen, nf-Begründung
 
 ## Ablauf
 1. **Start:** „Neue Klasse anlegen“ (Klasse, Vorlage der Klassenstufe, Zeugnisart, Schuljahr) **oder** eine vorhandene Kompetenz-Excel öffnen **oder** eine Klassendaten-CSV öffnen. Das geht mit V7-Excel und mit älteren Lehrer-Excel.
-2. **Schüler:innen:** Name, Klasse, Rel/Ethik, Wahlfach, Fehltage (Halbjahr und Jahr), interne Notiz und **Zeugnis** (Kompetenzen, Noten oder beides; „Zeugnis für alle“ setzt es für die ganze Klasse). **CSV importieren und exportieren** (Semikolon, UTF-8, öffnet direkt in Excel). Beim Import werden Personen mit gleichem Namen aktualisiert und neue ergänzt.
+2. **Schüler:innen:** Name, Klasse, Rel/Ethik, Wahlfach, Fehltage (Halbjahr und Jahr), interne Notiz und **Zeugnis** (Kompetenzen, Noten oder beides; „Zeugnis für alle“ setzt es für die ganze Klasse). **Klassenliste importieren und exportieren (CSV)** (Semikolon, UTF-8, öffnet direkt in Excel). Beim Import werden Personen mit gleichem Namen aktualisiert und neue ergänzt.
 3. **Assistent** (geführte Eingabe, Kind für Kind): Daten → jedes Fach → nf-Begründungen → Zeugnisbemerkung. Religion/Ethik und Wahlfach bestimmen, welche Fächer abgefragt werden.
    - Bewertung per Klick oder Taste: **0–8**, **N** = nf, **Umschalt+N** = nf mit der nächsten freien Nummer, **G** = ng, **Entf** = leer, **↑ ↓** Zeile, **Bild ↓ / Bild ↑** nächstes oder voriges Fach.
    - Bei nf erscheint das Feld für die Begründung, mit Textbausteinen. Die Nummer gilt für das Kind in allen Fächern.
    - **Textfeld statt Tabelle:** Je Kind und Fach lässt sich die Kompetenztabelle durch einen freien Text ersetzen, z. B. ein Fördergutachten. Eine Leerzeile beginnt einen neuen Absatz. Im Zeugnis steht dann der Fachname und darunter der Text. Bereits eingetragene Bewertungen bleiben gespeichert, erscheinen aber nicht. Medienkompetenz bleibt eine Tabelle.
-4. **Tabelle:** Alle Kinder × Kompetenzen eines Fachs auf einen Blick, wie in Excel (Pfeiltasten und Enter). Hier gibt es auch **Kompetenzen als CSV** zum Export und Import (Fach; Bereich; Kompetenz), um die Fächer und Texte anzupassen.
+4. **Tabelle:** Alle Kinder × Kompetenzen eines Fachs auf einen Blick, wie in Excel (Pfeiltasten und Enter). Die Kompetenzen-CSV zum Anpassen von Fächern und Texten liegt im Admin-Bereich (Reiter Einstellungen).
 5. **Noten:** Notenbuch je Fach (siehe unten).
 6. **Bemerkungen:** Begründungen (automatisch), Zeugnisbemerkung und Prüfung. Ein Knopf übernimmt die Begründungen in alle leeren Bemerkungen.
-7. **Zeugnisse:** Vorschau, Drucken / PDF und Word wie im Zeugnis-Generator. Werte und Bemerkungen, die hier geändert werden, gehen in die Daten zurück. Rechts stehen nur Fächer, Bemerkung und Prüfliste; Schule, Logo und Wappen, Zeugnisdatum, Fehlzeiten und Bereichsüberschriften stehen unter **Einstellungen** (Zeugnisart und Schuljahr unter „Schüler:innen“).
+7. **Zeugnisse:** Vorschau, Drucken / PDF und Word wie im Zeugnis-Generator. Werte und Bemerkungen, die hier geändert werden, gehen in die Daten zurück. Rechts stehen nur Fächer, Bemerkung und Prüfliste; Schule, Logo und Wappen, Zeugnisdatum, Fehlzeiten und Bereichsüberschriften stehen unter **Einstellungen**, dort auch die Word-Mustervorlage (Zeugnisart und Schuljahr unter „Schüler:innen“).
 
 ## Kompetenzen oder Noten (gilt für die ganze Klasse)
 Beim Anlegen der Klasse (Start) oder unter „Schüler:innen“ wählt man die **Bewertung**:
@@ -54,6 +54,7 @@ Oben steht die **aktuelle Klasse** mit Stand und dem Knopf „Weiter im Assisten
 
 ## Admin: Fächer und Kompetenzen bearbeiten
 Im Reiter **Einstellungen**, Karte **„Admin: Fächer und Kompetenzen bearbeiten“** (Bild: `screenshot_admin.png`):
+- **Kompetenzen der Klasse als CSV** exportieren bzw. **aus CSV** übernehmen (Fach; Bereich; Kompetenz; Bewertungen gleicher Texte bleiben erhalten).
 - Oben wählen, was bearbeitet wird: die **aktuelle Klasse** oder eine **Vorlage einer Klassenstufe**. Dann **„Bearbeiten freischalten“**. Die Sperre schützt nur vor versehentlichen Änderungen, sie ist kein Passwortschutz.
 - **Fächer:** links umbenennen (Fachname), mit ▲▼ sortieren (Reihenfolge im Zeugnis), mit „+ Fach“ ergänzen, mit „Fach löschen“ entfernen.
 - **Kompetenzen:** rechts Text ändern, mit ▲▼ verschieben, mit ＋ darunter einfügen, mit 🗑 löschen. Die Bereichsüberschrift steht nur in der ersten Zeile eines Bereichs, die folgenden Zeilen zeigen grau „wie oben“. Eine Überschrift in eine Zeile schreiben beginnt dort einen neuen Bereich.

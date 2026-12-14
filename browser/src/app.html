@@ -7,8 +7,7 @@
   body.bmode:not(.t-zeug) #app { display:none !important; }
   body.bmode header.top > :not(.brand) { display:none !important; }
   body.bmode.t-zeug header.top > #btnPrintOne, body.bmode.t-zeug header.top > #btnPrintSel,
-  body.bmode.t-zeug header.top > #btnDocxOne, body.bmode.t-zeug header.top > #btnDocx,
-  body.bmode.t-zeug header.top > label.file:has(#inMuster) { display:inline-flex !important; }
+  body.bmode.t-zeug header.top > #btnDocxOne, body.bmode.t-zeug header.top > #btnDocx { display:inline-flex !important; }
   body.bmode header.top { position:static; }
   nav.btabs { position:sticky; top:0; z-index:6; background:#fff; border-bottom:1px solid var(--line); display:flex; gap:4px; align-items:center; padding:6px 12px; flex-wrap:wrap; }
   nav.btabs .tab { font:inherit; border:0; background:none; padding:7px 12px; border-radius:8px; cursor:pointer; color:var(--ink); }
@@ -228,7 +227,7 @@
           <label>Schuljahr <input id="nJahr" size="9"></label>
         </div>
         <div class="brow"><button class="btn primary" id="nLos">Klasse anlegen</button></div>
-        <div class="bnote">Danach unter „Schüler:innen“ die Namen eintragen oder eine CSV-Liste importieren.</div>
+        <div class="bnote">Danach unter „Schüler:innen“ die Namen eintragen oder die Klassenliste (CSV) importieren.</div>
       </div>
     </details>
 
@@ -281,8 +280,8 @@
       <label>Schuljahr <input id="mJahr" size="9"></label>
       <span style="flex:1"></span>
       <button class="btn" id="sAdd">+ Schüler:in</button>
-      <label class="file btn">CSV importieren …<input type="file" id="sCsvIn" accept=".csv,.txt"></label>
-      <button class="btn" id="sCsvOut">CSV exportieren</button>
+      <label class="file btn" title="Klassenliste (Namen, Rel/Ethik, Wahlfach, Fehltage) aus einer CSV übernehmen">Klassenliste importieren (CSV) …<input type="file" id="sCsvIn" accept=".csv,.txt"></label>
+      <button class="btn" id="sCsvOut" title="Klassenliste als CSV speichern (öffnet in Excel)">Klassenliste exportieren (CSV)</button>
     </div>
     <div class="bnote">CSV mit Semikolon, wie Excel sie speichert („CSV UTF-8“). Spalten: Klasse; Name; Vorname; Rel/Ethik; Wahlfach; e; ue; versp. (Halbjahr); e; ue; versp. (Jahr); Notiz. Beim Import werden vorhandene Personen (gleicher Name) aktualisiert und neue ergänzt.</div>
   </div>
@@ -302,8 +301,6 @@
     <div class="brow">
       <label>Fach <select id="gFach"></select></label>
       <span style="flex:1"></span>
-      <button class="btn" id="kCsvOut" title="Fächer, Bereiche und Kompetenztexte als CSV">Kompetenzen als CSV</button>
-      <label class="file btn" title="Fächer und Kompetenztexte aus CSV übernehmen (Bewertungen gleicher Texte bleiben erhalten)">Kompetenzen aus CSV …<input type="file" id="kCsvIn" accept=".csv,.txt"></label>
     </div>
     <div class="bnote">Werte: 0–8, ng, nf (= Begründung 1), nf 2 … nf 10. Pfeiltasten und Enter bewegen. Gestreift = Fach gilt nicht für diese Person (Rel/Ethik, Wahlfach, Notenzeugnis ohne Kompetenzen). Grau = Person hat in diesem Fach „Text statt Tabelle“. Rot = nf ohne Begründung (im Assistenten eintragen).</div>
   </div>
@@ -338,6 +335,9 @@
       <h3>Wappen (links) und Logo (rechts)</h3>
       <div class="brow" id="eBilder"></div>
       <div class="bnote">Gilt für Vorschau, PDF und Word.</div>
+      <h3>Word-Mustervorlage</h3>
+      <div class="brow" id="eMusterMount"></div>
+      <div class="bnote">Formatierung für den Word-Export (.docx). Ohne eigene Datei gilt die eingebaute Vorlage. Eine gewählte Datei gilt, bis die Seite geschlossen wird.</div>
     </div>
     <div class="bcard">
       <h2>Textbausteine für nf-Begründungen</h2>
@@ -367,6 +367,9 @@
     <div class="brow"><h2 style="margin:0">Admin: Fächer und Kompetenzen bearbeiten</h2><span style="flex:1"></span>
       <label>Bearbeiten: <select id="adZiel"></select></label>
       <button class="btn" id="adLock">🔒 Bearbeiten freischalten</button></div>
+    <div class="brow" style="margin-top:6px"><span class="bnote" style="flex:1;margin:0">Fächer und Kompetenzen der aktuellen Klasse als CSV sichern oder aus einer CSV übernehmen (Bewertungen gleicher Texte bleiben erhalten):</span>
+      <button class="btn" id="kCsvOut" title="Fächer, Bereiche und Kompetenztexte als CSV">Kompetenzen der Klasse als CSV</button>
+      <label class="file btn" title="Fächer und Kompetenztexte aus CSV übernehmen (Bewertungen gleicher Texte bleiben erhalten)">Kompetenzen der Klasse aus CSV …<input type="file" id="kCsvIn" accept=".csv,.txt"></label></div>
     <div class="bnote">Hier lassen sich Fächer umbenennen, sortieren, löschen und ergänzen, ebenso die Kompetenzen und Bereichsüberschriften eines Fachs. „Aktuelle Klasse“ ändert die geöffnete Klasse (Bewertungen wandern mit, beim Löschen gehen die Bewertungen dieser Zeile verloren). Eine <b>Vorlage</b> ändern wirkt erst auf Klassen, die danach aus ihr angelegt werden. Die Sperre schützt nur vor versehentlichen Änderungen, sie ist kein Passwortschutz.</div>
     <div id="adBody" class="adb"></div>
   </div>

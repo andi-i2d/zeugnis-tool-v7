@@ -18,6 +18,7 @@
     if (zm) for (const id of ["sDatum", "sDatumFest", "sFehl"]) { const l = $(id) && $(id).closest("label"); if (l) zm.appendChild(l); }
     const bt = $("btable"), bd = bt && bt.closest("details");
     if (bm && bd) { bd.querySelectorAll("p").forEach((x) => bm.appendChild(x)); bm.appendChild(bt); }
+    const mu = $("inMuster") && $("inMuster").closest("label"); if (mu && $("eMusterMount")) $("eMusterMount").appendChild(mu);
     for (const el of [$("imgPanel"), $("sArt") && $("sArt").closest("details"), bd]) { const pn = el && el.closest(".panel"); if (pn) pn.style.display = "none"; }
   })();
   const ART = ["Halbjahreszeugnis", "Jahreszeugnis"];
@@ -1036,7 +1037,7 @@
       alert(`${r.neu} neu, ${r.akt} aktualisiert.`);
     } catch (err) { alert("CSV konnte nicht gelesen werden: " + err.message); }
   });
-  $("sCsvOut").addEventListener("click", () => download(new TextEncoder().encode(schuelerCsv()), `Schuelerliste_${(D.klasse || "Klasse").replace(/\s+/g, "_")}.csv`, "text/csv;charset=utf-8"));
+  $("sCsvOut").addEventListener("click", () => download(new TextEncoder().encode(schuelerCsv()), `Klassenliste_${(D.klasse || "Klasse").replace(/\s+/g, "_")}.csv`, "text/csv;charset=utf-8"));
   $("dCsvOut").addEventListener("click", () => D && download(new TextEncoder().encode(datenCsv()), `Klassendaten_${(D.klasse || "Klasse").replace(/\s+/g, "_")}.csv`, "text/csv;charset=utf-8"));
   $("dCsvIn").addEventListener("change", async (e) => {
     const f = e.target.files[0]; e.target.value = ""; if (!f) return;
@@ -1058,7 +1059,7 @@
       const buf = new Uint8Array(await f.arrayBuffer());
       let text = new TextDecoder("utf-8").decode(buf);
       if (text.includes("�")) text = new TextDecoder("windows-1252").decode(buf);
-      const n = kompAusCsv(text); save(); renderGrid(); alert(`${n} Fächer übernommen.`);
+      const n = kompAusCsv(text); save(); if (tab === "einst") renderEinst(); else renderGrid(); alert(`${n} Fächer übernommen.`);
     } catch (err) { alert("CSV konnte nicht gelesen werden: " + err.message); }
   });
 
@@ -1111,7 +1112,7 @@
   const stepsFor = (st) => [{ typ: "daten" }, ...D.faecher.map((f, j) => ({ typ: "fach", j })).filter((x) => kompGilt(D.faecher[x.j], st)),
     ...(notenKlasse() ? [{ typ: "noten" }] : [{ typ: "begr" }]), { typ: "bem" }];
   function renderAssist() {
-    if (!D.students.length) { $("aList").innerHTML = ""; $("aMain").innerHTML = `<div class="acard">Noch keine Schüler:innen. Bitte zuerst unter „Schüler:innen“ eintragen oder eine CSV importieren.</div>`; return; }
+    if (!D.students.length) { $("aList").innerHTML = ""; $("aMain").innerHTML = `<div class="acard">Noch keine Schüler:innen. Bitte zuerst unter „Schüler:innen“ eintragen oder die Klassenliste (CSV) importieren.</div>`; return; }
     if (!D.students.some((s) => s.id === A.sid)) { A.sid = D.students[0].id; A.step = 0; A.row = 0; }
     $("aList").innerHTML = D.students.map((s) => {
       const p = personStatus(s);
