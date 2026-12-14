@@ -1,0 +1,50 @@
+const { chromium } = require('/opt/node-tools/node_modules/playwright');
+const fs = require('fs');
+const OUT = process.cwd() + '/g/'; const meta = {};
+(async () => {
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: 1920, height: 1080 } });
+  const p = await ctx.newPage();
+  p.on('dialog', d => { console.log('DIALOG', d.message().slice(0, 120)); d.accept(); }); p.on('pageerror', e => console.log('ERR', e.message));
+  const W = ms => p.waitForTimeout(ms);
+  async function box(t) { if (!t) return null; const l = typeof t === 'string' ? p.locator(t).first() : t; const r = await l.boundingBox(); return r && { x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), h: Math.round(r.height) }; }
+  async function shot(name, target, extra) { await W(300); const bb = await box(target); await p.screenshot({ path: OUT + name + '.png' }); meta[name] = { box: bb, ...(extra || {}) }; console.log(name, JSON.stringify(bb)); }
+  const setOpen = async (t, o) => { await p.evaluate(([t, o]) => { const s = [...document.querySelectorAll('summary')].find(x => x.innerText.includes(t)); s.parentElement.open = o; }, [t, o]); await W(400); };
+  await p.goto('file://' + process.cwd() + '/Zeugnis-Generator_V7_DEMO.html'); await W(1200);
+  await shot('01_start', '#btnVorlage2', { demo: await box('#btnDemo') });
+  await p.click('#btnVorlage2'); await W(700);
+  await p.fill('#vKlasse', '5d').catch(()=>{});
+  await shot('02_vorlage', '#vLos');
+  console.log(await p.evaluate(() => document.querySelector('#dlgVorlage').innerText));
+  await p.keyboard.press('Escape'); await W(400);
+  await p.evaluate(() => { const d = document.querySelector('#dlgVorlage'); if (d.open) d.close(); });
+  await p.click('#btnDemo'); await W(2500);
+  await shot('10_geladen', '#slist');
+  await setOpen('Prüfliste', true);
+  await p.evaluate(() => { const s = [...document.querySelectorAll('summary')].find(x => x.innerText.includes('Prüfliste')); s.scrollIntoView({block:'start'}); });
+  await shot('11_pruef', p.locator('summary', { hasText: 'Prüfliste' }));
+  await setOpen('Prüfliste', false);
+  await p.locator('#slist').getByText('Weber, Finn').click(); await W(1200);
+  // scroll preview to Mathematik
+  const ok = await p.evaluate(() => { const e = [...document.querySelectorAll('#preview *')].find(x => x.children.length === 0 && /^Mathematik:/.test(x.textContent.trim())); if (!e) return false; e.scrollIntoView({ block: 'start' }); window.scrollBy(0,-120); return true; });
+  console.log('mathe scroll', ok);
+  await shot('12_finn', null);
+  await p.evaluate(() => window.scrollTo(0,0));
+  await p.locator('#slist').getByText('Kovač, Luka').click(); await W(1200);
+  const inp = p.locator('#preview input, #preview select').nth(3);
+  console.log('inputs', await p.locator('#preview input, #preview select').count());
+  await inp.fill('5').catch(e=>console.log('fill',e.message)); await inp.press('Tab').catch(()=>{}); await W(800); await inp.evaluate(e => e.scrollIntoView({ block: 'center' })); await W(400);
+  await shot('13_luka', inp);
+  await p.evaluate(() => { const e = [...document.querySelectorAll('#preview *')].find(x => x.children.length === 0 && /^Sport:/.test(x.textContent.trim())); if (e) { e.scrollIntoView({ block: 'start' }); window.scrollBy(0,-150);} });
+  await shot('14_luka_sport', null);
+  await p.evaluate(() => window.scrollTo(0,0));
+  await shot('15_xlsx', '#btnXlsx');
+  await setOpen('Logo & Wappen', true); await setOpen('Einstellungen', true);
+  await p.evaluate(() => document.querySelector('#imgPanel').scrollIntoView({ block: 'start' }));
+  await shot('16_logo', '#imgPanel');
+  await setOpen('Logo & Wappen', false); await setOpen('Einstellungen', false);
+  await shot('17_print', '#btnPrintSel');
+  await shot('18_word', '#btnDocx');
+  fs.writeFileSync(OUT + 'meta.json', JSON.stringify(meta, null, 1));
+  await b.close();
+})();

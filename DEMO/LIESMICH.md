@@ -29,6 +29,9 @@ Alles ist frei erfunden: die Sonnenberg-Realschule plus in Musterstadt mit eigen
 
 Ordner `browser/` (dieselben Daten als Dateien): `Demo_Klassendaten_5d.csv` (Kompetenzklasse 5d), `Demo_Klasse_6c_Noten.json` (Notenklasse 6c als Datenbank-Datei, auch als CSV und `6c_JZ_Noten_Demo.xlsx`), `Demo_Schuelerliste_5d.csv` und `Demo_Einstellungen_Sonnenberg.json` (Schule, Bilder, Vorlagen Kl. 5/6, Textbausteine).
 
+## Klick-Tutorials
+Im Ordner `tutorial/` zeigen zwei Schritt-für-Schritt-Anleitungen den ganzen Ablauf einer Zeugniserstellung mit beiden Demos, mit den Rollen der Lehrkräfte: `Tutorial_Zeugnis-Tool_V7_Browser.html` und `Tutorial_Zeugnis-Generator_V7.html` (je etwa 4–5 Minuten, offline, Bilder eingebaut). Siehe `tutorial/LIESMICH.md`.
+
 ## Neu bauen
 Im Ordner V7: `node DEMO/build_demo.js` (Generator-Demo) und `node DEMO/build_browser_demo.js` (Browser-Demo); beide brauchen wie `build.js` die node_modules xlsx und jszip. Das Skript nimmt die aktuellen V7-Quellen und tauscht nur Schule, Bilder, Mustervorlage und Browser-Speicher aus.
 - Die Demo-Excel `5d_JZ_Demo_26_27.xlsx` und die Demo-Mustervorlage liegen fertig bei (die Erzeugungsskripte brauchen echte Ausgangsdateien und sind deshalb nicht im Repository).

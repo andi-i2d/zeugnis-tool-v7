@@ -36,6 +36,8 @@ Gut zu wissen:
 
 Ausführliche Anleitungen: [Browser-Version](browser/LIESMICH.md) · [Generator](LIESMICH.md) · [Demo-Klassen](DEMO/LIESMICH.md)
 
+**Klick-Tutorials** (je etwa 4–5 Minuten, mit den Rollen Klassenleitung, Fachlehrkräfte, Schulleitung/Admin): [Browser-Version](DEMO/tutorial/Tutorial_Zeugnis-Tool_V7_Browser.html) · [Generator](DEMO/tutorial/Tutorial_Zeugnis-Generator_V7.html). Datei herunterladen („Download raw file“) und per Doppelklick öffnen, mehr dazu in [DEMO/tutorial](DEMO/tutorial/LIESMICH.md).
+
 ## Weiterentwickeln
 
 Wie der Code aufgebaut ist, wie man die Dateien neu baut und was dabei zu beachten ist: [**ENTWICKLUNG.md**](ENTWICKLUNG.md).
