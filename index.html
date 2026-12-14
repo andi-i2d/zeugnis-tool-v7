@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeugnis-Tool V7 · Innovation2Didactics</title>
+<meta name="description" content="Zeugnisse mit Kompetenzbewertung oder Noten: eine HTML-Datei, offline, kostenlos für Schulen. Demos und Klick-Tutorials direkt im Browser.">
+<style>
+:root{--or:#FC6933;--btn:#E85A24;--blau:#245A89;--teal:#4D888E;--tealh:#e3f0ef;--txt:#1f2937;--mut:#64748b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--txt);background:#f2f5f5;line-height:1.5}
+.wrap{max-width:960px;margin:0 auto;padding:28px 20px 40px}
+.banner{display:block;width:100%;max-width:640px;margin:0 auto 18px;border-radius:12px}
+h1{color:var(--blau);font-size:30px;margin:6px 0 4px;text-align:center}
+.lead{text-align:center;color:#334155;max-width:720px;margin:0 auto 6px}
+.pills{text-align:center;margin:10px 0 26px;font-size:14px;color:var(--teal);font-weight:600}
+h2{font-size:19px;color:var(--blau);margin:28px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:#fff;border-radius:14px;padding:18px 20px;box-shadow:0 2px 10px rgba(15,23,42,.08);display:flex;flex-direction:column;gap:8px;border-top:4px solid var(--c,var(--teal))}
+.card h3{margin:0;font-size:17px}
+.card p{margin:0;font-size:14px;color:#475569;flex:1}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+a.b{display:inline-block;text-decoration:none;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:600;border:1px solid #cbd5e1;color:var(--txt);background:#fff}
+a.b.p{background:var(--btn);border-color:var(--btn);color:#fff}
+a.b:hover{filter:brightness(.95)}
+.star{color:var(--btn);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+video{width:100%;border-radius:12px;box-shadow:0 2px 10px rgba(15,23,42,.12);background:#000}
+.hint{font-size:13.5px;color:var(--mut)}
+footer{margin-top:34px;font-size:13px;color:var(--mut);text-align:center}
+footer a{color:var(--blau)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="https://www.i2d.info"><img class="banner" src="docs/media/i2d_banner.jpg" alt="Innovation2Didactics"></a>
+  <h1>Zeugnis-Tool V7</h1>
+  <p class="lead">Zeugnisse mit Kompetenzbewertung oder Noten für Schulen. Eine einzige HTML-Datei, keine Installation, keine Plattform. Die Daten bleiben auf dem eigenen Rechner.</p>
+  <div class="pills">kostenlos für Schulen · offline · quelloffen · Kompetenzen anpassbar</div>
+
+  <h2>Klick-Tutorials (je etwa 4–5 Minuten)</h2>
+  <div class="grid">
+    <div class="card" style="--c:var(--btn)">
+      <h3>Zeugnis-Tool V7 (Browser)</h3>
+      <p>Einrichten, Klasse anlegen, gemeinsam eintragen (Assistent, Tabelle, Notenbuch), Bemerkungen, Prüfliste, PDF. Mit den Rollen Admin, Klassenleitung, Fachlehrkräfte und Schulleitung.</p>
+      <div class="btns"><a class="b p" href="DEMO/tutorial/Tutorial_Zeugnis-Tool_V7_Browser.html">Tutorial starten</a></div>
+    </div>
+    <div class="card" style="--c:var(--teal)">
+      <h3>Zeugnis-Generator V7 (Excel)</h3>
+      <p>Kompetenz-Excel anlegen, Fachlehrkräfte tragen ein, Kontrolle und Bemerkungen, im Generator prüfen, PDF und Word, Durchsicht durch die Schulleitung.</p>
+      <div class="btns"><a class="b p" href="DEMO/tutorial/Tutorial_Zeugnis-Generator_V7.html">Tutorial starten</a></div>
+    </div>
+  </div>
+
+  <h2>Demos direkt im Browser ausprobieren</h2>
+  <div class="grid">
+    <div class="card" style="--c:var(--btn)">
+      <span class="star">Für den Einstieg empfohlen</span>
+      <h3>Zeugnis-Tool V7 (Browser)</h3>
+      <p>Alles in einem: Klasse anlegen, Bewertungen oder Noten im Assistenten eintragen, Zeugnisse als PDF und Word. Auf der Startseite „Demo-Klasse 5d“ oder „6c“ laden.</p>
+      <div class="btns"><a class="b p" href="DEMO/Zeugnis-Tool_V7_Browser_DEMO.html">Demo öffnen</a><a class="b" href="https://github.com/andi-i2d/zeugnis-tool-v7/releases/latest/download/Zeugnis-Tool_V7_Browser_DEMO.html">Herunterladen</a></div>
+    </div>
+    <div class="card" style="--c:var(--teal)">
+      <h3>Zeugnis-Generator V7</h3>
+      <p>Für Schulen, die mit der Kompetenz-Excel arbeiten: Excel einlesen, Zeugnisse als PDF und Word. „Demo-Klasse 5d laden“ klicken.</p>
+      <div class="btns"><a class="b p" href="DEMO/Zeugnis-Generator_V7_DEMO.html">Demo öffnen</a><a class="b" href="https://github.com/andi-i2d/zeugnis-tool-v7/releases/latest/download/Zeugnis-Generator_V7_DEMO.html">Herunterladen</a></div>
+    </div>
+  </div>
+  <p class="hint">Auch online geöffnet läuft alles nur in diesem Browser: Eingaben werden nicht hochgeladen. Für den Einsatz in der Schule die Datei herunterladen und per Doppelklick öffnen (Microsoft Edge oder Google Chrome). Schule, Namen und Bewertungen in den Demos sind frei erfunden.</p>
+
+  <h2>Teaser-Video</h2>
+  <video controls preload="metadata" poster="docs/media/teaser_vorschau.jpg" src="docs/media/Teaser_Zeugnis-Tool_V7.mp4"></video>
+
+  <footer>Ein Werkzeug von <a href="https://www.i2d.info">Innovation2Didactics</a> · <a href="https://github.com/andi-i2d/zeugnis-tool-v7">Quellcode auf GitHub</a> · freie Software (AGPLv3)</footer>
+</div>
+</body>
+</html>

@@ -25,6 +25,8 @@ https://github.com/user-attachments/assets/97023196-2f64-4b89-b675-2ac237e8bc38
 
 Ein Klick auf den Namen lädt die Datei herunter. Alle Versionen stehen unter [Releases](https://github.com/andi-i2d/zeugnis-tool-v7/releases).
 
+**Ohne Download ausprobieren:** [Startseite mit Demos und Tutorials](https://andi-i2d.github.io/zeugnis-tool-v7/) · Demo direkt öffnen: [Browser-Version](https://andi-i2d.github.io/zeugnis-tool-v7/DEMO/Zeugnis-Tool_V7_Browser_DEMO.html) · [Generator](https://andi-i2d.github.io/zeugnis-tool-v7/DEMO/Zeugnis-Generator_V7_DEMO.html)
+
 **2. Doppelklick auf die heruntergeladene Datei.** Sie öffnet sich im Browser (Microsoft Edge oder Google Chrome). Ab jetzt geht alles offline.
 
 **3. Ausprobieren:** Auf der Startseite „Demo-Klasse 5d laden (Kompetenzen)“ oder „Demo-Klasse 6c laden (Noten)“ klicken.
@@ -36,7 +38,7 @@ Gut zu wissen:
 
 Ausführliche Anleitungen: [Browser-Version](browser/LIESMICH.md) · [Generator](LIESMICH.md) · [Demo-Klassen](DEMO/LIESMICH.md)
 
-**Klick-Tutorials** (je etwa 4–5 Minuten, mit den Rollen Klassenleitung, Fachlehrkräfte, Schulleitung/Admin): [Browser-Version](DEMO/tutorial/Tutorial_Zeugnis-Tool_V7_Browser.html) · [Generator](DEMO/tutorial/Tutorial_Zeugnis-Generator_V7.html). Datei herunterladen („Download raw file“) und per Doppelklick öffnen, mehr dazu in [DEMO/tutorial](DEMO/tutorial/LIESMICH.md).
+**Klick-Tutorials** (je etwa 4–5 Minuten, mit den Rollen Klassenleitung, Fachlehrkräfte, Schulleitung/Admin), direkt im Browser: [Browser-Version](https://andi-i2d.github.io/zeugnis-tool-v7/DEMO/tutorial/Tutorial_Zeugnis-Tool_V7_Browser.html) · [Generator](https://andi-i2d.github.io/zeugnis-tool-v7/DEMO/tutorial/Tutorial_Zeugnis-Generator_V7.html). Mehr dazu in [DEMO/tutorial](DEMO/tutorial/LIESMICH.md).
 
 ## Weiterentwickeln
 
