@@ -9,6 +9,17 @@
   const norm = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
   const LSKEY = "zv7b:daten";
   const NFMAX = 10;
+
+  // Doppelte Einstellungen aus der Seitenleiste „Zeugnisse“ entfernen: Schule, Logo/Wappen, Zeugnisart und
+  // Schuljahr stehen schon unter „Einstellungen“ bzw. „Schüler:innen“. Datum, Fehlzeiten und Bereichsüberschriften
+  // gibt es nur dort, sie wandern in den Reiter „Einstellungen“ (dieselben Felder, nur verschoben).
+  (function () {
+    const zm = $("eZeugMount"), bm = $("eBerMount");
+    if (zm) for (const id of ["sDatum", "sDatumFest", "sFehl"]) { const l = $(id) && $(id).closest("label"); if (l) zm.appendChild(l); }
+    const bt = $("btable"), bd = bt && bt.closest("details");
+    if (bm && bd) { bd.querySelectorAll("p").forEach((x) => bm.appendChild(x)); bm.appendChild(bt); }
+    for (const el of [$("imgPanel"), $("sArt") && $("sArt").closest("details"), bd]) { const pn = el && el.closest(".panel"); if (pn) pn.style.display = "none"; }
+  })();
   const ART = ["Halbjahreszeugnis", "Jahreszeugnis"];
 
   // ------------------------------------------------------------------ Einstellungen (Vorlagen, Textbausteine, Listen)
@@ -903,9 +914,11 @@
     for (const b of document.querySelectorAll("#bTabs .tab")) { b.classList.toggle("on", b.dataset.tab === t); b.disabled = !D && b.dataset.tab !== "start" && b.dataset.tab !== "einst"; }
     for (const s of document.querySelectorAll("section.bt")) s.hidden = s.id !== "tab-" + t;
     $("bSaveX").disabled = !D;
-    ({ start: renderStart, schueler: renderSchueler, assist: renderAssist, tabelle: renderGrid, noten: renderNoten, bem: renderBem, zeug: openZeugnisse, einst: renderEinst })[t]();
+    ({ start: renderStart, schueler: renderSchueler, assist: renderAssist, tabelle: renderGrid, noten: renderNoten, bem: renderBem, zeug: openZeugnisse, einst: einstTab })[t]();
     window.scrollTo(0, 0);
   }
+  /** Einstellungen: Datum, Fehlzeiten und Bereichsüberschriften gehören zum eingebauten Generator und brauchen eine geladene Klasse */
+  function einstTab() { renderEinst(); $("eZeugGrid").style.display = D ? "" : "none"; if (D) openZeugnisse(); }
   /** Notenklasse: Reiter „Noten“ statt „Tabelle“ (CSS) */
   function modusKlasse() { document.body.classList.toggle("nmode", notenKlasse()); }
   $("bTabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b && !b.disabled) showTab(b.dataset.tab); });

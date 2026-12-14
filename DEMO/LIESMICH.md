@@ -24,6 +24,12 @@ Alles ist frei erfunden: die Sonnenberg-Realschule plus in Musterstadt mit eigen
 | Sophie Wagner | LRS: nf in den Rechtschreib-Zeilen + weitere Bemerkung |
 | Elin Lindqvist | gute Leistungen, unauffällig |
 
+## Demo- und Produktiv-Modus
+Beide DEMO-Dateien haben auf der Startseite einen Schalter **Modus: Demo | Produktiv**.
+- **Demo:** erfundene Schule, Demo-Klassen per Knopf, Kennzeichnung „DEMO“ im Kopf, eigener Browser-Speicher.
+- **Produktiv:** ohne Demo-Knöpfe und ohne „DEMO“ im Kopf, für echte Klassen. Er nutzt denselben Browser-Speicher wie die normale (selbst gebaute) Fassung; Demo-Daten und echte Daten bleiben getrennt. Schulname, Wappen und Logo unter „Einstellungen“ festlegen oder eine Einstellungen-JSON importieren.
+Der Modus bleibt im Browser gespeichert (je Werkzeug eigener Schlüssel `zv7b-modus` bzw. `zv7g-modus`). Umsetzung: `DEMO/modus.js`, eingebunden von beiden Build-Skripten.
+
 ## Demo für die Browser-Version
 **Starten:** `Zeugnis-Tool_V7_Browser_DEMO.html` per Doppelklick öffnen und auf der Startseite **„Demo-Klasse 5d laden (Kompetenzen)“** oder **„Demo-Klasse 6c laden (Noten)“** klicken. Beide Klassen sind eingebaut; Schule, Wappen, Logo und Word-Vorlage sind die der erfundenen Sonnenberg-Realschule plus. Die Demo speichert getrennt von der echten Browser-Version.
 

@@ -14,7 +14,7 @@ Die ganze Arbeit passiert im Browser: Schülerliste, Bewertungen, nf-Begründung
 4. **Tabelle:** Alle Kinder × Kompetenzen eines Fachs auf einen Blick, wie in Excel (Pfeiltasten und Enter). Hier gibt es auch **Kompetenzen als CSV** zum Export und Import (Fach; Bereich; Kompetenz), um die Fächer und Texte anzupassen.
 5. **Noten:** Notenbuch je Fach (siehe unten).
 6. **Bemerkungen:** Begründungen (automatisch), Zeugnisbemerkung und Prüfung. Ein Knopf übernimmt die Begründungen in alle leeren Bemerkungen.
-7. **Zeugnisse:** Vorschau, Drucken / PDF und Word wie im Zeugnis-Generator. Werte und Bemerkungen, die hier geändert werden, gehen in die Daten zurück.
+7. **Zeugnisse:** Vorschau, Drucken / PDF und Word wie im Zeugnis-Generator. Werte und Bemerkungen, die hier geändert werden, gehen in die Daten zurück. Rechts stehen nur Fächer, Bemerkung und Prüfliste; Schule, Logo und Wappen, Zeugnisdatum, Fehlzeiten und Bereichsüberschriften stehen unter **Einstellungen** (Zeugnisart und Schuljahr unter „Schüler:innen“).
 
 ## Kompetenzen oder Noten (gilt für die ganze Klasse)
 Beim Anlegen der Klasse (Start) oder unter „Schüler:innen“ wählt man die **Bewertung**:

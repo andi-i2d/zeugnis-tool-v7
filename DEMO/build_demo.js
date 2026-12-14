@@ -3,6 +3,7 @@ const fs = require('fs');
 const R = (f) => fs.readFileSync(f, 'utf8');
 const js = (s) => s.replace(/<\/script/gi, '<\\/script');
 const b64 = (f) => fs.readFileSync(f).toString('base64');
+const M = require('./modus.js');
 const must = (s, a, b) => { if (!s.includes(a)) throw new Error('nicht gefunden: ' + a.slice(0, 60)); return s.split(a).join(b); };
 
 let ui = R('src2/ui.html');
@@ -10,21 +11,24 @@ let zeugnis = R('src2/zeugnis.js');
 // 1) Erfundene Schule
 // (weich: in der GitHub-Fassung steht dort schon die Demo-Schule)
 zeugnis = zeugnis.replace(/schule: "[^"]*Realschule plus\\n[^"]*"/, 'schule: "Sonnenberg-Realschule plus\\nMusterstadt"').replace(/\bort: "[^"]*"/, 'ort: "Musterstadt"');
-// 2) Eigener Browser-Speicher, damit die Demo nichts von der echten Version übernimmt (und umgekehrt)
-ui = must(ui, '"zv6:', '"zv7demo:');
-ui = must(ui, '"zv7:img:"', '"zv7demo:img:"');
+// 2) Browser-Speicher je Modus: Demo getrennt von der echten Version, Produktiv wie die normale Fassung
+ui = must(ui, '"zv6:', 'ZV.g + "');
+ui = must(ui, '"zv7:img:"', 'ZV.img');
+ui = must(ui, '<meta charset="utf-8">', '<meta charset="utf-8">\n' + M.headScript('zv7g-modus', {
+  demo: { g: 'zv7demo:', img: 'zv7demo:img:' }, prod: { g: 'zv6:', img: 'zv7:img:' } }));
 // 3) Kennzeichnung und Demo-Knopf
 ui = must(ui, '<title>Zeugnis-Generator V7 · Innovation2Didactics</title>', '<title>Zeugnis-Generator V7 · DEMO · Innovation2Didactics</title>');
-ui = must(ui, 'Zeugnis-Generator V7<small>', 'Zeugnis-Generator V7 <span class="demobadge">DEMO</span><small>');
+ui = must(ui, 'Zeugnis-Generator V7<small>', 'Zeugnis-Generator V7 <span class="demobadge nurdemo">DEMO</span><small>');
 ui = must(ui, '  .credit { text-align:center;',
   '  .demobadge { font-size:11px; font-weight:700; color:#fff; background:var(--teal); border-radius:4px; padding:1px 6px; vertical-align:2px; letter-spacing:.5px; }\n' +
-  '  .demo { max-width:560px; margin:16px auto 0; background:#fff; border:1px solid #b9d3d0; border-left:4px solid var(--teal); border-radius:10px; padding:12px 14px; display:flex; gap:12px; align-items:center; }\n' +
+  '  .demo { max-width:720px; flex-wrap:wrap; margin:16px auto 0; background:#fff; border:1px solid #b9d3d0; border-left:4px solid var(--teal); border-radius:10px; padding:12px 14px; display:flex; gap:12px; align-items:center; }\n' +
   '  .demo p { margin:0; font-size:13px; color:var(--muted); flex:1; }\n' +
-  '  .hero + .demo + .drop { margin-top:16px; }\n  .credit { text-align:center;');
+  '  .hero + .demo + .drop { margin-top:16px; }\n' + M.css + '  .credit { text-align:center;');
 ui = must(ui, '<div class="hero" role="img" aria-label="Innovation2Didactics"></div>',
-  '<div class="hero" role="img" aria-label="Innovation2Didactics"></div>\n<div class="demo"><p><b>Vorführversion:</b> Schule, Logo, Wappen, Namen und Bewertungen sind frei erfunden.</p><button class="btn primary" id="btnDemo">Demo-Klasse 5d laden</button></div>');
+  '<div class="hero" role="img" aria-label="Innovation2Didactics"></div>\n<div class="demo">' + M.schalter + '<p class="nurdemo"><b>Vorführversion:</b> Schule, Logo, Wappen, Namen und Bewertungen sind frei erfunden.</p><button class="btn primary nurdemo" id="btnDemo">Demo-Klasse 5d laden</button>' +
+  '<p class="nurprod"><b>Produktiv-Modus:</b> eigene Lehrer-Excel laden. Schulname, Ort, Wappen und Logo rechts unter „Einstellungen“ und „Logo &amp; Wappen“ festlegen.</p></div>');
 ui = must(ui, '  $("inExcel").addEventListener("change",',
-  '  $("btnDemo").addEventListener("click", (e) => { e.stopPropagation(); const b = atob(window.ZEUGNIS_DEMO_XLSX); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); loadExcel(new File([u], "5d_JZ_Demo_26_27.xlsx")); });\n  $("inExcel").addEventListener("change",');
+  M.schalterJs.replace(/\n/g, ' ') + '\n  $("btnDemo").addEventListener("click", (e) => { e.stopPropagation(); const b = atob(window.ZEUGNIS_DEMO_XLSX); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); loadExcel(new File([u], "5d_JZ_Demo_26_27.xlsx")); });\n  $("inExcel").addEventListener("change",');
 ui = must(ui, 'window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];', 'window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];\nwindow.ZEUGNIS_DEMO_XLSX = "__DEMOXLSX__";');
 
 let h = ui;

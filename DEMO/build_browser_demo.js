@@ -5,6 +5,7 @@ const fs = require('fs');
 const R = (f) => fs.readFileSync(f, 'utf8');
 const js = (s) => s.replace(/<\/script/gi, '<\\/script');
 const b64 = (f) => fs.readFileSync(f).toString('base64');
+const M = require('./modus.js');
 const must = (s, a, b) => { if (!s.includes(a)) throw new Error('nicht gefunden: ' + a.slice(0, 70)); return s.split(a).join(b); };
 
 let ui = R('src2/ui.html');
@@ -14,23 +15,28 @@ let appJs = R('browser/src/app.js');
 
 // 1) Erfundene Schule
 zeugnis = zeugnis.replace(/schule: "[^"]*Realschule plus\\n[^"]*"/, 'schule: "Sonnenberg-Realschule plus\\nMusterstadt"').replace(/\bort: "[^"]*"/, 'ort: "Musterstadt"');
-// 2) Eigener Browser-Speicher (nichts mit der echten Version teilen)
-ui = must(ui, '"zv6:', '"zv7bdemo-g:');
-ui = must(ui, '"zv7:img:"', '"zv7bdemo:img:"');
-appJs = must(appJs, '"zv7b:', '"zv7bdemo:');
-appJs = must(appJs, 'indexedDB.open("zv7b"', 'indexedDB.open("zv7bdemo"');
+// 2) Browser-Speicher je Modus: Demo getrennt von allem, Produktiv wie die normale Browser-Version
+ui = must(ui, '"zv6:', 'ZV.g + "');
+ui = must(ui, '"zv7:img:"', 'ZV.img');
+appJs = must(appJs, '"zv7b:', 'ZV.b + "');
+appJs = must(appJs, 'indexedDB.open("zv7b"', 'indexedDB.open(ZV.db');
+ui = must(ui, '<meta charset="utf-8">', '<meta charset="utf-8">\n' + M.headScript('zv7b-modus', {
+  demo: { g: 'zv7bdemo-g:', img: 'zv7bdemo:img:', b: 'zv7bdemo:', db: 'zv7bdemo' },
+  prod: { g: 'zv6:', img: 'zv7:img:', b: 'zv7b:', db: 'zv7b' } }));
 // 3) Kennzeichnung
 ui = must(ui, '<title>Zeugnis-Generator V7 · Innovation2Didactics</title>', '<title>Zeugnis-Tool V7 (Browser) · DEMO · Innovation2Didactics</title>');
-ui = must(ui, 'Zeugnis-Generator V7<small>', 'Zeugnis-Tool V7 <span style="font-weight:400;color:var(--teal)">Browser</span> <span class="demobadge">DEMO</span><small>');
+ui = must(ui, 'Zeugnis-Generator V7<small>', 'Zeugnis-Tool V7 <span style="font-weight:400;color:var(--teal)">Browser</span> <span class="demobadge nurdemo">DEMO</span><small>');
 ui = must(ui, '  .credit { text-align:center;',
   '  .demobadge { font-size:11px; font-weight:700; color:#fff; background:var(--teal); border-radius:4px; padding:1px 6px; vertical-align:2px; letter-spacing:.5px; }\n' +
   '  .demokarte { max-width:920px; margin:16px auto 0; background:#fff; border:1px solid #b9d3d0; border-left:4px solid var(--teal); border-radius:10px; padding:12px 16px; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }\n' +
-  '  .demokarte p { margin:0; font-size:13px; color:var(--muted); flex:1 1 300px; }\n  .credit { text-align:center;');
+  '  .demokarte p { margin:0; font-size:13px; color:var(--muted); flex:1 1 300px; }\n' + M.css + '  .credit { text-align:center;');
 // 4) Demo-Karte auf der Startseite mit eingebauten Demo-Klassen
 appHtml = must(appHtml, '  <div class="sacc">',
-  '  <div class="demokarte"><p><b>Vorführversion:</b> Schule, Logo, Wappen, Namen, Bewertungen und Noten sind frei erfunden. Die Daten bleiben in diesem Browser, getrennt von der echten Version.</p>' +
-  '<button class="btn primary" id="demo5d">Demo-Klasse 5d laden (Kompetenzen)</button><button class="btn primary" id="demo6c">Demo-Klasse 6c laden (Noten)</button></div>\n  <div class="sacc">');
-const demoJs = `
+  '  <div class="demokarte">' + M.schalter +
+  '<p class="nurdemo"><b>Vorführversion:</b> Schule, Logo, Wappen, Namen, Bewertungen und Noten sind frei erfunden. Die Demo-Daten bleiben in diesem Browser, getrennt vom Produktiv-Modus.</p>' +
+  '<button class="btn primary nurdemo" id="demo5d">Demo-Klasse 5d laden (Kompetenzen)</button><button class="btn primary nurdemo" id="demo6c">Demo-Klasse 6c laden (Noten)</button>' +
+  '<p class="nurprod"><b>Produktiv-Modus:</b> Hier arbeitest du mit deinen echten Klassen. Die Daten bleiben in diesem Browser, getrennt von den Demo-Daten. Schulname, Wappen und Logo unter „Einstellungen“ festlegen oder dort eine Einstellungen-Datei (JSON) importieren.</p></div>\n  <div class="sacc">');
+const demoJs = M.schalterJs + `
 ;(function () {
   const lade = (inputId, text, name) => {
     const inp = document.getElementById(inputId), dt = new DataTransfer();

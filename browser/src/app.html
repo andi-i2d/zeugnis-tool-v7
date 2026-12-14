@@ -1,6 +1,9 @@
 <style>
   /* ---------- Browser-Version: Dateneingabe im selben Fenster ---------- */
   body.bmode #startWrap { display:none !important; }
+  .ezm label { display:block; margin:6px 0; }
+  .ezm input[type=text], .ezm select { display:block; margin-top:2px; }
+  #eBerMount .btable { width:100%; }
   body.bmode:not(.t-zeug) #app { display:none !important; }
   body.bmode header.top > :not(.brand) { display:none !important; }
   body.bmode.t-zeug header.top > #btnPrintOne, body.bmode.t-zeug header.top > #btnPrintSel,
@@ -346,6 +349,18 @@
       <div class="brow"><label style="flex:1">Kopfnoten der Notenklassen (durch Komma getrennt)<input id="eKopf"></label></div>
       <div class="brow"><label>Wert von + und − (2+ = 2 − x)<input id="eTend" size="5"></label><label>Aufrunden zur schlechteren Note ab Nachkomma<input id="eGrenze" size="5"></label></div>
       <div class="bnote">Standard: 2+ = 1,75 und 2− = 2,25; ab x,50 wird die schlechtere Note vorgeschlagen (2,50 → 3).</div>
+    </div>
+  </div>
+  <div class="bgrid2" id="eZeugGrid" style="max-width:none">
+    <div class="bcard">
+      <h2>Zeugnisdatum und Fehlzeiten</h2>
+      <div id="eZeugMount" class="ezm"></div>
+      <div class="bnote">Zeugnisart und Schuljahr stehen unter „Schüler:innen“. Ohne festgehaltenes Datum steht im Zeugnis das heutige Datum.</div>
+    </div>
+    <div class="bcard">
+      <h2>Bereichsüberschriften</h2>
+      <div class="bnote">Überschriften der Kompetenzbereiche im Zeugnis, vor allem für Kürzel aus älteren Excel-Dateien. Die Bereiche einzelner Kompetenzen lassen sich auch im Admin-Bereich unten ändern.</div>
+      <details style="margin-top:6px"><summary style="cursor:pointer;color:var(--accent)">Tabelle anzeigen</summary><div id="eBerMount"></div></details>
     </div>
   </div>
   <div class="bcard" id="adCard">
