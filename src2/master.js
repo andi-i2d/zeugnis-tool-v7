@@ -11,7 +11,7 @@
   const norm = (s) => String(s == null ? "" : s).replace(/\s+/g, " ").trim();
 
   /** Analysiert die Mustervorlage einmal und merkt sich die Bausteine. */
-  function analyse(xml, Parser) {
+  function analyse(xml, Parser, stylesXml) {
     const doc = new Parser().parseFromString(xml, "application/xml");
     const body = desc(doc, "body")[0];
     const items = kids(body);
@@ -55,7 +55,66 @@
     // fehlende Bereichszeilen aus der Standardtabelle leihen
     for (const k of ["soz", "medien"]) if (P[k] && !P[k].ber) { P[k].ber = P.std.ber; P[k].berSpacer = P.std.berSpacer; }
 
-    return { doc, body, items, kopf, schluss, legende, absP, vtP, emptyP, sectPr, P, absNext };
+    return { doc, body, items, kopf, schluss, legende, absP, vtP, emptyP, sectPr, P, absNext, kopfPos: kopfLage(items.slice(0, items.indexOf(kopf)), stylesXml && new Parser().parseFromString(stylesXml, "application/xml")) };
+  }
+
+  /** Lage von Wappen, Logo und Schul-Textfeld im Kopf (pt, relativ zu Spalte/Absatz wie in der Vorlage).
+   *  Erkennt einzelne Objekte und Gruppen (z. B. Logo mit Textfeld gruppiert). Bilder: erstes = Wappen, zweites = Logo. */
+  function kopfLage(vorKopf, styles) {
+    const dsc = (el, n) => Array.from(el.getElementsByTagNameNS("*", n)), kid = (el, n) => Array.from(el.children || el.childNodes).filter((c) => c.nodeType === 1 && c.localName === n);
+    const pt = (emu) => +emu / 12700, num = (el, n) => +(el && el.getAttribute(n)) || 0;
+    const bilder = [], texte = [];
+    // Absatzhöhen schätzen (Zeilenhöhe ≈ 1,15 × Schriftgröße + Abstände), damit Objekte „relativ zum Absatz“ und die Kopftabelle richtig liegen
+    const szVon = (rPr) => { const z = rPr && kid(rPr, "sz")[0]; return z ? +z.getAttributeNS(W, "val") / 2 : null; };
+    let grund = 10;
+    if (styles) {
+      const dd = dsc(styles, "rPrDefault")[0], z0 = dd && szVon(dsc(dd, "rPr")[0]); if (z0) grund = z0;
+      const nst = dsc(styles, "style").find((x) => x.getAttributeNS(W, "default") === "1" && x.getAttributeNS(W, "type") === "paragraph");
+      const z1 = nst && szVon(kid(nst, "rPr")[0]); if (z1) grund = z1;
+    }
+    const hoehe = (p) => {
+      const pPr = kid(p, "pPr")[0];
+      let sz = (pPr && szVon(kid(pPr, "rPr")[0])) || grund;
+      for (const r of kid(p, "r")) if (kid(r, "t").some((t) => t.textContent.trim())) sz = Math.max(sz, szVon(kid(r, "rPr")[0]) || grund);
+      const sp = pPr && kid(pPr, "spacing")[0], tw = (n) => (sp && sp.getAttributeNS(W, n) ? +sp.getAttributeNS(W, n) / 20 : 0);
+      let zeile = 1.15 * sz;
+      if (sp && sp.getAttributeNS(W, "line")) { const l = +sp.getAttributeNS(W, "line"), rule = sp.getAttributeNS(W, "lineRule"); zeile = rule === "exact" ? l / 20 : rule === "atLeast" ? Math.max(zeile, l / 20) : zeile * l / 240; }
+      return tw("before") + zeile + tw("after");
+    };
+    let yAbs = 0;
+    for (const it of vorKopf) { it.__y = yAbs; yAbs += it.localName === "p" ? hoehe(it) : 0; }
+    for (const it of vorKopf) for (const an of dsc(it, "anchor")) {
+      if (an.parentNode && an.parentNode.parentNode && an.parentNode.parentNode.localName === "Fallback") continue;
+      const off = (dir) => { const p = dsc(an, "position" + dir)[0]; const o = p && dsc(p, "posOffset")[0]; return o ? +o.textContent : null; };
+      const x0 = off("H"), yRel = off("V"), ext = dsc(an, "extent")[0];
+      const y0 = yRel == null ? null : yRel + it.__y * 12700;
+      if (x0 == null || y0 == null || !ext) continue;
+      const W0 = num(ext, "cx"), H0 = num(ext, "cy");
+      const grp = dsc(an, "wgp")[0];
+      let sx = 1, sy = 1, cox = 0, coy = 0;
+      if (grp) {
+        const xf = dsc(kid(grp, "grpSpPr")[0] || grp, "xfrm")[0];
+        const e = xf && kid(xf, "ext")[0], co = xf && kid(xf, "chOff")[0], ce = xf && kid(xf, "chExt")[0];
+        if (e && co && ce) { sx = num(e, "cx") / (num(ce, "cx") || 1); sy = num(e, "cy") / (num(ce, "cy") || 1); cox = num(co, "x"); coy = num(co, "y"); }
+      }
+      const teil = (el) => {
+        if (!grp) return { x: pt(x0), y: pt(y0), w: pt(W0), h: pt(H0) };
+        const xf = dsc(el, "xfrm")[0], o = xf && kid(xf, "off")[0], e = xf && kid(xf, "ext")[0];
+        if (!o || !e) return null;
+        return { x: pt(x0 + (num(o, "x") - cox) * sx), y: pt(y0 + (num(o, "y") - coy) * sy), w: pt(num(e, "cx") * sx), h: pt(num(e, "cy") * sy) };
+      };
+      for (const pic of dsc(an, "pic")) { const b = teil(pic); if (b) bilder.push(b); }
+      for (const wsp of dsc(an, "wsp")) {
+        const tb = dsc(wsp, "txbxContent")[0]; if (!tb) continue;
+        const b = teil(wsp); if (!b) continue;
+        const bp = dsc(wsp, "bodyPr")[0], ins = (n, d) => (bp && bp.getAttribute(n) != null ? pt(bp.getAttribute(n)) : d);
+        b.li = ins("lIns", 7.2); b.ri = ins("rIns", 7.2); b.ti = ins("tIns", 3.6);
+        b.schule = /zeugnis/i.test(textOf(tb));
+        texte.push(b);
+      }
+    }
+    for (const it of vorKopf) delete it.__y;
+    return { wappen: bilder[0] || null, logo: bilder[1] || null, schule: texte.find((t) => t.schule) || texte[0] || null, tabelle: yAbs };
   }
 
   const clone = (n) => { const c = n.cloneNode(true); if (c.nodeType === 1) stripCloneIds(c); return c; };

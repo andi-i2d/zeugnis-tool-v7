@@ -288,14 +288,17 @@
     return `<div class="noten">${(liste || m.noten).map((n) => `<div class="nr"><span class="nfa">${esc(n.fach)}</span><span class="nw">${esc(notenWort(n.note))}</span></div>`).join("")}</div>`;
   }
 
+  /** Lage im Kopf aus der geladenen Mustervorlage (ui.html setzt ZEUGNIS_KOPF), sonst CSS-Standard */
+  const kopfStil = (n) => (global.ZEUGNIS_KOPF && global.ZEUGNIS_KOPF[n] ? ` style="${global.ZEUGNIS_KOPF[n]}"` : "");
+
   /** Erzeugt die Blockliste (Bausteine für den Seitenumbruch). */
   function blocks(m) {
     const s = m.settings, out = [];
     const sjLang = String(s.schuljahr || "").replace(/^(\d{2})(\d{2})\/(\d{2})$/, "$1$2/$1$3");
-    out.push({ kind: "kopf", html: `<div class="kopf">
-      <img class="wap" src="${global.ZEUGNIS_ASSETS.wappen}" alt="">
-      <div class="schule"><div class="sn">${esc(s.schule).replace(/\n/g, "<br>")}</div><div class="su">${esc(s.untertitel)}</div><div class="za">${esc(s.zeugnisart)}</div></div>
-      <img class="logo" src="${global.ZEUGNIS_ASSETS.logo}" alt="">
+    out.push({ kind: "kopf", html: `<div class="kopf"${global.ZEUGNIS_KOPF && global.ZEUGNIS_KOPF.dy ? ` style="--dy:${global.ZEUGNIS_KOPF.dy}"` : ""}>
+      <img class="wap"${kopfStil("wap")} src="${global.ZEUGNIS_ASSETS.wappen}" alt="">
+      <div class="schule"${kopfStil("schule")}><div class="sn">${esc(s.schule).replace(/\n/g, "<br>")}</div><div class="su">${esc(s.untertitel)}</div><div class="za">${esc(s.zeugnisart)}</div></div>
+      <img class="logo"${kopfStil("logo")} src="${global.ZEUGNIS_ASSETS.logo}" alt="">
       <div class="t l1">Vor- und Familienname:</div><div class="t v1">${esc(m.vorname)} ${esc(m.nachname)}</div>
       <div class="t l2">Klasse:</div><div class="t v2">${esc(m.klasse)}</div>
       <div class="t l3">Schuljahr:</div><div class="t v3">${esc(sjLang)}</div></div>` });

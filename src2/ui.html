@@ -70,7 +70,7 @@
   .mb { display:flow-root; }
   .sent { height:1px; }
   /* Kopf: absolut nach Koordinaten der Vorlage (pt relativ zum Satzspiegel) */
-  .kopf { position:relative; height:142.3pt; font-size:10.5pt; line-height:1.15; }
+  .kopf { position:relative; height:calc(142.3pt + var(--dy, 0pt)); font-size:10.5pt; line-height:1.15; }
   .kopf > * { position:absolute; }
   .kopf .wap { left:16.05pt; top:-17.6pt; width:68pt; height:82.2pt; }
   .kopf .logo { left:378.5pt; top:-21.25pt; width:102pt; height:102pt; }
@@ -78,7 +78,7 @@
   .kopf .sn { font:700 16pt/18.4pt "Times New Roman", Times, serif; }
   .kopf .su { font-size:12pt; line-height:13.8pt; letter-spacing:.4pt; margin-bottom:9.2pt; }
   .kopf .za { font:700 18pt/20.7pt "Times New Roman", Times, serif; letter-spacing:.4pt; }
-  .kopf .t { white-space:nowrap; }
+  .kopf .t { white-space:nowrap; transform:translateY(var(--dy, 0pt)); }
   .kopf .l1 { left:5.5pt; top:97.2pt; }
   .kopf .v1 { left:128.3pt; width:365pt; top:97.2pt; padding-left:5.6pt; box-sizing:border-box; border-bottom:.5pt solid #000; padding-bottom:var(--ulpad, 2pt); }
   .kopf .l2 { right:calc(100% - 99.2pt); top:131pt; }
@@ -285,8 +285,28 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
     try {
       const zip = await JSZip.loadAsync(buf);
       const xml = await zip.file("word/document.xml").async("string");
-      state.master = { zip, A: window.ZeugnisMaster.analyse(xml, DOMParser), name };
+      const sty = zip.file("word/styles.xml") ? await zip.file("word/styles.xml").async("string") : null;
+      state.master = { zip, A: window.ZeugnisMaster.analyse(xml, DOMParser, sty), name };
+      kopfAusVorlage(state.master.A.kopfPos);
     } catch (e) { alert("Mustervorlage konnte nicht gelesen werden: " + e.message); }
+  }
+  /** Vorschau-Kopf folgt der Mustervorlage: Abweichung zur eingebauten Vorlage auf die (kalibrierten) CSS-Werte rechnen. */
+  let kopfBasis = null;
+  function kopfAusVorlage(k) {
+    if (!k) return;
+    if (!kopfBasis) { kopfBasis = k; window.ZEUGNIS_KOPF = null; return; }
+    const css = { wap: [16.05, -17.6, 68, 82.2], logo: [378.5, -21.25, 102, 102], schule: [91.15, -20.2, 285.6] };
+    const f = (n) => Math.round(n * 100) / 100 + "pt", st = {};
+    const lage = (key, b, n) => {
+      const a = kopfBasis[key], c = css[n];
+      if (!a || !b) return;
+      if (n === "schule") st[n] = `left:${f(c[0] + (b.x + b.li) - (a.x + a.li))};top:${f(c[1] + (b.y + b.ti) - (a.y + a.ti))};width:${f(b.w - b.li - b.ri)}`;
+      else st[n] = `left:${f(c[0] + b.x - a.x)};top:${f(c[1] + b.y - a.y)};width:${f(b.w)};height:${f(b.h)}`;
+    };
+    lage("wappen", k.wappen, "wap"); lage("logo", k.logo, "logo"); lage("schule", k.schule, "schule");
+    st.dy = f(k.tabelle - kopfBasis.tabelle);
+    window.ZEUGNIS_KOPF = st;
+    if (state.excel) render();
   }
   (async () => {
     const b = atob(window.ZEUGNIS_ASSETS.muster.split(",")[1]); const u = new Uint8Array(b.length);
