@@ -25,6 +25,7 @@ Die DEMO-Fassungen nutzen die erfundene Schule aus `DEMO/assets/`. Die Fassungen
 | `src/core.js` | Excel einlesen (Schülerliste, Fachblätter, Bewertungen, nf-Begründungen, Noten) |
 | `src2/zeugnis.js` | Zeugnis-Modell, Vorschau, Excel-Vorlage erzeugen |
 | `src2/master.js` | Word-Export (baut die .docx aus der Mustervorlage) |
+| `src2/xmlexport.js` | XML-Export (XSchule 1.2 und Zeugnis-Tool-XML, siehe [docs/xml](docs/xml/LIESMICH.md)) |
 | `src2/ui.html` | Oberfläche des Generators (Grundgerüst, auch für die Browser-Version) |
 | `src2/vorlagen.json` | Fächer, Bereiche und Kompetenztexte für Klasse 5 und 6 |
 | `src2/wappen.png`, `logo.jpg`, `muster.docx` | Wappen, Logo, Word-Mustervorlage (hier: Demo-Schule) |

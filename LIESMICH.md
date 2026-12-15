@@ -7,6 +7,10 @@ V7 baut auf V6 (ohne Word-Vorlagen) auf. Neu sind die Kompetenz-Excel als Vorlag
 2. Links eine Schülerin oder einen Schüler wählen. Rechts lassen sich Fächer ein- und ausblenden und die Bemerkung eintragen.
 3. Ausgabe: **Drucken / PDF (Auswahl)** ist der Standardweg. Dazu gibt es „diese Person“ und **Word-Dateien (ZIP)**.
 
+## Neu (14.12.2026): XML-Export
+- Rechts unter **XML-Export** Formate anhaken: **XSchule 1.2** (Standard der Länder für digitale Zeugnisse, eine Datei je Schüler:in) und/oder **Zeugnis-Tool-XML** (alle Daten der Klasse in einer Datei). Dazu Schulnummer, Bundesland und Schulart.
+- Erst dann erscheint oben der Knopf **XML-Export**. Er exportiert die links ausgewählten Schüler:innen. Mehr in [docs/xml](docs/xml/LIESMICH.md).
+
 ## Neu (14.12.2026): Zeugnis-Layout (Kopf, Schlussteil, Schriften)
 Unter **Einstellungen** (Generator: Seitenleiste „Einstellungen“ → „Kopf, Schlussteil und Schriften …“; Browser-Version: Reiter Einstellungen, Admin-Bereich) öffnet sich der Layout-Editor:
 - **Wappen, Logo und Schul-Textfeld** anklicken und ziehen, mit dem orangen Quadrat die Größe ändern (Bilder behalten ihr Seitenverhältnis). Pfeiltasten verschieben um 0,5 mm, mit Umschalt um 5 mm. Genaue Werte (mm) rechts.

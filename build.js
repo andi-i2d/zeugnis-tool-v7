@@ -1,7 +1,7 @@
 const fs = require('fs');
 let h = fs.readFileSync('src2/ui.html', 'utf8');
 const js = (f) => fs.readFileSync(f, 'utf8').replace(/<\/script/gi, '<\\/script');
-const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__V6__*/': 'src2/zeugnis.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js' };
+const rep = { '/*__XLSX__*/': 'node_modules/xlsx/dist/xlsx.core.min.js', '/*__JSZIP__*/': 'node_modules/jszip/dist/jszip.min.js', '/*__CORE__*/': 'src/core.js', '/*__V6__*/': 'src2/zeugnis.js', '/*__MASTER__*/': 'src2/master.js', '/*__PATCH__*/': 'eingabe/src/xlsxpatch.js', '/*__XML__*/': 'src2/xmlexport.js' };
 for (const [k, f] of Object.entries(rep)) h = h.replace(k, () => js(f));
 h = h.replace('__WAPPEN__', () => 'data:image/png;base64,' + fs.readFileSync('src2/wappen.png').toString('base64'));
 h = h.replace('__LOGO__', () => 'data:image/jpeg;base64,' + fs.readFileSync('src2/logo.jpg').toString('base64'));

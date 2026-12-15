@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Schema des Zeugnis-Tool-XML (Zeugnis-Tool V7, Innovation2Didactics). Eine Datei je Klasse. Lizenz: AGPL-3.0-or-later -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns="urn:i2d:zeugnis-tool-v7:zeugnisse:1.0"
+           targetNamespace="urn:i2d:zeugnis-tool-v7:zeugnisse:1.0"
+           elementFormDefault="qualified" version="1.0">
+  <xs:element name="zeugnisse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="schule" type="Schule"/>
+        <xs:element name="zeugnis" type="Zeugnis" minOccurs="0" maxOccurs="unbounded"/>
+      </xs:sequence>
+      <xs:attribute name="version" type="xs:string" use="required"/>
+      <xs:attribute name="erstellt" type="xs:dateTime"/>
+      <xs:attribute name="werkzeug" type="xs:string"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="Schule">
+    <xs:sequence>
+      <xs:element name="name" type="xs:string"/>
+      <xs:element name="untertitel" type="xs:string" minOccurs="0"/>
+      <xs:element name="ort" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="schulnummer" type="xs:string"/>
+    <xs:attribute name="bundesland" type="xs:string"/>
+    <xs:attribute name="bundeslandSchluessel" type="xs:string"/>
+    <xs:attribute name="schulform" type="xs:string"/>
+  </xs:complexType>
+  <xs:complexType name="Zeugnis">
+    <xs:sequence>
+      <xs:element name="schueler">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="nachname" type="xs:string"/>
+            <xs:element name="vorname" type="xs:string"/>
+          </xs:sequence>
+          <xs:attribute name="klasse" type="xs:string"/>
+          <xs:attribute name="jahrgangsstufe" type="xs:positiveInteger"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="fehlzeiten">
+        <xs:complexType>
+          <xs:attribute name="entschuldigt" type="xs:decimal"/>
+          <xs:attribute name="unentschuldigt" type="xs:decimal"/>
+          <xs:attribute name="einheit" type="xs:string"/>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="kopfnoten" type="Noten" minOccurs="0"/>
+      <xs:element name="noten" type="Noten" minOccurs="0"/>
+      <xs:element name="fach" type="Fach" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="nfBegruendung" minOccurs="0" maxOccurs="unbounded">
+        <xs:complexType><xs:simpleContent><xs:extension base="xs:string"><xs:attribute name="nr" type="xs:positiveInteger"/></xs:extension></xs:simpleContent></xs:complexType>
+      </xs:element>
+      <xs:element name="bemerkung" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="art" type="xs:string"/>
+    <xs:attribute name="schuljahr" type="xs:string"/>
+    <xs:attribute name="datum" type="xs:date"/>
+    <xs:attribute name="ort" type="xs:string"/>
+    <xs:attribute name="typ">
+      <xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="kompetenz"/><xs:enumeration value="noten"/><xs:enumeration value="beide"/></xs:restriction></xs:simpleType>
+    </xs:attribute>
+  </xs:complexType>
+  <xs:complexType name="Noten">
+    <xs:sequence>
+      <xs:element name="note" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:attribute name="fach" type="xs:string"/>
+          <xs:attribute name="bezeichnung" type="xs:string"/>
+          <xs:attribute name="wert" type="xs:string" use="required"/>
+          <xs:attribute name="wort" type="xs:string"/>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Fach">
+    <xs:sequence>
+      <xs:element name="text" type="xs:string" minOccurs="0"/>
+      <xs:element name="skala" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="stufe" maxOccurs="unbounded">
+              <xs:complexType><xs:simpleContent><xs:extension base="xs:string"><xs:attribute name="nr" type="xs:positiveInteger"/></xs:extension></xs:simpleContent></xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="kompetenz" minOccurs="0" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:string">
+              <xs:attribute name="bereich" type="xs:string"/>
+              <!-- 0 bis 8, nf (nicht feststellbar), ng (nicht gefordert); fehlt = nicht bewertet -->
+              <xs:attribute name="bewertung">
+                <xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="[0-8]|nf|ng"/></xs:restriction></xs:simpleType>
+              </xs:attribute>
+              <xs:attribute name="nf" type="xs:positiveInteger"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="titel" type="xs:string"/>
+    <xs:attribute name="abschnitt" type="xs:string"/>
+    <xs:attribute name="vortitel" type="xs:string"/>
+    <xs:attribute name="darstellung">
+      <xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="kompetenzen"/><xs:enumeration value="text"/></xs:restriction></xs:simpleType>
+    </xs:attribute>
+  </xs:complexType>
+</xs:schema>

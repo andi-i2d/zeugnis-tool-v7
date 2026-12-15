@@ -3,11 +3,14 @@
   body.bmode #startWrap { display:none !important; }
   .ezm label { display:block; margin:6px 0; }
   .ezm input[type=text], .ezm select { display:block; margin-top:2px; }
+  #eXmlMount .xmlGenHint { display:none; }
+  #eXmlMount input[type=text], #eXmlMount select { font:inherit; padding:5px; border:1px solid var(--line); border-radius:6px; min-width:320px; }
   #eBerMount .btable { width:100%; }
   body.bmode:not(.t-zeug) #app { display:none !important; }
   body.bmode header.top > :not(.brand) { display:none !important; }
   body.bmode.t-zeug header.top > #btnPrintOne, body.bmode.t-zeug header.top > #btnPrintSel,
-  body.bmode.t-zeug header.top > #btnDocxOne, body.bmode.t-zeug header.top > #btnDocx { display:inline-flex !important; }
+  body.bmode.t-zeug header.top > #btnDocxOne, body.bmode.t-zeug header.top > #btnDocx,
+  body.bmode.t-zeug header.top > #btnXml:not([hidden]) { display:inline-flex !important; }
   body.bmode header.top { position:static; }
   nav.btabs { position:sticky; top:0; z-index:6; background:#fff; border-bottom:1px solid var(--line); display:flex; gap:4px; align-items:center; padding:6px 12px; flex-wrap:wrap; }
   nav.btabs .tab { font:inherit; border:0; background:none; padding:7px 12px; border-radius:8px; cursor:pointer; color:var(--ink); }
@@ -326,7 +329,7 @@
     <div class="brow"><b>Einstellungen</b><span style="flex:1"></span>
       <button class="btn primary" id="eOut">Einstellungen exportieren (JSON)</button>
       <label class="file btn">Einstellungen importieren (JSON) …<input type="file" id="eIn" accept=".json"></label></div>
-    <div class="bnote">Die JSON-Datei enthält Schulname, Logo und Wappen, die Vorlagen der Klassenstufen (Fächer und Kompetenzen), die Textbausteine für nf-Begründungen, die Auswahllisten und die Bereichsüberschriften. Klassendaten (Namen, Bewertungen) sind nicht darin, die stehen in der Excel oder der Klassendaten-CSV.</div>
+    <div class="bnote">Die JSON-Datei enthält Schulname, Logo und Wappen, die Vorlagen der Klassenstufen (Fächer und Kompetenzen), die Textbausteine für nf-Begründungen, die Auswahllisten, die Bereichsüberschriften und die Einstellungen zum XML-Export. Klassendaten (Namen, Bewertungen) sind nicht darin, die stehen in der Excel oder der Klassendaten-CSV.</div>
   </div>
   <div class="bgrid2" style="max-width:none">
     <div class="bcard">
@@ -351,6 +354,11 @@
       <div class="brow"><label>Wert von + und − (2+ = 2 − x)<input id="eTend" size="5"></label><label>Aufrunden zur schlechteren Note ab Nachkomma<input id="eGrenze" size="5"></label></div>
       <div class="bnote">Standard: 2+ = 1,75 und 2− = 2,25; ab x,50 wird die schlechtere Note vorgeschlagen (2,50 → 3).</div>
     </div>
+  </div>
+  <div class="bcard" id="eXmlCard">
+    <h2>XML-Export</h2>
+    <div class="bnote">Zeugnisdaten zusätzlich als XML ausgeben, z. B. für Schulverwaltungsprogramme oder digitale Zeugnisse. Nur gewählte Formate erscheinen unter „5 Zeugnisse“ als Knopf „XML-Export“.</div>
+    <div id="eXmlMount" class="ezm"></div>
   </div>
   <div class="bgrid2" id="eZeugGrid" style="max-width:none">
     <div class="bcard">

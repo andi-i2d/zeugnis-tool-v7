@@ -19,7 +19,8 @@
     const bt = $("btable"), bd = bt && bt.closest("details");
     if (bm && bd) { bd.querySelectorAll("p").forEach((x) => bm.appendChild(x)); bm.appendChild(bt); }
     const mu = $("inMuster") && $("inMuster").closest("label"); if (mu && $("eMusterMount")) $("eMusterMount").appendChild(mu);
-    for (const el of [$("imgPanel"), $("sArt") && $("sArt").closest("details"), bd]) { const pn = el && el.closest(".panel"); if (pn) pn.style.display = "none"; }
+    if ($("xmlEinst") && $("eXmlMount")) $("eXmlMount").appendChild($("xmlEinst"));
+    for (const el of [$("imgPanel"), $("sArt") && $("sArt").closest("details"), bd, $("xmlPanel")]) { const pn = el && el.closest(".panel"); if (pn) pn.style.display = "none"; }
   })();
   const ART = ["Halbjahreszeugnis", "Jahreszeugnis"];
 
@@ -897,7 +898,7 @@
     const s = window.ZG.getSettings(), d = V.defaultSettings(""), im = window.ZG.getImages();
     const json = { typ: "Zeugnis-Tool V7 – Einstellungen", version: 1, erstellt: new Date().toISOString(),
       schule: Object.assign({ name: s.schule || d.schule, untertitel: s.untertitel || d.untertitel, ort: s.ort || d.ort }, s.datumFest && s.datum ? { datum: s.datum } : {}),
-      bilder: { wappen: im.wappen, logo: im.logo }, bereiche: s.bereiche || {},
+      bilder: { wappen: im.wappen, logo: im.logo }, bereiche: s.bereiche || {}, xml: s.xml || undefined,
       vorlagen: E.vorlagen, textbausteine: E.textbausteine, listen: E.listen, noten: E.noten };
     download(new TextEncoder().encode(JSON.stringify(json, null, 2)), "Zeugnis-Einstellungen.json", "application/json");
   });
@@ -915,6 +916,7 @@
     if (j.schule) Object.assign(s, { schule: j.schule.name || s.schule, untertitel: j.schule.untertitel ?? s.untertitel, ort: j.schule.ort || s.ort });
     if (j.schule && j.schule.datum) Object.assign(s, { datum: String(j.schule.datum), datumFest: true });
     if (j.bereiche) s.bereiche = j.bereiche;
+    if (j.xml) s.xml = j.xml;
     window.ZG.setSettings(s);
     if (j.bilder) { await window.ZG.setImage("wappen", j.bilder.wappen || null); await window.ZG.setImage("logo", j.bilder.logo || j.bilder.lina || null); }
     dirtyZeug = true; renderEinst(); alert("Einstellungen übernommen.");

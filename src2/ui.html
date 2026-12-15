@@ -200,6 +200,7 @@
   <button class="btn" id="btnDocxOne" disabled>Word (diese Person)</button>
   <button class="btn" id="btnDocx" disabled>Word-Dateien (ZIP)</button>
   <button class="btn" id="btnXlsx" disabled title="Geänderte Werte und Bemerkungen in eine Kopie der Excel schreiben (Formate, Formeln und Auswahllisten bleiben erhalten)">Excel mit Änderungen</button>
+  <button class="btn" id="btnXml" hidden disabled title="Zeugnisdaten als XML (Formate unter „Einstellungen“ → „XML-Export“ wählen)">XML-Export</button>
 </header>
 <!--__EXTRA_HTML__-->
 
@@ -226,6 +227,13 @@
     <li>Zeilen dürfen ergänzt, gelöscht oder umformuliert werden.</li>
   </ul>
   <div class="acts"><button class="btn" id="vAbbr">Abbrechen</button><button class="btn primary" id="vLos">Herunterladen</button></div>
+</dialog>
+
+<dialog class="dlg" id="dlgXml">
+  <h2>XML-Export</h2>
+  <div class="muted" id="xmlInfo"></div>
+  <div id="xmlWahl" style="display:grid;gap:6px;margin-top:10px"></div>
+  <div class="acts"><button class="btn" id="xmlAbbr">Schließen</button></div>
 </dialog>
 
 <div class="layout" id="app" hidden>
@@ -269,6 +277,18 @@
       </details>
     </div>
     <div class="panel">
+      <details id="xmlPanel"><summary>XML-Export</summary>
+        <div id="xmlEinst">
+        <p class="muted xmlGenHint" style="margin:6px 0">Gewählte Formate erscheinen oben als Knopf „XML-Export“. Exportiert werden die ausgewählten Schüler:innen mit den Inhalten wie im Zeugnis.</p>
+        <div id="xmlFormate" style="display:grid;gap:4px"></div>
+        <label>Schulnummer <input type="text" id="xmlNr" placeholder="amtliche Schulnummer"></label>
+        <label>Bundesland <select id="xmlLand"></select></label>
+        <label>Schulart (KMK) <select id="xmlForm"></select></label>
+        <p class="muted" style="margin:6px 0;font-size:12.5px">XSchule ist der offene Standard der Länder für digitale Zeugnisse (xschule.digital). Kompetenzwerte 0–8 stehen dort als Bewertungen mit eigener Skala je Fach. Das Zeugnis-Tool-XML enthält alles (auch Bereiche und nf-Begründungen) in einer Datei je Klasse.</p>
+        </div>
+      </details>
+    </div>
+    <div class="panel">
       <details><summary>Bereichsüberschriften</summary>
         <p class="muted">Kürzel aus der Spalte „Bereich“ im Excel und die Überschrift im Zeugnis. Leer lassen = keine Überschrift.</p>
         <table class="btable" id="btable"></table>
@@ -292,6 +312,7 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
 <script>/*__V6__*/</script>
 <script>/*__MASTER__*/</script>
 <script>/*__PATCH__*/</script>
+<script>/*__XML__*/</script>
 <script>
 (function () {
   "use strict";
@@ -466,6 +487,7 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
     state.cur = 0;
     $("startWrap").hidden = true; $("app").hidden = false;
     ["btnPrintOne", "btnPrintSel", "btnDocx", "btnDocxOne", "btnXlsx"].forEach((b) => ($(b).disabled = false));
+    xmlKnopf();
     if (window.ZG_afterLoad) window.ZG_afterLoad(state);
     fillSettings();
     renderMessages();
@@ -485,7 +507,41 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
   function fillSettings() { for (const [id, k] of Object.entries(SMAP)) $(id).value = state.settings[k]; $("sDatumFest").checked = !!state.settings.datumFest; }
   $("sDatumFest").addEventListener("change", () => { state.settings.datumFest = $("sDatumFest").checked; if (!state.settings.datumFest) { state.settings.datum = V.defaultSettings("").datum; fillSettings(); renderList(); render(); } saveSettings(); });
   for (const [id, k] of Object.entries(SMAP)) $(id).addEventListener("input", () => { state.settings[k] = $(id).value; saveSettings(); renderList(); render(); });
-  function saveSettings() { const s = state.settings; LS.set("zv6:settings", Object.assign({ schule: s.schule, untertitel: s.untertitel, ort: s.ort, bereiche: s.bereiche }, s.datumFest ? { datumFest: true, datum: s.datum } : {}, window.ZEUGNIS_LAYOUT ? { layout: window.ZEUGNIS_LAYOUT } : {})); }
+  function saveSettings() { const s = state.settings, alt = LS.get("zv6:settings", {}); LS.set("zv6:settings", Object.assign({ schule: s.schule, untertitel: s.untertitel, ort: s.ort, bereiche: s.bereiche }, s.datumFest ? { datumFest: true, datum: s.datum } : {}, alt.xml ? { xml: alt.xml } : {}, window.ZEUGNIS_LAYOUT ? { layout: window.ZEUGNIS_LAYOUT } : {})); }
+
+  // ------------------------------------------------ XML-Export (Formate in den Einstellungen wählen)
+  const X = window.ZeugnisXML;
+  const xmlCfg = () => Object.assign({}, X.STD, LS.get("zv6:settings", {}).xml || {});
+  function xmlSave(c) { const s = LS.get("zv6:settings", {}); s.xml = c; LS.set("zv6:settings", s); if (state.settings) state.settings.xml = c; xmlKnopf(); }
+  function xmlKnopf() { const on = xmlCfg().formate.filter((f) => X.FORMATE.some((g) => g.id === f)).length > 0; $("btnXml").hidden = !on; $("btnXml").disabled = !on || !state.excel; }
+  function fillXml() {
+    const c = xmlCfg();
+    $("xmlFormate").innerHTML = X.FORMATE.map((f) => `<label style="font-size:13px"><input type="checkbox" value="${f.id}"${c.formate.includes(f.id) ? " checked" : ""}> ${esc(f.label)} <span class="muted">(${esc(f.datei)})</span></label>`).join("");
+    $("xmlNr").value = c.schulnummer || "";
+    $("xmlLand").innerHTML = X.BUNDESLAENDER.map(([k, n]) => `<option value="${k}"${k === c.bundesland ? " selected" : ""}>${esc(n)}</option>`).join("");
+    $("xmlForm").innerHTML = X.SCHULFORMEN.map(([k, n]) => `<option value="${k}"${k === c.schulform ? " selected" : ""}>${esc(n)}</option>`).join("");
+    xmlKnopf();
+  }
+  $("xmlEinst").addEventListener("change", () => xmlSave({ formate: [...$("xmlFormate").querySelectorAll("input:checked")].map((i) => i.value), schulnummer: $("xmlNr").value.trim(), bundesland: $("xmlLand").value, schulform: $("xmlForm").value }));
+  async function xmlExport(format) {
+    const list = state.excel.students.filter((s) => state.sel.has(sid(s)));
+    if (!list.length) { alert("Bitte links mindestens eine Person auswählen."); return; }
+    try {
+      const r = await X.exportiere(format, list.map(model), xmlCfg(), JSZip, state.excelName.replace(/\.[^.]+$/, ""));
+      download(new Blob([r.bytes || r.text], { type: r.typ }), r.name);
+    } catch (e) { alert("XML konnte nicht erzeugt werden: " + e.message); }
+  }
+  $("btnXml").addEventListener("click", () => {
+    const fs = X.FORMATE.filter((f) => xmlCfg().formate.includes(f.id));
+    if (fs.length === 1) { xmlExport(fs[0].id); return; }
+    const n = state.excel.students.filter((s) => state.sel.has(sid(s))).length;
+    $("xmlInfo").textContent = `${n} ausgewählte Schüler:innen. Format wählen:`;
+    $("xmlWahl").innerHTML = fs.map((f) => `<button class="btn" data-f="${f.id}" style="justify-content:flex-start;text-align:left">${esc(f.label)} – ${esc(f.datei)}</button>`).join("");
+    $("dlgXml").showModal();
+  });
+  $("xmlWahl").addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (b) { $("dlgXml").close(); xmlExport(b.dataset.f); } });
+  $("xmlAbbr").addEventListener("click", () => $("dlgXml").close());
+  fillXml();
   const saveOv = () => { LS.set("zv6:ov:" + state.excelName, state.ov); if (window.ZG_onOv) window.ZG_onOv(state); };
 
   function renderBereiche() {
@@ -872,7 +928,7 @@ window.ZEUGNIS_VORLAGEN = /*__VORLAGEN__*/[];</script>
   window.ZG = { openLayout, state, loadExcel, renderAll: () => { renderMessages(); renderList(); render(); }, sid,
     // Einstellungen (Browser-Version: JSON-Export/-Import)
     getSettings: () => LS.get("zv6:settings", {}),
-    setSettings: (o) => { LS.set("zv6:settings", o); window.ZEUGNIS_LAYOUT = o.layout || null; layoutAnwenden(); if (state.settings) { Object.assign(state.settings, o); fillSettings(); renderBereiche(); render(); } },
+    setSettings: (o) => { LS.set("zv6:settings", o); fillXml(); window.ZEUGNIS_LAYOUT = o.layout || null; layoutAnwenden(); if (state.settings) { Object.assign(state.settings, o); fillSettings(); renderBereiche(); render(); } },
     getImages: () => ({ wappen: isCustom("wappen") ? A.wappen : null, logo: isCustom("logo") ? A.logo : null }),
     setImage: async (k, dataUrl) => { if (!dataUrl) { resetImage(k); return; } const blob = await (await fetch(dataUrl)).blob(); await setImage(k, blob); } };
 })();
