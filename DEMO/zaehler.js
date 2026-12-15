@@ -6,7 +6,7 @@
 // - Das Skript lädt nur, wenn die Seite unter andi-i2d.github.io läuft. Heruntergeladene, lokal geöffnete
 //   Dateien und Kopien auf anderen Servern zählen nicht und schicken nichts weg.
 // - Eigene Fassung: GOATCOUNTER_CODE und HOST ändern (oder SITE leer lassen, dann wird nichts eingebaut).
-const SITE = '';
+const SITE = 'https://zeugnis-tool.goatcounter.com/count';
 const HOST = 'andi-i2d.github.io';
 exports.snippet = !SITE ? '' : `<script>/* Besucherzähler (GoatCounter, ohne Cookies), nur auf ${HOST} */
 (function () { if (location.hostname !== ${JSON.stringify(HOST)}) return;
