@@ -63,5 +63,6 @@ h = h.replace('__MUSTER__', () => 'data:application/octet-stream;base64,' + b64(
 h = h.replace('/*__VORLAGEN__*/[]', () => R('src2/vorlagen.json').replace(/<\//g, '<\\/'));
 h = h.split('__I2DLOGO__').join('data:image/png;base64,' + b64('src2/i2d_logo.png'));
 h = h.split('__I2DBANNER__').join('data:image/jpeg;base64,' + b64('src2/i2d_banner.jpg'));
+h = require('./zaehler.js').einbauen(h); // unsichtbarer Besucherzähler, nur auf GitHub Pages aktiv
 fs.writeFileSync('DEMO/Zeugnis-Tool_V7_Browser_DEMO.html', h);
 console.log('size', h.length);

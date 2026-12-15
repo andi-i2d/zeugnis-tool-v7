@@ -38,6 +38,9 @@ Die DEMO-Fassungen nutzen die erfundene Schule aus `DEMO/assets/`. Die Fassungen
 ## Eigene Schule einsetzen
 In einer **eigenen, lokalen** Kopie `src2/wappen.png`, `src2/logo.jpg` (Logo) und `src2/muster.docx` (Word-Vorlage mit Schulname) ersetzen, in `src2/zeugnis.js` Schulname und Ort bei den Standardeinstellungen anpassen und `npm run build` ausführen. Diese Änderungen **nicht** zurück ins öffentliche Repository hochladen.
 
+## Besucherzähler (nur Online-Seiten)
+Startseite, DEMO-Dateien und Klick-Tutorials enthalten einen unsichtbaren Zähler (GoatCounter, ohne Cookies), eingestellt in `DEMO/zaehler.js` und beim Bauen eingefügt. Er lädt nur, wenn die Seite unter `andi-i2d.github.io` läuft; heruntergeladene Dateien zählen nicht und senden nichts. Die normalen Fassungen für Schulen enthalten ihn nie. Eigene Fassung: in `DEMO/zaehler.js` Adresse und Host anpassen oder `SITE` leer lassen. Hinweise für Besucher: [`DATENSCHUTZ.md`](DATENSCHUTZ.md).
+
 ## Wichtig: keine echten Daten
 - Ins Repository kommen nur erfundene Demo-Daten. Keine echten Klassenlisten, Bewertungen, Excel-Dateien von Klassen, Bildschirmfotos mit echten Namen oder Vorlagen einer echten Schule.
 - `.gitignore` sperrt vorsorglich Excel-, CSV- und JSON-Dateien außerhalb von `DEMO/` sowie die selbst gebauten Fassungen ohne „DEMO“.

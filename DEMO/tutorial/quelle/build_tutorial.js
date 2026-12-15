@@ -23,5 +23,5 @@ for (const f of ['steps_generator.js', 'steps_browser.js']) {
   const { out, ...data } = T;
   const html = tpl.replace(/__TITLE__/g, T.title).replace(/__LOGO__/g, logo)
     .replace('/*__DATA__*/null', JSON.stringify(data)).replace('/*__IMAGES__*/null', JSON.stringify(imgs));
-  fs.writeFileSync(path.join(OUT, out), html); console.log(out, Math.round(html.length / 1024) + ' KB');
+  fs.writeFileSync(path.join(OUT, out), require('../../zaehler.js').einbauen(html)); console.log(out, Math.round(html.length / 1024) + ' KB');
 }
